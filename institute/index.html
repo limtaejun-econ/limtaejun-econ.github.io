@@ -97,8 +97,8 @@ section[id],form[id]{scroll-margin-top:84px}
 .sub-note{margin:12px 2px 0;font-size:14.5px;color:var(--muted)}
 .sub-status{margin:10px 0 0;padding:10px 14px;border-radius:6px;border:1px dashed var(--muted);font-size:14.5px}
 .stack{position:relative;width:100%;max-width:440px;justify-self:end}
-.sheet{position:relative;background:var(--surface);border:1px solid var(--line);border-radius:6px;box-shadow:var(--shadow);padding:22px 26px 20px;transform:rotate(-1.4deg)}
-.sheet.back{position:absolute;inset:0;transform:rotate(2.4deg) translate(12px,10px);opacity:.75;box-shadow:none}
+.sheet{position:relative;background:var(--surface);border:1px solid var(--line);border-radius:6px;box-shadow:0 1px 0 rgba(255,255,255,.9) inset,0 2px 4px rgba(16,26,51,.06),0 12px 24px rgba(16,26,51,.08),0 28px 56px -12px rgba(16,26,51,.18);padding:22px 26px 20px;transition:transform .3s ease,box-shadow .3s ease}
+.sheet.back{position:absolute;inset:0;transform:translate(14px,14px);background:#eef2f8;opacity:1;box-shadow:14px 14px 0 -1px #e4e9f2,14px 14px 0 0 var(--line),0 20px 40px -16px rgba(16,26,51,.18)}@media (hover:hover){.sheet:not(.back):hover{transform:translateY(-4px);box-shadow:0 1px 0 rgba(255,255,255,.9) inset,0 4px 8px rgba(16,26,51,.07),0 18px 32px rgba(16,26,51,.10),0 36px 64px -12px rgba(16,26,51,.22)}}
 .sheet .bar{display:flex;justify-content:space-between;gap:10px;padding-bottom:12px;margin-bottom:16px;border-bottom:1px dashed var(--line);color:var(--muted)}
 .sheet .mono{margin:0;font-size:11px}
 .sheet h2{font-family:var(--display);font-weight:800;font-size:23px;line-height:1.35;letter-spacing:-.02em}
