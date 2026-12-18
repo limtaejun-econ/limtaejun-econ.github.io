@@ -1,4 +1,4 @@
-# 가계·거시연구소 (Household Macroeconomics Institute)
+# 가계·거시 연구소 (Household Macroeconomics Institute)
 
 임태준 동국대학교 경제학과 교수가 설립한 경제 연구 미디어의 시범 공개 페이지입니다.
 동국대학교가 운영하거나 보증하는 기관이 아닙니다.
