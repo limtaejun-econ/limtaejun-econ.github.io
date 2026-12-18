@@ -175,9 +175,9 @@ section[id],form[id]{scroll-margin-top:84px}
 <section id="shelf" class="shelf" aria-labelledby="shelf-h">
 <div class="wrap shelf-head">
 <div><p class="mono">연구 서재 · Library</p><h2 id="shelf-h">연구소 브리프와 연구</h2><p class="shelf-sub">분야별 주요 연구를 골라 모았습니다. 옆으로 넘겨 보고, 가운데 표지를 누르면 아카이브에서 그 연구를 찾아 드립니다.</p></div>
-<div class="shelf-nav"><button type="button" class="sbtn" data-dir="-1" aria-label="이전 표지">&#8592;</button><button type="button" class="sbtn" data-dir="1" aria-label="다음 표지">&#8594;</button><a href="#briefs" class="sall">전체보기 →</a></div>
+<div class="shelf-nav"><a href="#briefs" class="sall">전체보기 →</a></div>
 </div>
-<div class="shelf-stage"><div class="shelf-track" id="shelf-track" tabindex="0" aria-label="연구 표지 목록"></div></div>
+<div class="shelf-stage"><button type="button" class="sarr prev" data-dir="-1" aria-label="이전 표지"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="shelf-track" id="shelf-track" tabindex="0" aria-label="연구 표지 목록"></div><button type="button" class="sarr next" data-dir="1" aria-label="다음 표지"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>
 <p class="shelf-count mono" id="shelf-count" aria-live="polite"></p>
 </section>
 
@@ -1679,6 +1679,19 @@ h1,h2,h3{letter-spacing:-.03em}
 .shelf-dots{display:flex;justify-content:center;gap:6px;margin:0}
 .shelf-dots i{width:6px;height:6px;border-radius:3px;background:var(--line);transition:width .3s,background .3s}
 .shelf-dots i.on{width:20px;background:var(--act)}
+/* 서재 좌우 화살표: 표지 옆에 떠 있는 둥근 유리 버튼 */
+.shelf-stage{position:relative}
+.sarr{position:absolute;top:calc(50% - 3px);z-index:200;width:52px;height:52px;margin-top:-26px;border-radius:50%;display:grid;place-items:center;cursor:pointer;
+ border:1px solid rgba(10,42,94,.10);background:rgba(255,255,255,.78);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);color:#0a2a5e;
+ box-shadow:0 1px 2px rgba(6,20,45,.08),0 10px 24px rgba(6,20,45,.14);transition:background .2s,color .2s,transform .2s,opacity .2s,box-shadow .2s}
+.sarr.next svg{transform:scaleX(-1)}
+.sarr.prev{left:max(12px,calc(50% - 560px - 76px))}
+.sarr.next{right:max(12px,calc(50% - 560px - 76px))}
+.sarr:hover{background:#0a5bd3;color:#fff;border-color:#0a5bd3;box-shadow:0 12px 28px rgba(10,91,211,.32)}
+.sarr.prev:hover{transform:translateX(-2px)}.sarr.next:hover{transform:translateX(2px)}
+.sarr:focus-visible{outline:3px solid var(--act);outline-offset:3px}
+.sarr[disabled]{opacity:0;pointer-events:none}
+@media (max-width:600px){.sarr{width:42px;height:42px;margin-top:-21px}.sarr svg{width:18px;height:18px}}
 @media (max-width:600px){.cv{flex-basis:186px;margin:0 10px}.shelf-track{padding-left:calc(50% - 93px);padding-right:calc(50% - 93px)}.cv .h{font-size:14px}.sall{display:none}}
 </style>
 <script>
@@ -1701,17 +1714,24 @@ pick.forEach((a,i)=>{const b=document.createElement('button');b.type='button';b.
  b.querySelector('.stt span').textContent=m[1]?m[1].textContent:'';tr.appendChild(b);
  const d=document.createElement('i');cnt.appendChild(d)});
 const cs=[...tr.children],dots=[...cnt.children];let cur=0,raf=0;
+/* 바깥 표지가 본문 줄(카드 왼쪽·오른쪽 끝)에 맞도록 1칸 넘는 표지를 안쪽으로 당긴다 */
+const head=document.querySelector('.shelf-head');let pull=0;
+function fit(){pull=0;if(innerWidth<861||cs.length<2)return;const w=cs[0].offsetWidth,S=cs[1].offsetLeft-cs[0].offsetLeft;
+ const hr=head.getBoundingClientRect(),H=hr.width/2-20,P=1200,k=P/(P+120),half=w*.84*Math.cos(18*Math.PI/180)*k/2;
+ pull=Math.max(0,(2*S*k+half-H)/k)}
 function paint(){raf=0;const r=tr.getBoundingClientRect(),cx=r.left+r.width/2;let best=1e9,bi=0;
  cs.forEach((c,i)=>{const w=c.offsetWidth||1,q=c.getBoundingClientRect();const d=(q.left+q.width/2-cx)/(w+44);
   if(Math.abs(d)<best){best=Math.abs(d);bi=i}const a=Math.abs(d),sg=Math.sign(d);
   const rot=rm.matches?0:-sg*Math.min(a,1)*18,z=rm.matches?0:-Math.min(a,3)*60,sc=a<1?1.08-.2*a:.88-.04*Math.min(a-1,2);
-  c.style.transform='translateZ('+z+'px) rotateY('+rot+'deg) scale('+sc+')';c.style.zIndex=String(100-Math.round(a*10));
+  const px=a>1?-sg*pull*Math.min(a-1,1):0;
+  c.style.transform='translateX('+px.toFixed(1)+'px) translateZ('+z+'px) rotateY('+rot+'deg) scale('+sc+')';c.style.zIndex=String(100-Math.round(a*10));
   const op=a<2.2?1:a<2.9?1-(a-2.2)*1.4:0;c.style.opacity=op.toFixed(2);c.classList.toggle('far',a>2.8)});
- cs.forEach((c,i)=>c.classList.toggle('on',i===bi));dots.forEach((d,i)=>d.classList.toggle('on',i===bi));cur=bi}
+ cs.forEach((c,i)=>c.classList.toggle('on',i===bi));dots.forEach((d,i)=>d.classList.toggle('on',i===bi));cur=bi;
+ arrs.forEach(b=>{b.disabled=Number(b.dataset.dir)<0?bi===0:bi===cs.length-1})}
 const ask=()=>{if(!raf)raf=requestAnimationFrame(paint)};
-tr.addEventListener('scroll',ask,{passive:true});addEventListener('resize',ask);
+tr.addEventListener('scroll',ask,{passive:true});addEventListener('resize',()=>{fit();ask()});
 function go(i){i=Math.max(0,Math.min(cs.length-1,i));const c=cs[i];tr.scrollTo({left:c.offsetLeft+c.offsetWidth/2-tr.clientWidth/2,behavior:rm.matches?'auto':'smooth'})}
-document.querySelectorAll('.sbtn').forEach(b=>b.addEventListener('click',()=>go(cur+Number(b.dataset.dir))));
+const arrs=[...document.querySelectorAll('.sarr')];arrs.forEach(b=>b.addEventListener('click',()=>go(cur+Number(b.dataset.dir))));
 tr.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();go(cur+1)}if(e.key==='ArrowLeft'){e.preventDefault();go(cur-1)}});
 tr.addEventListener('click',e=>{const c=e.target.closest('.cv');if(!c)return;const i=cs.indexOf(c);
  if(i!==cur){go(i);return}
@@ -1721,7 +1741,7 @@ tr.addEventListener('click',e=>{const c=e.target.closest('.cv');if(!c)return;con
 let dn=null;tr.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse')return;dn={x:e.clientX,l:tr.scrollLeft,m:false}});
 addEventListener('pointermove',e=>{if(!dn)return;const dx=e.clientX-dn.x;if(Math.abs(dx)>4){dn.m=true;tr.style.scrollSnapType='none';tr.scrollLeft=dn.l-dx}});
 addEventListener('pointerup',()=>{if(!dn)return;const m=dn.m;dn=null;tr.style.scrollSnapType='';if(m){paint();go(cur);tr.addEventListener('click',ev=>{ev.stopPropagation();ev.preventDefault()},{capture:true,once:true})}});
-const st=Math.min(2,cs.length-1);requestAnimationFrame(()=>{tr.scrollLeft=cs[st].offsetLeft+cs[st].offsetWidth/2-tr.clientWidth/2;paint()});
+const st=Math.min(2,cs.length-1);requestAnimationFrame(()=>{fit();tr.scrollLeft=cs[st].offsetLeft+cs[st].offsetWidth/2-tr.clientWidth/2;paint()});
 })();
 </script>
 <style>
