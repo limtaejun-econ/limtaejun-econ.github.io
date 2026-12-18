@@ -1857,6 +1857,10 @@ const st=Math.min(2,cs.length-1);requestAnimationFrame(()=>{fit();tr.scrollLeft=
 .back-read{position:fixed;left:50%;bottom:20px;z-index:300;transform:translateX(-50%);padding:11px 18px;border-radius:999px;border:0;background:#0a2a5e;color:#fff;font:600 14px/1 var(--sans,inherit);box-shadow:0 10px 24px rgba(6,20,45,.28);cursor:pointer}
 .back-read:hover{background:#0a5bd3}
 .person details[open] summary{margin-bottom:4px}
+.person:not(.join){align-items:stretch}
+.person:not(.join) img{align-self:start}
+.person .pi{display:flex;flex-direction:column}
+.person .plinks{margin-top:auto;padding-top:14px}
 </style>
 <script>
 /* 구독하러 맨 위로 갔을 때, 읽던 자리로 돌아가는 버튼 */
