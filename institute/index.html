@@ -1861,6 +1861,17 @@ const st=Math.min(2,cs.length-1);requestAnimationFrame(()=>{fit();tr.scrollLeft=
 .person:not(.join) img{align-self:start}
 .person .pi{display:flex;flex-direction:column}
 .person .plinks{margin-top:auto;padding-top:14px}
+/* 연구진 카드: 사진+기본정보 머리, 약력은 아래 전체 폭 */
+.person:not(.join){grid-template-columns:88px minmax(0,1fr);grid-template-rows:auto auto auto auto 1fr auto;column-gap:20px;row-gap:0;padding:24px}
+.person:not(.join) .pi{display:contents}
+.person:not(.join) img{grid-column:1;grid-row:1/span 4;width:88px;align-self:start;border-radius:6px}
+.person:not(.join) .prole,.person:not(.join) h3,.person:not(.join) .ptitle,.person:not(.join) .pfield{grid-column:2}
+.person:not(.join) .prole{align-self:end}
+.person:not(.join) .pfield{align-self:start}
+.person:not(.join) details{grid-column:1/-1;grid-row:5;align-self:start;margin-top:18px;padding-top:14px;border-top:1px solid var(--line)}
+.person:not(.join) details ul{gap:5px;line-height:1.55}
+.person:not(.join) .plinks{grid-column:1/-1;grid-row:6;align-self:end;margin-top:0;padding-top:16px}
+@media (max-width:560px){.person:not(.join){grid-template-columns:72px minmax(0,1fr);column-gap:14px;padding:18px}.person:not(.join) img{width:72px}}
 </style>
 <script>
 /* 구독하러 맨 위로 갔을 때, 읽던 자리로 돌아가는 버튼 */
