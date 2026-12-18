@@ -1755,5 +1755,19 @@ const st=Math.min(1,cs.length-1);requestAnimationFrame(()=>{tr.scrollLeft=cs[st]
 .stage{background:var(--paper);border-color:var(--line)}
 .cap{background:var(--paper)}
 </style>
+<style>
+/* 첫 화면 오른쪽 사선 장식: 글자 영역(왼쪽) 밖에서만 그린다 */
+.cover{position:relative;isolation:isolate}
+.cover>.wrap{position:relative;z-index:1}
+.cover::before{content:"";position:absolute;z-index:0;top:0;bottom:0;right:0;width:46%;pointer-events:none;
+ clip-path:polygon(34% 0,100% 0,100% 100%,0 100%);
+ background:linear-gradient(118deg,rgba(76,195,255,.10),rgba(10,91,211,.42) 60%,rgba(15,95,204,.65)),
+  repeating-linear-gradient(-62deg,rgba(255,255,255,.05) 0 1px,transparent 1px 22px)}
+.cover::after{content:"";position:absolute;z-index:0;top:0;bottom:0;right:0;width:46%;pointer-events:none;
+ background:linear-gradient(118deg,transparent 40%,rgba(76,195,255,.85) 40%,rgba(76,195,255,.85) 41.4%,transparent 41.4%,
+  transparent 55%,rgba(143,214,255,.16) 55%,rgba(143,214,255,.16) 66%,transparent 66%,
+  transparent 78%,rgba(10,91,211,.55) 78%,rgba(10,91,211,.55) 88%,transparent 88%)}
+@media (max-width:1180px){.cover::before,.cover::after{display:none}}
+</style>
 </body>
 </html>
