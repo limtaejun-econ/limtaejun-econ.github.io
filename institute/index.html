@@ -262,6 +262,10 @@ section[id],form[id]{scroll-margin-top:84px}
 .cite{margin-top:22px;padding:16px 18px;border-radius:8px;background:var(--surface);border:1px solid var(--line);display:grid;grid-template-columns:1fr auto;gap:8px 16px;align-items:center}
 .cite .mono{grid-column:1/-1;margin:0;color:var(--muted);font-size:11.5px}
 .cite p{margin:0;font-size:15px}
+.cite-l{grid-column:1;margin:2px 0 0;padding:0;list-style:none;display:grid;gap:8px;font-size:14.5px;line-height:1.65}
+.cite-l li{display:grid;grid-template-columns:84px 1fr;gap:12px}
+.cite-l b{font-size:13px;color:var(--ink);padding-top:1px}
+@media (max-width:600px){.cite-l li{grid-template-columns:1fr;gap:2px}}
 .cite q{font-family:var(--display);font-weight:600;font-size:17px;quotes:"“" "”"}
 .copy{padding:7px 13px;border-radius:8px;border:1px solid var(--line);background:var(--surface);font-size:13.5px;font-weight:600;cursor:pointer;white-space:nowrap}
 .copy:hover{border-color:var(--ink)}
@@ -406,8 +410,14 @@ section[id],form[id]{scroll-margin-top:84px}
 </div>
 <div class="cite" style="margin-top:24px">
 <p class="mono">인용 시 표기</p>
-<p>임태준 동국대학교 경제학과 교수(가계·거시 연구소 대표). 두 번째 언급부터는 &lsquo;임 교수&rsquo;. 기사 제목 약칭은 &lsquo;가계거시硏&rsquo;. 출처는 원 논문을 먼저 적고, 이어서 &lsquo;해설: 가계·거시 연구소 브리프(발간 연·월)&rsquo;로 적어 주세요. 가계·거시 연구소는 임태준 교수가 설립해 이끌고, 이정택 교수가 부대표로 함께하는 연구 활동입니다. 뜻을 같이하는 연구자들과 함께 넓혀 갈 예정입니다. 동국대학교가 운영하거나 보증하는 기관이 아닙니다. 재원, 외부 의뢰 여부, 이해상충은 확정되면 이 자리에 공개합니다.</p>
-<button class="copy" type="button" data-copy="임태준 동국대학교 경제학과 교수(가계·거시 연구소 대표)">표기 복사</button>
+<ul class="cite-l">
+<li><b>연구자</b>브리프에 적힌 집필 연구자의 이름과 직함으로 적어 주세요. 예: 임태준 동국대학교 경제학과 교수(가계·거시 연구소 대표), 이정택 동국대학교 경제학과 교수(가계·거시 연구소 부대표). 두 번째 언급부터는 &lsquo;임 교수&rsquo;, &lsquo;이 교수&rsquo;처럼 줄여 씁니다.</li>
+<li><b>기관명</b>본문은 &lsquo;가계·거시 연구소&rsquo;, 기사 제목 약칭은 &lsquo;가계거시硏&rsquo;입니다.</li>
+<li><b>출처</b>원 논문을 먼저 적고, 이어서 &lsquo;해설: 가계·거시 연구소 브리프(발간 연·월)&rsquo;로 적어 주세요.</li>
+<li><b>연구소 성격</b>동국대학교 경제학과 교수들이 세워 운영하는 독립 연구 미디어로, 뜻을 같이하는 연구자들과 함께 넓혀 갑니다. 동국대학교가 운영하거나 보증하는 기관은 아닙니다.</li>
+<li><b>투명성</b>연구용역으로 수행한 연구는 해당 브리프에 의뢰 기관을 밝힙니다. 재원과 이해상충 정보는 확정되는 대로 이 자리에 공개합니다.</li>
+</ul>
+<button class="copy" type="button" data-copy="임태준 동국대학교 경제학과 교수(가계·거시 연구소 대표)" style="align-self:start">대표 표기 복사</button>
 </div>
 <div class="press-cta">
 <a class="btn pri" href="#subscribe" data-role="r-press">기자용으로 구독하기</a>
