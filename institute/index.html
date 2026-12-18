@@ -199,6 +199,16 @@ section[id],form[id]{scroll-margin-top:84px}
 .lane.inv a{background:var(--hl);color:#101a33}
 @media (max-width:860px){.lanes{grid-template-columns:1fr;padding-bottom:60px}}
 </style>
+<style>
+.lanes-sec{padding-top:80px;background:var(--paper)}
+.lanes-head{margin-bottom:28px}
+.lanes-head .mono{margin:0;color:var(--act)}
+.lanes-head h2{margin:6px 0 6px;font-family:var(--display);font-weight:800;font-size:clamp(24px,3vw,32px);letter-spacing:-.02em}
+.lanes-head p.sub{margin:0;color:var(--muted);font-size:15px}
+@media (max-width:860px){.lanes-sec{padding-top:56px}}
+</style>
+<section class="lanes-sec" aria-labelledby="lanes-h">
+<div class="wrap lanes-head"><p class="mono">이용 안내 · Who it's for</p><h2 id="lanes-h">필요하신 자료로 바로 안내합니다</h2><p class="sub">하시는 일에 맞는 카드를 고르시면 해당 자료가 있는 곳으로 이동합니다.</p></div>
 <div class="wrap lanes">
 <article class="lane inv" data-lane="r-press">
 <p class="mono">기자용 · <span class="nw">For press</span></p>
@@ -231,6 +241,7 @@ section[id],form[id]{scroll-margin-top:84px}
 <a href="#researchers" data-role="r-policy">연구 소개 신청 안내 →</a>
 </article>
 </div>
+</section>
 
 <style>
 
@@ -1598,7 +1609,7 @@ h1,h2,h3{letter-spacing:-.03em}
 </style>
 <style>
 /* 연구 서재: 3:4 표지, 예시 네 권, 분야 그림으로 표지 구분 */
-.shelf{padding:72px 0 52px;background:var(--surface);border-bottom:1px solid var(--line);overflow:hidden}
+.shelf{padding:72px 0 56px;background:var(--surface);overflow:hidden}
 .shelf-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px 32px}
 .shelf-head .mono{margin:0;color:var(--act)}
 .shelf-head h2{margin:6px 0 6px;font-family:var(--display);font-weight:800;font-size:clamp(24px,3vw,32px)}
@@ -1610,7 +1621,7 @@ h1,h2,h3{letter-spacing:-.03em}
 .shelf-stage{perspective:1200px;margin-top:16px;max-width:1240px;margin-left:auto;margin-right:auto}
 .shelf-track{display:flex;gap:0;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:44px calc(50% - 120px) 50px;transform-style:preserve-3d;outline:none}
 .shelf-track::-webkit-scrollbar{display:none}
-.cv{flex:0 0 240px;aspect-ratio:3/4;scroll-snap-align:center;position:relative;border:0;padding:0;margin:0 -14px;background:none;cursor:pointer;text-align:left;transform-style:preserve-3d;transition:transform .45s cubic-bezier(.2,.7,.2,1),opacity .35s ease;will-change:transform}
+.cv{flex:0 0 240px;aspect-ratio:3/4;scroll-snap-align:center;position:relative;border:0;padding:0;margin:0 22px;background:none;cursor:pointer;text-align:left;transform-style:preserve-3d;transition:transform .45s cubic-bezier(.2,.7,.2,1),opacity .35s ease;will-change:transform}
 .cv .pg{position:absolute;inset:0;border-radius:3px 6px 6px 3px;overflow:hidden;display:flex;flex-direction:column;background:#fff;color:#0c1a30;box-shadow:0 1px 2px rgba(6,20,45,.12),0 14px 26px rgba(6,20,45,.16)}
 .cv .art{position:relative;flex:0 0 50%;background-size:cover;background-repeat:no-repeat;background-color:#eef3fa}
 .cv .art::after{content:"";position:absolute;left:0;right:0;bottom:0;height:4px;background:var(--fc,#0a5bd3)}
@@ -1627,7 +1638,7 @@ h1,h2,h3{letter-spacing:-.03em}
 .shelf-dots{display:flex;justify-content:center;gap:6px;margin:0}
 .shelf-dots i{width:6px;height:6px;border-radius:3px;background:var(--line);transition:width .3s,background .3s}
 .shelf-dots i.on{width:20px;background:var(--act)}
-@media (max-width:600px){.cv{flex-basis:186px;margin:0 -12px}.shelf-track{padding-left:calc(50% - 93px);padding-right:calc(50% - 93px)}.cv .h{font-size:14px}.sall{display:none}}
+@media (max-width:600px){.cv{flex-basis:186px;margin:0 10px}.shelf-track{padding-left:calc(50% - 93px);padding-right:calc(50% - 93px)}.cv .h{font-size:14px}.sall{display:none}}
 </style>
 <script>
 (()=>{const tr=document.getElementById('shelf-track');if(!tr)return;
@@ -1650,9 +1661,9 @@ pick.forEach((a,i)=>{const b=document.createElement('button');b.type='button';b.
  const d=document.createElement('i');cnt.appendChild(d)});
 const cs=[...tr.children],dots=[...cnt.children];let cur=0,raf=0;
 function paint(){raf=0;const r=tr.getBoundingClientRect(),cx=r.left+r.width/2;let best=1e9,bi=0;
- cs.forEach((c,i)=>{const w=c.offsetWidth||1,q=c.getBoundingClientRect();const d=(q.left+q.width/2-cx)/(w*0.86);
+ cs.forEach((c,i)=>{const w=c.offsetWidth||1,q=c.getBoundingClientRect();const d=(q.left+q.width/2-cx)/(w+44);
   if(Math.abs(d)<best){best=Math.abs(d);bi=i}const a=Math.abs(d),sg=Math.sign(d);
-  const rot=rm.matches?0:-sg*Math.min(a,1)*48,z=rm.matches?0:-Math.min(a,3)*110,sc=a<1?1.1-.18*a:.92-.04*Math.min(a-1,2);
+  const rot=rm.matches?0:-sg*Math.min(a,1)*18,z=rm.matches?0:-Math.min(a,3)*60,sc=a<1?1.08-.2*a:.88-.04*Math.min(a-1,2);
   c.style.transform='translateZ('+z+'px) rotateY('+rot+'deg) scale('+sc+')';c.style.zIndex=String(100-Math.round(a*10));
   const op=a<1.6?1:a<2.4?1-(a-1.6)*0.9:0;c.style.opacity=op.toFixed(2);c.classList.toggle('far',a>2.3)});
  cs.forEach((c,i)=>c.classList.toggle('on',i===bi));dots.forEach((d,i)=>d.classList.toggle('on',i===bi));cur=bi}
