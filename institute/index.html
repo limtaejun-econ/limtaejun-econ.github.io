@@ -1785,6 +1785,16 @@ const st=Math.min(2,cs.length-1);requestAnimationFrame(()=>{tr.scrollLeft=cs[st]
  background:linear-gradient(118deg,transparent 40%,rgba(76,195,255,.85) 40%,rgba(76,195,255,.85) 41.4%,transparent 41.4%,
   transparent 55%,rgba(143,214,255,.16) 55%,rgba(143,214,255,.16) 66%,transparent 66%,
   transparent 78%,rgba(10,91,211,.55) 78%,rgba(10,91,211,.55) 88%,transparent 88%)}
+/* 사선 애니메이션: 처음에 패널과 띠가 오른쪽에서 밀려 들어오고, 이후 가끔 빛줄기가 사선을 따라 지나간다 */
+.cover::before{background:linear-gradient(118deg,transparent 42%,rgba(255,255,255,.22) 50%,transparent 58%),
+  linear-gradient(118deg,rgba(76,195,255,.10),rgba(10,91,211,.42) 60%,rgba(15,95,204,.65)),
+  repeating-linear-gradient(-62deg,rgba(255,255,255,.05) 0 1px,transparent 1px 22px);
+ background-size:260% 100%,100% 100%,auto;background-repeat:no-repeat,no-repeat,repeat;background-position:160% 0,0 0,0 0;
+ animation:cvPanel .9s cubic-bezier(.2,.8,.2,1) both,cvGlint 7s 1.4s ease-in-out infinite}
+.cover::after{animation:cvStripe 1.1s .18s cubic-bezier(.2,.8,.2,1) both}
+@keyframes cvPanel{from{transform:translateX(22%);opacity:0}to{transform:none;opacity:1}}
+@keyframes cvStripe{from{transform:translateX(38%);opacity:0}to{transform:none;opacity:1}}
+@keyframes cvGlint{0%{background-position:160% 0,0 0,0 0}28%,100%{background-position:-60% 0,0 0,0 0}}
 @media (max-width:1180px){.cover::before,.cover::after{display:none}}
 </style>
 </body>
