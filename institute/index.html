@@ -1641,7 +1641,7 @@ h1,h2,h3{letter-spacing:-.03em}
 .sbtn{width:42px;height:42px;border-radius:50%;border:1px solid var(--line);background:var(--paper);cursor:pointer;font-size:18px;line-height:1;color:var(--ink)}
 .sbtn:hover{border-color:var(--act);color:var(--act)}
 .sall{margin-left:8px;font-weight:700;font-size:14.5px;text-decoration:none;color:var(--act)}
-.shelf-stage{perspective:1200px;margin-top:16px;max-width:1240px;margin-left:auto;margin-right:auto}
+.shelf-stage{perspective:1200px;margin-top:16px;max-width:1440px;margin-left:auto;margin-right:auto}
 .shelf-track{display:flex;gap:0;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:44px calc(50% - 120px) 50px;transform-style:preserve-3d;outline:none}
 .shelf-track::-webkit-scrollbar{display:none}
 .cv{flex:0 0 240px;aspect-ratio:3/4;scroll-snap-align:center;position:relative;border:0;padding:0;margin:0 22px;background:none;cursor:pointer;text-align:left;transform-style:preserve-3d;transition:transform .45s cubic-bezier(.2,.7,.2,1),opacity .35s ease;will-change:transform}
@@ -1666,9 +1666,9 @@ h1,h2,h3{letter-spacing:-.03em}
 <script>
 (()=>{const tr=document.getElementById('shelf-track');if(!tr)return;
 const all=[...document.querySelectorAll('.bgrid .bc')];if(!all.length){tr.closest('.shelf').hidden=true;return}
-/* 분야를 돌아가며 골라 4편만 싣는다(예시) */
+/* 분야를 돌아가며 골라 5편만 싣는다(예시), 가운데 표지 양옆에 두 권씩 */
 const by={},order=[];all.forEach(a=>{const f=a.dataset.a||'x';if(!by[f]){by[f]=[];order.push(f)}by[f].push(a)});
-const pick=[];for(let r=0;pick.length<4&&r<all.length;r++)for(const f of order){if(by[f][r]&&pick.length<4)pick.push(by[f][r])}
+const pick=[];for(let r=0;pick.length<5&&r<all.length;r++)for(const f of order){if(by[f][r]&&pick.length<5)pick.push(by[f][r])}
 const art=f=>{const im=document.querySelector('.ft[data-a="'+f+'"] img');return im?im.getAttribute('src'):''};
 const pos=['50% 50%','20% 40%','80% 45%','50% 20%'],seen={};
 const cnt=document.getElementById('shelf-count');cnt.className='shelf-dots';cnt.removeAttribute('aria-live');
@@ -1688,7 +1688,7 @@ function paint(){raf=0;const r=tr.getBoundingClientRect(),cx=r.left+r.width/2;le
   if(Math.abs(d)<best){best=Math.abs(d);bi=i}const a=Math.abs(d),sg=Math.sign(d);
   const rot=rm.matches?0:-sg*Math.min(a,1)*18,z=rm.matches?0:-Math.min(a,3)*60,sc=a<1?1.08-.2*a:.88-.04*Math.min(a-1,2);
   c.style.transform='translateZ('+z+'px) rotateY('+rot+'deg) scale('+sc+')';c.style.zIndex=String(100-Math.round(a*10));
-  const op=a<1.6?1:a<2.4?1-(a-1.6)*0.9:0;c.style.opacity=op.toFixed(2);c.classList.toggle('far',a>2.3)});
+  const op=a<2.2?1:a<2.9?1-(a-2.2)*1.4:0;c.style.opacity=op.toFixed(2);c.classList.toggle('far',a>2.8)});
  cs.forEach((c,i)=>c.classList.toggle('on',i===bi));dots.forEach((d,i)=>d.classList.toggle('on',i===bi));cur=bi}
 const ask=()=>{if(!raf)raf=requestAnimationFrame(paint)};
 tr.addEventListener('scroll',ask,{passive:true});addEventListener('resize',ask);
@@ -1703,7 +1703,7 @@ tr.addEventListener('click',e=>{const c=e.target.closest('.cv');if(!c)return;con
 let dn=null;tr.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse')return;dn={x:e.clientX,l:tr.scrollLeft,m:false}});
 addEventListener('pointermove',e=>{if(!dn)return;const dx=e.clientX-dn.x;if(Math.abs(dx)>4){dn.m=true;tr.style.scrollSnapType='none';tr.scrollLeft=dn.l-dx}});
 addEventListener('pointerup',()=>{if(!dn)return;const m=dn.m;dn=null;tr.style.scrollSnapType='';if(m){paint();go(cur);tr.addEventListener('click',ev=>{ev.stopPropagation();ev.preventDefault()},{capture:true,once:true})}});
-const st=Math.min(1,cs.length-1);requestAnimationFrame(()=>{tr.scrollLeft=cs[st].offsetLeft+cs[st].offsetWidth/2-tr.clientWidth/2;paint()});
+const st=Math.min(2,cs.length-1);requestAnimationFrame(()=>{tr.scrollLeft=cs[st].offsetLeft+cs[st].offsetWidth/2-tr.clientWidth/2;paint()});
 })();
 </script>
 <style>
