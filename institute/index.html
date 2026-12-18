@@ -174,7 +174,7 @@ section[id],form[id]{scroll-margin-top:84px}
 
 <section id="shelf" class="shelf" aria-labelledby="shelf-h">
 <div class="wrap shelf-head">
-<div><p class="mono">연구 서재 · Library</p><h2 id="shelf-h">연구소 브리프와 연구</h2><p class="shelf-sub">표지를 옆으로 넘겨 보세요. 가운데 표지를 누르면 아카이브에서 그 연구를 찾아 드립니다.</p></div>
+<div><p class="mono">연구 서재 · Library</p><h2 id="shelf-h">연구소 브리프와 연구</h2><p class="shelf-sub">분야별 주요 연구를 골라 모았습니다. 옆으로 넘겨 보고, 가운데 표지를 누르면 아카이브에서 그 연구를 찾아 드립니다.</p></div>
 <div class="shelf-nav"><button type="button" class="sbtn" data-dir="-1" aria-label="이전 표지">&#8592;</button><button type="button" class="sbtn" data-dir="1" aria-label="다음 표지">&#8594;</button><a href="#briefs" class="sall">전체보기 →</a></div>
 </div>
 <div class="shelf-stage"><div class="shelf-track" id="shelf-track" tabindex="0" aria-label="연구 표지 목록"></div></div>
@@ -1600,55 +1600,65 @@ h1,h2,h3{letter-spacing:-.03em}
 @media (max-width:520px){.mem{grid-template-columns:64px minmax(0,1fr);gap:12px}.mem img{width:64px}.mem h3 small{display:block;margin:2px 0 0}}
 </style>
 <style>
-/* 연구 서재: 가로로 넘기는 3D 표지 */
-.shelf{padding:72px 0 56px;background:var(--surface);border-bottom:1px solid var(--line);overflow:hidden}
+/* 연구 서재: 3:4 표지, 예시 네 권, 분야 그림으로 표지 구분 */
+.shelf{padding:72px 0 52px;background:var(--surface);border-bottom:1px solid var(--line);overflow:hidden}
 .shelf-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px 32px}
 .shelf-head .mono{margin:0;color:var(--act)}
 .shelf-head h2{margin:6px 0 6px;font-family:var(--display);font-weight:800;font-size:clamp(24px,3vw,32px)}
-.shelf-sub{margin:0;color:var(--muted);font-size:15px}
+.shelf-sub{margin:0;color:var(--muted);font-size:15px;max-width:560px}
 .shelf-nav{display:flex;align-items:center;gap:8px}
 .sbtn{width:42px;height:42px;border-radius:50%;border:1px solid var(--line);background:var(--paper);cursor:pointer;font-size:18px;line-height:1;color:var(--ink)}
 .sbtn:hover{border-color:var(--act);color:var(--act)}
 .sall{margin-left:8px;font-weight:700;font-size:14.5px;text-decoration:none;color:var(--act)}
-.shelf-stage{perspective:1100px;margin-top:20px}
-.shelf-track{display:flex;gap:6px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:40px calc(50% - 115px) 46px;transform-style:preserve-3d;outline:none}
+.shelf-stage{perspective:1200px;margin-top:16px;max-width:1240px;margin-left:auto;margin-right:auto}
+.shelf-track{display:flex;gap:0;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:44px calc(50% - 120px) 50px;transform-style:preserve-3d;outline:none}
 .shelf-track::-webkit-scrollbar{display:none}
-.cv{flex:0 0 230px;height:318px;scroll-snap-align:center;position:relative;border:0;padding:0;margin:0;background:none;cursor:pointer;text-align:left;transform-style:preserve-3d;transition:transform .35s ease,opacity .35s ease,filter .35s ease;will-change:transform}
-.cv .pg{position:absolute;inset:0;border-radius:4px 8px 8px 4px;overflow:hidden;display:flex;flex-direction:column;padding:22px 20px 18px 26px;color:#fff;background:linear-gradient(160deg,#0a3a86,#06204a);box-shadow:0 2px 4px rgba(6,20,45,.18),0 18px 30px rgba(6,20,45,.18)}
-.cv .pg::before{content:"";position:absolute;left:0;top:0;bottom:0;width:8px;background:var(--fc,#4cc3ff)}
-.cv .pg::after{content:"";position:absolute;left:8px;top:0;bottom:0;width:2px;background:rgba(255,255,255,.18)}
-.cv .ser{font-size:11px;font-weight:700;letter-spacing:.06em;color:#9fd9ff}
-.cv .fld{margin-top:16px;display:inline-block;align-self:flex-start;font-size:11.5px;font-weight:700;padding:3px 8px;border-radius:3px;background:var(--fc,#4cc3ff);color:#fff}
-.cv .h{margin:12px 0 0;font-family:var(--display);font-size:18px;font-weight:800;line-height:1.38;letter-spacing:-.03em;display:-webkit-box;-webkit-line-clamp:6;-webkit-box-orient:vertical;overflow:hidden;word-break:keep-all}
-.cv .stt{margin-top:auto;font-size:12px;color:#c9dcf5;border-top:1px solid rgba(255,255,255,.2);padding-top:10px;display:flex;justify-content:space-between;gap:8px}
-.cv:nth-child(3n+2) .pg{background:linear-gradient(160deg,#ffffff,#eef3fa);color:#0c1a30}
-.cv:nth-child(3n+2) .ser{color:#0a5bd3}.cv:nth-child(3n+2) .stt{color:#556178;border-top-color:#dfe5ee}
-.cv:nth-child(3n+2) .pg::after{background:rgba(12,26,48,.08)}
-.cv.on .pg{box-shadow:0 4px 8px rgba(6,20,45,.2),0 30px 50px rgba(6,20,45,.28)}
+.cv{flex:0 0 240px;aspect-ratio:3/4;scroll-snap-align:center;position:relative;border:0;padding:0;margin:0 -14px;background:none;cursor:pointer;text-align:left;transform-style:preserve-3d;transition:transform .45s cubic-bezier(.2,.7,.2,1),opacity .35s ease;will-change:transform}
+.cv .pg{position:absolute;inset:0;border-radius:3px 6px 6px 3px;overflow:hidden;display:flex;flex-direction:column;background:#fff;color:#0c1a30;box-shadow:0 1px 2px rgba(6,20,45,.12),0 14px 26px rgba(6,20,45,.16)}
+.cv .art{position:relative;flex:0 0 50%;background-size:cover;background-repeat:no-repeat;background-color:#eef3fa}
+.cv .art::after{content:"";position:absolute;left:0;right:0;bottom:0;height:4px;background:var(--fc,#0a5bd3)}
+.cv .ser{position:absolute;left:14px;top:12px;font-size:10px;font-weight:700;letter-spacing:.05em;color:#0c1a30;background:rgba(255,255,255,.92);padding:3px 7px;border-radius:2px}
+.cv .txt{flex:1;display:flex;flex-direction:column;padding:14px 16px 12px}
+.cv .fld{font-size:11px;font-weight:700;color:var(--fc,#0a5bd3);letter-spacing:.02em}
+.cv .h{margin:6px 0 0;font-family:var(--display);font-size:15.5px;font-weight:800;line-height:1.38;letter-spacing:-.03em;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;word-break:keep-all}
+.cv .stt{margin-top:auto;font-size:11px;color:#6a7590;display:flex;justify-content:space-between;gap:8px;padding-top:8px;border-top:1px solid #e4e9f1}
+.cv.dk .pg{background:#0a2a5e;color:#fff}.cv.dk .stt{color:#b9cbe6;border-top-color:rgba(255,255,255,.18)}
+.cv.dk .fld{color:#8fd6ff}
+.cv.on .pg{box-shadow:0 2px 6px rgba(6,20,45,.18),0 28px 48px rgba(6,20,45,.26)}
+.cv.far{pointer-events:none}
 .cv:focus-visible{outline:none}.cv:focus-visible .pg{outline:3px solid var(--act);outline-offset:3px}
-.shelf-count{text-align:center;margin:0;color:var(--muted);font-size:12.5px}
-@media (max-width:600px){.cv{flex-basis:190px;height:264px}.shelf-track{padding-left:calc(50% - 95px);padding-right:calc(50% - 95px)}.cv .h{font-size:16px}.sall{display:none}}
+.shelf-dots{display:flex;justify-content:center;gap:6px;margin:0}
+.shelf-dots i{width:6px;height:6px;border-radius:3px;background:var(--line);transition:width .3s,background .3s}
+.shelf-dots i.on{width:20px;background:var(--act)}
+@media (max-width:600px){.cv{flex-basis:186px;margin:0 -12px}.shelf-track{padding-left:calc(50% - 93px);padding-right:calc(50% - 93px)}.cv .h{font-size:14px}.sall{display:none}}
 </style>
 <script>
 (()=>{const tr=document.getElementById('shelf-track');if(!tr)return;
-const src=[...document.querySelectorAll('.bgrid .bc')];if(!src.length){tr.closest('.shelf').hidden=true;return}
-const cnt=document.getElementById('shelf-count');
+const all=[...document.querySelectorAll('.bgrid .bc')];if(!all.length){tr.closest('.shelf').hidden=true;return}
+/* 분야를 돌아가며 골라 4편만 싣는다(예시) */
+const by={},order=[];all.forEach(a=>{const f=a.dataset.a||'x';if(!by[f]){by[f]=[];order.push(f)}by[f].push(a)});
+const pick=[];for(let r=0;pick.length<4&&r<all.length;r++)for(const f of order){if(by[f][r]&&pick.length<4)pick.push(by[f][r])}
+const art=f=>{const im=document.querySelector('.ft[data-a="'+f+'"] img');return im?im.getAttribute('src'):''};
+const pos=['50% 50%','20% 40%','80% 45%','50% 20%'],seen={};
+const cnt=document.getElementById('shelf-count');cnt.className='shelf-dots';cnt.removeAttribute('aria-live');
 const rm=matchMedia('(prefers-reduced-motion: reduce)');
-src.forEach((a,i)=>{const b=document.createElement('button');b.type='button';b.className='cv';
- const f=a.dataset.a||'';b.style.setProperty('--fc','var(--c-'+f+')');
+pick.forEach((a,i)=>{const b=document.createElement('button');b.type='button';b.className='cv'+(i%2===1?' dk':'');
+ const f=a.dataset.a||'';const n=seen[f]=(seen[f]||0)+1;b.style.setProperty('--fc','var(--c-'+f+')');
  const m=a.querySelectorAll('.meta span');const t=(a.querySelector('h3')||{}).textContent||'';
  b.dataset.t=t;b.setAttribute('aria-label',t);
- b.innerHTML='<span class="pg"><span class="ser">가계·거시 연구소</span><span class="fld"></span><span class="h"></span><span class="stt"><span></span><span>'+String(i+1).padStart(2,'0')+'</span></span></span>';
+ b.innerHTML='<span class="pg"><span class="art"><span class="ser">가계·거시 연구소</span></span><span class="txt"><span class="fld"></span><span class="h"></span><span class="stt"><span></span><span>'+String(i+1).padStart(2,'0')+'</span></span></span></span>';
+ const ar=b.querySelector('.art'),u=art(f);if(u){ar.style.backgroundImage='url("'+u+'")';ar.style.backgroundPosition=pos[(n-1)%pos.length]}
  b.querySelector('.fld').textContent=m[0]?m[0].textContent:'';b.querySelector('.h').textContent=t;
- b.querySelector('.stt span').textContent=m[1]?m[1].textContent:'';tr.appendChild(b)});
-const cs=[...tr.children];let cur=0,raf=0;
+ b.querySelector('.stt span').textContent=m[1]?m[1].textContent:'';tr.appendChild(b);
+ const d=document.createElement('i');cnt.appendChild(d)});
+const cs=[...tr.children],dots=[...cnt.children];let cur=0,raf=0;
 function paint(){raf=0;const r=tr.getBoundingClientRect(),cx=r.left+r.width/2;let best=1e9,bi=0;
- cs.forEach((c,i)=>{const q=c.getBoundingClientRect(),w=q.width||1;let d=(q.left+q.width/2-cx)/w;
-  if(Math.abs(d)<best){best=Math.abs(d);bi=i}const a=Math.min(Math.abs(d),3),sg=Math.sign(d);
-  const rot=rm.matches?0:-sg*Math.min(a,1)*42,z=rm.matches?0:-a*90,sc=a<1?1.12-0.2*a:Math.max(.78,.92-.07*(a-1));
+ cs.forEach((c,i)=>{const w=c.offsetWidth||1,q=c.getBoundingClientRect();const d=(q.left+q.width/2-cx)/(w*0.86);
+  if(Math.abs(d)<best){best=Math.abs(d);bi=i}const a=Math.abs(d),sg=Math.sign(d);
+  const rot=rm.matches?0:-sg*Math.min(a,1)*48,z=rm.matches?0:-Math.min(a,3)*110,sc=a<1?1.1-.18*a:.92-.04*Math.min(a-1,2);
   c.style.transform='translateZ('+z+'px) rotateY('+rot+'deg) scale('+sc+')';c.style.zIndex=String(100-Math.round(a*10));
-  c.style.opacity=String(a>2.6?.35:1-.18*Math.max(0,a-1))});
- cs.forEach((c,i)=>c.classList.toggle('on',i===bi));cur=bi;cnt.textContent=(bi+1)+' / '+cs.length}
+  const op=a<1.6?1:a<2.4?1-(a-1.6)*0.9:0;c.style.opacity=op.toFixed(2);c.classList.toggle('far',a>2.3)});
+ cs.forEach((c,i)=>c.classList.toggle('on',i===bi));dots.forEach((d,i)=>d.classList.toggle('on',i===bi));cur=bi}
 const ask=()=>{if(!raf)raf=requestAnimationFrame(paint)};
 tr.addEventListener('scroll',ask,{passive:true});addEventListener('resize',ask);
 function go(i){i=Math.max(0,Math.min(cs.length-1,i));const c=cs[i];tr.scrollTo({left:c.offsetLeft+c.offsetWidth/2-tr.clientWidth/2,behavior:rm.matches?'auto':'smooth'})}
@@ -1656,13 +1666,13 @@ document.querySelectorAll('.sbtn').forEach(b=>b.addEventListener('click',()=>go(
 tr.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();go(cur+1)}if(e.key==='ArrowLeft'){e.preventDefault();go(cur-1)}});
 tr.addEventListener('click',e=>{const c=e.target.closest('.cv');if(!c)return;const i=cs.indexOf(c);
  if(i!==cur){go(i);return}
- const q=document.getElementById('brief-q');const all=document.getElementById('fa-all');if(all&&!all.checked)all.click();
+ const q=document.getElementById('brief-q');const fa=document.getElementById('fa-all');if(fa&&!fa.checked)fa.click();
  if(q){q.value=c.dataset.t;q.dispatchEvent(new Event('input',{bubbles:true}))}
  const sec=document.getElementById('briefs');if(sec)sec.scrollIntoView({behavior:rm.matches?'auto':'smooth'})});
 let dn=null;tr.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse')return;dn={x:e.clientX,l:tr.scrollLeft,m:false}});
 addEventListener('pointermove',e=>{if(!dn)return;const dx=e.clientX-dn.x;if(Math.abs(dx)>4){dn.m=true;tr.style.scrollSnapType='none';tr.scrollLeft=dn.l-dx}});
 addEventListener('pointerup',()=>{if(!dn)return;const m=dn.m;dn=null;tr.style.scrollSnapType='';if(m){paint();go(cur);tr.addEventListener('click',ev=>{ev.stopPropagation();ev.preventDefault()},{capture:true,once:true})}});
-requestAnimationFrame(()=>{go(Math.min(2,cs.length-1));tr.scrollLeft=cs[Math.min(2,cs.length-1)].offsetLeft+cs[0].offsetWidth/2-tr.clientWidth/2;paint()});
+const st=Math.min(1,cs.length-1);requestAnimationFrame(()=>{tr.scrollLeft=cs[st].offsetLeft+cs[st].offsetWidth/2-tr.clientWidth/2;paint()});
 })();
 </script>
 </body>
