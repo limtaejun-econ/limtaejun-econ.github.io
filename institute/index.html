@@ -578,6 +578,17 @@ section[id],form[id]{scroll-margin-top:84px}
  #policy .pol-items>li,#policy .pol-tw{break-inside:avoid}
  #policy .pol-tw{overflow:visible}
 }
+.pol-sheet .pol-more{display:none!important}
+.pol-fold{position:relative}
+.pol-fold.cut{max-height:600px;overflow:hidden}
+.pol-fold.cut::after{content:"";position:absolute;left:0;right:0;bottom:0;height:140px;background:linear-gradient(rgba(255,255,255,0),var(--paper) 88%);pointer-events:none}
+.pol-unfold{display:flex;flex-direction:column;align-items:center;gap:2px;width:100%;max-width:520px;margin:18px auto 0;padding:13px 20px;border:1.5px solid var(--act);border-radius:8px;background:var(--surface);color:var(--act);font:inherit;font-weight:700;font-size:15.5px;cursor:pointer}
+.pol-unfold:hover{background:var(--act);color:#fff}.pol-unfold:hover small{color:inherit}
+.pol-unfold small{display:block;font-weight:400;font-size:12.5px;color:var(--muted)}
+.pol-unfold .c{display:none}.pol-unfold[aria-expanded="true"] .o{display:none}.pol-unfold[aria-expanded="true"] .c{display:inline}
+.pol-unfold[hidden]{display:none}
+@media (max-width:860px){.pol-fold.cut{max-height:640px}}
+@media print{.pol-fold.cut{max-height:none;overflow:visible}.pol-fold.cut::after,.pol-unfold{display:none}}
 </style>
 <section id="policy" class="sec">
 <div class="wrap">
@@ -588,6 +599,7 @@ section[id],form[id]{scroll-margin-top:84px}
 <p>연구 결과를 정책 담당자가 바로 이해하고 내부 보고, 국회 답변, 예산 요구에 그대로 쓸 수 있도록 매번 같은 양식으로 정리합니다. 아래는 그 양식의 1쪽 견본입니다. 숫자 자리(○○)는 브리프를 발간할 때 채웁니다.</p>
 </div>
 
+<div class="pol-fold cut" id="pol-fold">
 <div class="pol-grid">
 <!-- A. 브리프 견본 1쪽 -->
 <article class="pol-sheet" aria-labelledby="pol-title">
@@ -598,7 +610,7 @@ section[id],form[id]{scroll-margin-top:84px}
 <p class="pol-field">공적보험·안전망</p>
 <h3 id="pol-title">상병수당 도입의 거시·후생 효과</h3>
 
-<input type="checkbox" id="pol-more" class="pol-more-in">
+<input type="checkbox" id="pol-more" class="pol-more-in" checked hidden>
 <ol class="pol-items">
 <li>
 <h4>무엇과 무엇을 비교했나</h4>
@@ -731,6 +743,8 @@ section[id],form[id]{scroll-margin-top:84px}
 </div>
 </div>
 
+</div>
+<button type="button" class="pol-unfold" aria-controls="pol-fold" aria-expanded="false"><span class="o">견본 전체와 활용 자료 펼치기<small>재정 · 결과 범위 · 유의점 · 붙여 넣기 · 인용 안내 · 용어 풀이</small></span><span class="c">접기</span></button>
 <!-- E. 신뢰 표시 -->
 <div class="pol-trust">
 <p class="mono">신뢰 표시</p>
@@ -1009,8 +1023,9 @@ section[id],form[id]{scroll-margin-top:84px}
 <div class="ab-intro">
 <p class="mono">소개 · About</p>
 <h2>가계·거시 연구소</h2>
-<p class="pitch">같은 정책이 어떤 집에는 기회가 되고, 어떤 집에는 부담이 됩니다. 가계·거시 연구소는 <span class="hl">그 차이가 누구에게 얼마나 생기는지</span> 숫자로 따집니다.</p>
-<p>소득, 자산, 나이, 집이 있는지가 저마다 다른 수많은 가계를 모형 경제 안에 넣고, 집값, 금리, 보험, 인구 구조가 바뀌면 각 가계와 경제 전체가 어떻게 달라지는지 계산합니다. 학계에서는 이 방법을 &lsquo;이질적 경제주체 거시모형(HA-DSGE)&rsquo;이라고 부릅니다. 여기에 실제 가계 자료로 정책 효과를 확인하는 실증 연구를 더합니다. 그래서 내놓는 숫자는 앞날을 맞히는 전망이 아니라, 정책을 바꿨을 때와 바꾸지 않았을 때를 견준 추정치입니다.</p>
+<p class="pitch">논문은 깊지만 늦게 닿고, 뉴스는 빠르지만 얕습니다. 가계·거시 연구소는 <span class="hl">그 사이를 잇는 연구 미디어</span>입니다.</p>
+<p>집값, 금리, 보험, 인구 구조가 바뀔 때 어느 집이 얻고 어느 집이 잃는지, 경제학자들이 경제 모형과 실제 가계 데이터로 따집니다. 결과는 논문에서 끝내지 않습니다. 기자가 바로 인용할 브리프, 정책 담당자가 보고서에 옮길 1쪽 요약, 1분이면 읽히는 카드뉴스와 숏폼으로 다시 씁니다.</p>
+<p>우리가 내놓는 숫자는 앞날을 맞히는 예언이 아니라, 정책을 바꿨을 때와 바꾸지 않았을 때를 견준 추정치입니다. 그럴듯한 전망 대신 근거 있는 숫자로, 연구가 더 빨리, 더 멀리 닿게 합니다.</p>
 <ul class="topics" aria-label="이런 질문에 답합니다">
 <li>주택담보대출 연체를 줄이는 방법</li>
 <li>집을 담보로 한 자영업자의 자금 사정</li>
@@ -1266,6 +1281,14 @@ const fit=()=>{if(cb.checked)return;items.forEach(li=>li.classList.remove('pol-h
 cb.addEventListener('change',()=>{if(!cb.checked){fit();sh.scrollIntoView({block:'nearest'})}});
 let t;addEventListener('resize',()=>{clearTimeout(t);t=setTimeout(fit,150)});
 if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);addEventListener('load',fit);fit()})();
+/* 정책 견본: 좌우 상자를 함께 접고 한 번에 펼친다 */
+(()=>{const f=$('pol-fold'),b=document.querySelector('.pol-unfold');if(!f||!b)return;
+const hide=()=>{const cut=f.classList.contains('cut');f.querySelectorAll('a,button,[tabindex],input').forEach(el=>{if(!cut){el.removeAttribute('data-ti');if(el.dataset.ti0!==undefined){el.setAttribute('tabindex',el.dataset.ti0);delete el.dataset.ti0}return}
+ const r=el.getBoundingClientRect(),fr=f.getBoundingClientRect();if(r.top>fr.bottom-10){el.dataset.ti0=el.getAttribute('tabindex')||'0';el.setAttribute('tabindex','-1')}})};
+const set=open=>{f.classList.toggle('cut',!open);b.setAttribute('aria-expanded',String(open));if(!open)f.closest('section').scrollIntoView({block:'start'});setTimeout(hide)};
+b.addEventListener('click',()=>set(b.getAttribute('aria-expanded')!=='true'));
+const need=()=>{if(!f.classList.contains('cut'))return;const mh=parseFloat(getComputedStyle(f).maxHeight)||600;b.hidden=f.scrollHeight<=mh+40;if(b.hidden)f.classList.remove('cut');hide()};
+addEventListener('load',need);setTimeout(need,300)})();
 /* 상단 메뉴: 지금 보는 섹션 표시, 스크롤하면 얇아짐 */
 const topEl=document.querySelector('.top'),navEl=document.querySelector('.top nav'),navA=[...navEl.querySelectorAll('a')];
 const MAP={featured:'#featured',briefs:'#featured',press:'#press',share:'#share',researchers:'#researchers',about:'#about'};
