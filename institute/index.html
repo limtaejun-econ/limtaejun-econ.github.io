@@ -138,7 +138,7 @@ section[id],form[id]{scroll-margin-top:84px}
 <legend>어떤 분이신가요?</legend>
 <input class="chip-in" type="radio" name="role" id="r-press" checked><label class="chip" for="r-press">기자·언론인</label>
 <input class="chip-in" type="radio" name="role" id="r-gov"><label class="chip" for="r-gov">정책 담당자</label>
-<input class="chip-in" type="radio" name="role" id="r-creator"><label class="chip" for="r-creator">크리에이터·공유</label>
+<input class="chip-in" type="radio" name="role" id="r-creator"><label class="chip" for="r-creator">크리에이터</label>
 <input class="chip-in" type="radio" name="role" id="r-policy"><label class="chip" for="r-policy">연구자</label>
 <input class="chip-in" type="radio" name="role" id="r-reader"><label class="chip" for="r-reader">일반 독자</label>
 </fieldset>
@@ -149,6 +149,7 @@ section[id],form[id]{scroll-margin-top:84px}
 </div>
 <p class="sub-note" id="sub-note">새 브리프가 나올 때마다(많아야 한 달에 두 번) 1쪽 요약, 핵심 숫자와 인용 문장, 차트 원본을 메일로 보내 드립니다.</p>
 <p class="sub-status" id="sub-status" role="status" hidden></p>
+<p class="sub-priv">이메일 주소는 브리프 발송에만 쓰고, 메일마다 수신 거부 링크를 넣습니다.</p>
 </form>
 </div>
 <div class="hero-r">
@@ -156,13 +157,13 @@ section[id],form[id]{scroll-margin-top:84px}
 <div class="sheet back" aria-hidden="true"></div>
 <article class="sheet">
 <div class="bar"><p class="mono">프레스 킷 · 예시 화면</p><p class="mono">공적보험·안전망</p></div>
-<h2>상병수당의 거시경제·후생 효과</h2>
+<h2>상병수당 도입의 거시경제·후생 효과</h2>
 <p>근로자가 아파서 쉬는 동안 소득을 메워 주는 상병수당이 고용과 소비, 가계 후생을 어떻게 바꾸는지 계산합니다.</p>
 <blockquote><span class="hl draw">&ldquo;연구자가 확인한 인용 문장을 표시해 보내 드립니다.&rdquo;</span></blockquote>
 <ul class="nums">
-<li><b>○○%</b><span>핵심 숫자 ①</span></li>
-<li><b>○○</b><span>핵심 숫자 ②</span></li>
-<li><b>○○%p</b><span>핵심 숫자 ③</span></li>
+<li><b>○○%</b><span>고용 변화(현행 대비)</span></li>
+<li><b>○○%</b><span>가계 후생(소비등가)</span></li>
+<li><b>○○%</b><span>순재정비용(GDP 대비)</span></li>
 </ul>
 <p class="srcline">원 논문: 임태준, Global Economic Review (2026) · 해설: 가계·거시 연구소 브리프</p>
 <p class="lockline"><svg><use href="#i-lock"/></svg>핵심 숫자는 발간과 함께 누구나 볼 수 있고, 차트 원본과 1쪽 요약은 구독자에게 메일로 보냅니다</p>
@@ -213,7 +214,7 @@ section[id],form[id]{scroll-margin-top:84px}
 <article class="lane inv" data-lane="r-press">
 <p class="mono">기자용 · <span class="nw">For press</span></p>
 <h2>기사를 쓰신다면</h2>
-<ul><li>브리프마다 1쪽 요약과 핵심 숫자 3개</li><li>그대로 인용할 문장과 출처 표기</li><li>차트 원본(이미지·데이터 파일)</li><li>전문가 코멘트·인터뷰 요청</li></ul>
+<ul><li>브리프마다 1쪽 요약과 핵심 숫자 3개</li><li>그대로 인용할 문장과 출처 표기</li><li>차트 원본(이미지·데이터 파일)</li><li>전문가 코멘트·인터뷰 요청(창구 준비 중)</li></ul>
 <a href="#featured" data-role="r-press">프레스 킷 보기 →</a>
 </article>
 <article class="lane" data-lane="r-gov">
@@ -224,8 +225,8 @@ section[id],form[id]{scroll-margin-top:84px}
 </article>
 <article class="lane" data-lane="r-creator">
 <p class="mono">크리에이터용 · <span class="nw">For creators</span></p>
-<h2><span class="nw">인스타·숏폼에</span> <span class="nw">올리신다면</span></h2>
-<ul><li>규격별 카드뉴스를 만들어 바로 저장</li><li>올릴 문구와 해시태그를 한 번에 복사</li><li>출처 한 줄만 밝히면 자유롭게 사용</li></ul>
+<h2><span class="nw">영상·카드뉴스에</span> <span class="nw">쓰신다면</span></h2>
+<ul><li>규격별 카드뉴스를 만들어 바로 저장</li><li>올릴 문구와 해시태그를 한 번에 복사</li><li>출처를 밝히고 숫자를 고치지 않으면 자유롭게 사용</li><li>연구자 출연·인터뷰 요청(창구 준비 중)</li></ul>
 <a href="#share" data-role="r-creator">카드뉴스 만들기 →</a>
 </article>
 <article class="lane" data-lane="r-reader">
@@ -290,7 +291,7 @@ section[id],form[id]{scroll-margin-top:84px}
 </div>
 <div class="feat">
 <article class="pub">
-<p class="meta mono"><span>Vol.01</span><span>공적보험·안전망</span><span>Global Economic Review 2026</span></p>
+<p class="meta mono"><span>Vol.01</span><span>발간 예정</span><span>공적보험·안전망</span><span>Global Economic Review 2026</span></p>
 <h3>상병수당 도입의 거시경제·후생 효과</h3>
 <ol>
 <li>상병수당은 근로자가 아파서 일하지 못하는 동안 소득을 메워 주는 사회안전망입니다.</li>
@@ -298,20 +299,20 @@ section[id],form[id]{scroll-margin-top:84px}
 <li class="todo">핵심 결과 한 줄 자리. 발간 전 검토를 거쳐 채웁니다.</li>
 </ol>
 <ul class="nums" style="margin-top:22px">
-<li><b>○○%</b><span>핵심 숫자 ① · 발간 때 공개</span></li>
-<li><b>○○</b><span>핵심 숫자 ② · 발간 때 공개</span></li>
-<li><b>○○%p</b><span>핵심 숫자 ③ · 발간 때 공개</span></li>
+<li><b>○○%</b><span>고용 변화(현행 대비) · 발간 때 공개</span></li>
+<li><b>○○%</b><span>가계 후생(소비등가) · 발간 때 공개</span></li>
+<li><b>○○%</b><span>순재정비용(GDP 대비) · 발간 때 공개</span></li>
 </ul>
 <p style="margin:10px 0 0;font-size:13.5px;color:var(--muted)">핵심 숫자는 원 논문의 모형으로 계산한 추정치이며, 실측 통계가 아닙니다.</p>
 <div class="cite">
 <p class="mono">인용 문장 · 예시</p>
-<p><q><span class="hl">상병수당은 아파서 일을 쉬는 근로자의 소득을 지켜 주는 사회안전망입니다.</span></q></p>
-<button class="copy" type="button" data-copy="&quot;상병수당은 아파서 일을 쉬는 근로자의 소득을 지켜 주는 사회안전망입니다.&quot; (임태준 동국대학교 경제학과 교수, 가계·거시 연구소 대표)">문장 복사</button>
+<p><q><span class="hl">상병수당을 도입하면 모형상 현행보다 고용은 ○○%, 가계 후생은 ○○% 달라집니다.</span></q></p>
+<button class="copy" type="button" data-copy="&quot;상병수당을 도입하면 모형상 현행보다 고용은 ○○%, 가계 후생은 ○○% 달라집니다.&quot; (임태준 동국대학교 경제학과 교수, 가계·거시 연구소 대표)">문장 복사</button>
 </div>
 <div class="cite">
 <p class="mono">출처 표기</p>
-<p>원 논문: 임태준, &ldquo;Macroeconomic and Welfare Effects of Sick Leave Benefits,&rdquo; Global Economic Review (2026). / 해설: 가계·거시 연구소 브리프</p>
-<button class="copy" type="button" data-copy="원 논문: 임태준, &quot;Macroeconomic and Welfare Effects of Sick Leave Benefits,&quot; Global Economic Review (2026). / 해설: 가계·거시 연구소 브리프">출처 복사</button>
+<p>원 논문: 임태준, &ldquo;Macroeconomic and Welfare Effects of Sick Leave Benefits,&rdquo; Global Economic Review (2026). / 해설: 가계·거시 연구소 브리프(2026년 ○월)</p>
+<button class="copy" type="button" data-copy="원 논문: 임태준, &quot;Macroeconomic and Welfare Effects of Sick Leave Benefits,&quot; Global Economic Review (2026). / 해설: 가계·거시 연구소 브리프(2026년 ○월)">출처 복사</button>
 </div>
 <div class="acts">
 <a class="btn line" href="#share" data-topic="0">이 주제로 카드뉴스 만들기</a>
@@ -371,13 +372,24 @@ section[id],form[id]{scroll-margin-top:84px}
 <div class="head" data-no="02">
 <span class="stamp" aria-hidden="true">FOR PRESS</span>
 <p class="mono">기자용 · <span class="nw">For press</span></p>
-<h2>기자실: 프레스 킷·<span class="hl">자료 요청</span>·코멘트 문의</h2>
+<h2>기자실과 <span class="hl">프레스 킷</span></h2>
 <p>기자가 바로 인용하고 가져다 쓸 수 있게 자료를 정리해 둡니다. 핵심 숫자와 인용 문장은 이 화면에서 바로 보고, 1쪽 요약과 차트 원본은 구독 메일로 받으세요.</p>
+</div>
+<div class="cite cite-top">
+<p class="mono">인용 시 표기</p>
+<ul class="cite-l">
+<li><b>연구자</b>브리프에 적힌 집필 연구자의 이름과 직함으로 적어 주세요. 예: 임태준 동국대학교 경제학과 교수(가계·거시 연구소 대표), 이정택 동국대학교 경제학과 교수(가계·거시 연구소 부대표). 두 번째 언급부터는 &lsquo;임 교수&rsquo;, &lsquo;이 교수&rsquo;처럼 줄여 씁니다.</li>
+<li><b>기관명</b>본문은 &lsquo;가계·거시 연구소&rsquo;, 기사 제목 약칭은 &lsquo;가계거시硏&rsquo;입니다.</li>
+<li><b>출처</b>원 논문을 먼저 적고, 이어서 &lsquo;해설: 가계·거시 연구소 브리프(발간 연·월)&rsquo;로 적어 주세요.</li>
+<li><b>연구소 성격</b>동국대학교 경제학과 교수가 세우고 동료 연구자들과 함께 운영하는 연구 미디어로, 뜻을 같이하는 연구자들과 함께 넓혀 갑니다.</li>
+<li><b>투명성</b>연구용역으로 수행한 연구는 해당 브리프에 의뢰 기관을 밝힙니다. 재원과 이해상충 정보는 확정되는 대로 이 자리에 공개합니다.</li>
+</ul>
+<div class="cite-b"><button class="copy" type="button" data-copy="임태준 동국대학교 경제학과 교수(가계·거시 연구소 대표)">대표 표기 복사</button><button class="copy" type="button" data-copy="이정택 동국대학교 경제학과 교수(가계·거시 연구소 부대표)">부대표 표기 복사</button></div>
 </div>
 <div class="press">
 <div class="cmp-wrap">
 <table class="cmp">
-<caption class="mono">공개 범위 · 구성 제안</caption>
+<caption class="mono">공개 범위</caption>
 <thead><tr><th scope="col">자료</th><th scope="col">누구나</th><th scope="col" class="sub-col">구독자</th></tr></thead>
 <tbody>
 <tr><th scope="row">브리프 요약과 출처</th><td>✓</td><td class="sub-col">✓</td></tr>
@@ -386,13 +398,13 @@ section[id],form[id]{scroll-margin-top:84px}
 <tr><th scope="row">핵심 숫자 3개와 인용 문장</th><td>✓</td><td class="sub-col">✓</td></tr>
 <tr><th scope="row">차트 원본 PNG · CSV</th><td class="no">–</td><td class="sub-col">✓</td></tr>
 <tr><th scope="row">새 브리프 발간 알림</th><td class="no">–</td><td class="sub-col">✓</td></tr>
-<tr><th scope="row">코멘트·인터뷰 요청 창구</th><td class="no">–</td><td class="sub-col">✓</td></tr>
+<tr><th scope="row">코멘트·인터뷰 요청 창구</th><td class="no">–</td><td class="sub-col prep">준비 중</td></tr>
 </tbody>
 </table>
 </div>
 <div class="mail" aria-label="구독자 메일 예시 화면">
 <p class="mono">구독자 메일 · 예시 화면</p>
-<dl><dt>보낸 사람</dt><dd>가계·거시 연구소</dd><dt>제목</dt><dd>[브리프] 상병수당의 거시경제·후생 효과</dd></dl>
+<dl><dt>보낸 사람</dt><dd>가계·거시 연구소</dd><dt>제목</dt><dd>[브리프] 상병수당 도입의 거시경제·후생 효과</dd></dl>
 <ul>
 <li><b>1쪽 요약</b><span>본문에 바로 붙여 넣을 수 있는 분량</span></li>
 <li><b>핵심 숫자</b><span>공개 화면과 같은 숫자 3개와 해석 메모</span></li>
@@ -403,22 +415,12 @@ section[id],form[id]{scroll-margin-top:84px}
 </div>
 </div>
 <div class="room">
-<article><h3>보도자료</h3><p>새 보고서마다 1쪽 요약, 핵심 숫자 3개, 인용 가능한 문장.</p></article>
-<article><h3>차트·데이터 다운로드</h3><p>보고서 그림을 PNG와 CSV로 드리고, 출처 표기 문구도 함께 붙입니다.</p></article>
-<article><h3>전문가 코멘트 요청</h3><p>이슈별 코멘트와 인터뷰, 방송 출연을 요청하는 창구입니다. 답할 수 있는 분야 목록도 함께 둡니다.</p></article>
-<article><h3>기자용 용어 해설</h3><p>DSGE, 후생 효과, 일반균형처럼 자주 나오는 개념을 한 문단씩 풀어 둡니다.</p></article>
+<article><h3>보도자료</h3><p>새 브리프마다 1쪽 요약, 핵심 숫자 3개, 인용할 문장을 정리합니다.</p><p class="rs">발간 때 구독 메일로</p></article>
+<article><h3>차트·데이터 다운로드</h3><p>브리프 그림을 PNG와 CSV로 드리고, 출처 표기 문구도 함께 붙입니다.</p><p class="rs">발간 때 구독 메일로</p></article>
+<article><h3>전문가 코멘트 요청</h3><p>이슈별 코멘트, 인터뷰, 방송 출연 요청을 받습니다. 연구자별 전문 분야는 소개의 연구진 카드에 있습니다.</p><p class="rs">창구 준비 중 · 지금은 구독 메일에 답장</p></article>
+<article><h3>기자용 용어 해설</h3><p>이질적 경제주체 모형, 일반균형, 소비등가 후생처럼 자주 나오는 개념을 한 문단씩 풀어 둡니다.</p><p class="rs">정책 브리프의 용어 풀이와 함께 정리</p></article>
 </div>
-<div class="cite" style="margin-top:24px">
-<p class="mono">인용 시 표기</p>
-<ul class="cite-l">
-<li><b>연구자</b>브리프에 적힌 집필 연구자의 이름과 직함으로 적어 주세요. 예: 임태준 동국대학교 경제학과 교수(가계·거시 연구소 대표), 이정택 동국대학교 경제학과 교수(가계·거시 연구소 부대표). 두 번째 언급부터는 &lsquo;임 교수&rsquo;, &lsquo;이 교수&rsquo;처럼 줄여 씁니다.</li>
-<li><b>기관명</b>본문은 &lsquo;가계·거시 연구소&rsquo;, 기사 제목 약칭은 &lsquo;가계거시硏&rsquo;입니다.</li>
-<li><b>출처</b>원 논문을 먼저 적고, 이어서 &lsquo;해설: 가계·거시 연구소 브리프(발간 연·월)&rsquo;로 적어 주세요.</li>
-<li><b>연구소 성격</b>동국대학교 경제학과 교수들이 세워 운영하는 독립 연구 미디어로, 뜻을 같이하는 연구자들과 함께 넓혀 갑니다.</li>
-<li><b>투명성</b>연구용역으로 수행한 연구는 해당 브리프에 의뢰 기관을 밝힙니다. 재원과 이해상충 정보는 확정되는 대로 이 자리에 공개합니다.</li>
-</ul>
-<button class="copy" type="button" data-copy="임태준 동국대학교 경제학과 교수(가계·거시 연구소 대표)" style="align-self:start">대표 표기 복사</button>
-</div>
+
 <div class="press-cta">
 <a class="btn pri" href="#subscribe" data-role="r-press">기자용으로 구독하기</a>
 <p>새 브리프가 나올 때마다, 많아야 한 달에 두 번 보내 드립니다.</p>
@@ -611,8 +613,8 @@ section[id],form[id]{scroll-margin-top:84px}
 <div class="head" data-no="03">
 <span class="stamp" aria-hidden="true">FOR POLICY</span>
 <p class="mono">정책 담당자용 · <span class="nw">For policymakers</span></p>
-<h2>받는 즉시 보고서에 옮길 수 있는 <span class="hl">정책 브리프</span></h2>
-<p>연구 결과를 정책 담당자가 바로 이해하고 내부 보고, 국회 답변, 예산 요구에 그대로 쓸 수 있도록 매번 같은 양식으로 정리합니다. 아래는 그 양식의 1쪽 견본입니다. 숫자 자리(○○)는 브리프를 발간할 때 채웁니다.</p>
+<h2>보고서에 바로 옮겨 쓰는 1쪽 <span class="hl">정책 브리프</span></h2>
+<p>연구 결과를 정책 담당자가 바로 이해하고 내부 보고, 국회 답변, 재정 소요 검토의 근거 자료로 옮겨 쓰기 쉽도록 매번 같은 양식으로 정리합니다. 아래는 그 양식의 1쪽 견본입니다. 숫자 자리(○○)는 브리프를 발간할 때 채웁니다.</p>
 </div>
 
 <div class="pol-fold cut" id="pol-fold">
@@ -624,7 +626,7 @@ section[id],form[id]{scroll-margin-top:84px}
 <span class="pol-badge">모형 추정치</span>
 </div>
 <p class="pol-field">공적보험·안전망</p>
-<h3 id="pol-title">상병수당 도입의 거시·후생 효과</h3>
+<h3 id="pol-title">상병수당 도입의 거시경제·후생 효과</h3>
 
 <input type="checkbox" id="pol-more" class="pol-more-in" checked hidden>
 <ol class="pol-items">
@@ -638,7 +640,7 @@ section[id],form[id]{scroll-margin-top:84px}
 </li>
 <li>
 <h4>한 줄 결론</h4>
-<p class="pol-concl">모형상 현행 대비 <span class="hl">고용은 <span class="pol-ph">○○</span>%, 후생은 <span class="pol-ph">○○</span>% 높게</span> 나타남.</p>
+<p class="pol-concl">모형상 현행 대비 <span class="hl">취업자 수는 <span class="pol-ph">○○</span>%, 가계 후생은 소비등가 기준 <span class="pol-ph">○○</span>%</span> 달라짐(증감 방향은 발간 때 표시).</p>
 </li>
 <li>
 <h4>정책안 정의</h4>
@@ -661,6 +663,7 @@ section[id],form[id]{scroll-margin-top:84px}
 </tbody>
 </table>
 </div>
+<p class="pol-note">후생은 소비등가 변동으로 잽니다. 단기는 이행경로를 포함해 지금 세대가 체감하는 효과이고, 장기는 새 정상상태에서 태어난 세대가 체감하는 효과입니다.</p>
 </li>
 <li>
 <h4>집단별 이득과 부담</h4>
@@ -668,19 +671,20 @@ section[id],form[id]{scroll-margin-top:84px}
 <table class="pol-t pol-x pol-who">
 <caption>집단별 후생 변화 · 소비등가 %</caption>
 <thead><tr><th scope="col" rowspan="2">시점</th><th scope="colgroup" colspan="5">소득분위</th><th scope="colgroup" colspan="3" class="pol-cg">취약계층</th></tr>
-<tr><th scope="col">1</th><th scope="col">2</th><th scope="col">3</th><th scope="col">4</th><th scope="col">5</th><th scope="col" class="pol-cg">저소득</th><th scope="col">자영업·비정규</th><th scope="col">1인 고령</th></tr></thead>
+<tr><th scope="col">1</th><th scope="col">2</th><th scope="col">3</th><th scope="col">4</th><th scope="col">5</th><th scope="col" class="pol-cg">저소득</th><th scope="col">자영업·비정규</th><th scope="col">1인 고령가구</th></tr></thead>
 <tbody>
 <tr><th scope="row">단기</th><td>○○</td><td>○○</td><td>○○</td><td>○○</td><td>○○</td><td>○○</td><td>○○</td><td>○○</td></tr>
 <tr><th scope="row">장기</th><td>○○</td><td>○○</td><td>○○</td><td>○○</td><td>○○</td><td>○○</td><td>○○</td><td>○○</td></tr>
 </tbody>
 </table>
 </div>
-<p class="pol-legend">발간 때 값 앞에 ▲(이득) 또는 ▼(부담)을 붙여 표시합니다.</p>
+<p class="pol-legend">발간 때 후생은 +(이득)와 −(부담)로 표시합니다. 집단 구분은 주제에 맞게 바꿉니다. 주택 브리프라면 무주택·1주택·다주택, 자가·전세·월세, 수도권·비수도권으로 나눕니다.</p>
 </li>
 <li>
 <h4>재정</h4>
 <dl class="pol-fis">
-<div><dt>순재정비용</dt><dd>연 <span class="pol-ph">○○</span><small> 억 원</small></dd></div>
+<div><dt>순재정비용(장기, 연간)</dt><dd>연 <span class="pol-ph">○○</span><small> 억 원</small></dd></div>
+<div><dt>1~5년차 누적</dt><dd><span class="pol-ph">○○</span><small> 억 원</small></dd></div>
 <div><dt>GDP 대비</dt><dd><span class="pol-ph">○○</span><small> %</small></dd></div>
 <div><dt>세수 환류</dt><dd><span class="pol-ph">포함 / 미포함</span></dd></div>
 </dl>
@@ -692,6 +696,7 @@ section[id],form[id]{scroll-margin-top:84px}
 <li><b>차입제약을 느슨하게·빡빡하게</b><em>○○ ~ ○○</em><span>효과의 방향 유지 여부: <span class="pol-ph">○○</span></span></li>
 <li><b>노동공급 탄력성을 낮게·높게</b><em>○○ ~ ○○</em><span>효과의 방향 유지 여부: <span class="pol-ph">○○</span></span></li>
 </ul>
+<p class="pol-note">가정을 바꿀 때마다 모형을 다시 보정했는지 함께 밝힙니다.</p>
 </li>
 <li>
 <h4>유의점</h4>
@@ -730,10 +735,10 @@ section[id],form[id]{scroll-margin-top:84px}
 <p class="mono">쓰임새별 · Use cases</p>
 <h3>보고 목적에 맞춰 바로 꺼내 쓰기</h3>
 <ul class="pol-uses">
-<li><h4>장관·간부 보고</h4><p>결론 3줄과 대안 비교표.</p><p class="pol-map">견본 02 · 04</p></li>
-<li><h4>국회 답변</h4><p>예상 질의별 답변 문안, 단서 문구 포함.</p><p class="pol-map">견본 02 · 08</p></li>
+<li><h4>장관·간부 보고</h4><p>한 줄 결론과 현행 대비 효과표.</p><p class="pol-map">견본 02 · 04</p></li>
+<li><h4>국회 답변</h4><p>예상 쟁점별 근거 숫자와 단서 문구.</p><p class="pol-map">견본 02 · 08</p></li>
 <li><h4>예산 요구</h4><p>재정 소요를 범위로, 근거 가정표 첨부.</p><p class="pol-map">견본 06 · 07</p></li>
-<li><h4>보도 대응</h4><p>한 문장 핵심 메시지, 오해를 막는 Q&amp;A, 인용 가능한 그림 1장.</p><p class="pol-map">견본 02 · 05</p></li>
+<li><h4>보도 대응</h4><p>한 문장 핵심 메시지와 인용 가능한 그림 1장.</p><p class="pol-map">견본 02 · 05</p></li>
 </ul>
 </div>
 
@@ -742,13 +747,14 @@ section[id],form[id]{scroll-margin-top:84px}
 <p class="mono">붙여 넣기 · Copy &amp; paste</p>
 <h3>그대로 붙여 넣는 자료</h3>
 <div class="pol-copies">
-<div class="pol-copy"><b>개조식 요약</b><p>보고서 본문에 붙이는 □·○ 형식 요약</p><button class="copy" type="button" data-copy="□ 상병수당 도입의 거시·후생 효과 (모형 추정치)&#10; ○ 비교: 현행(상병수당 없음) 대비 정책안(급여 수준 ○○%, 대기기간 ○일, 재원 ○○)&#10; ○ 결론: 모형상 현행 대비 고용은 ○○%, 후생은 ○○% 높게 나타남&#10; ○ 단기(이행경로 ○년): GDP ○○%, 고용 ○○%, 재정 ○○억 원&#10; ○ 장기(새 정상상태): GDP ○○%, 고용 ○○%, 재정 ○○억 원&#10; ○ 분배: 소득 1분위 ○○%, 5분위 ○○% / 취약계층(저소득, 자영업·비정규, 1인 고령가구) ○○%&#10; ○ 재정: 순재정비용 연 ○○억 원(GDP 대비 ○○%, 세수 환류 ○○)&#10; ○ 범위: 차입제약·노동공급 탄력성 가정 변경 시 ○○~○○, 효과 방향 ○○&#10;  ※ 수치는 정책 변경 전후를 비교한 모형 추정치이며 실측치나 전망치가 아님&#10;  ※ 출처: 임태준(2026), 가계·거시 연구소 정책 브리프">개조식 요약 복사</button></div>
-<div class="pol-copy"><b>인용·단서 문구</b><p>출처와 &lsquo;모형 추정치&rsquo; 단서를 한 번에</p><button class="copy" type="button" data-copy="출처: 임태준(2026), 가계·거시 연구소 정책 브리프. 수치는 정책 변경 전후를 비교한 모형 추정치이며 실측치나 전망치가 아님.">인용·단서 문구 복사</button></div>
+<div class="pol-copy"><b>개조식 요약</b><p>보고서 본문에 붙이는 □·○ 형식 요약(빈칸은 △△)</p><button class="copy" type="button" data-copy="□ 상병수당 도입의 거시경제·후생 효과 (모형 추정치)&#10; ○ 비교: 현행(상병수당 없음) 대비 정책안(급여 수준 △△%, 대기기간 △일, 재원 △△)&#10; ○ 결론: 모형상 현행 대비 취업자 수 △△%, 가계 후생(소비등가) △△% 차이&#10; ○ 단기(이행경로 △년): GDP △△%, 고용 △△%, 재정 △△억 원&#10; ○ 장기(새 정상상태): GDP △△%, 고용 △△%, 재정 △△억 원&#10; ○ 분배: 소득 1분위 △△%, 5분위 △△% / 취약계층(저소득, 자영업·비정규, 1인 고령가구) △△%&#10; ○ 재정: 순재정비용 연 △△억 원(GDP 대비 △△%, 세수 환류 △△)&#10; ○ 범위: 차입제약·노동공급 탄력성 가정 변경 시 △△~△△, 효과 방향 △△&#10;  ※ 수치는 정책 변경 전후를 비교한 모형 추정치이며 실측치나 전망치가 아님&#10;  ※ 자료: 가계·거시 연구소(2026.△△), 「상병수당 도입의 거시경제·후생 효과」 정책 브리프(임태준)">개조식 요약 복사</button></div>
+<div class="pol-copy"><b>인용·단서 문구</b><p>출처와 &lsquo;모형 추정치&rsquo; 단서를 한 번에</p><button class="copy" type="button" data-copy="자료: 가계·거시 연구소(2026.△△), 「상병수당 도입의 거시경제·후생 효과」 정책 브리프(임태준). ※ 수치는 정책 변경 전후를 비교한 모형 추정치로, 실측치나 전망치가 아니며 정부 공식 추계와 다를 수 있음.">인용·단서 문구 복사</button></div>
 </div>
 <ul class="pol-dl" aria-label="내려받기 파일, 발간 때 제공">
 <li><b>HWP</b><small>발간 때 제공</small></li>
 <li><b>PDF</b><small>발간 때 제공</small></li>
 <li><b>엑셀(표)</b><small>발간 때 제공</small></li>
+<li><b>기술 부록(PDF)</b><small>발간 때 제공</small></li>
 </ul>
 </div>
 <div class="pol-box">
@@ -764,8 +770,9 @@ section[id],form[id]{scroll-margin-top:84px}
 <h3>보고서에 그대로 쓰는 용어 풀이</h3>
 <dl class="pol-terms">
 <div><dt>이질적 경제주체 모형</dt><dd>소득·자산·나이가 서로 다른 가계를 모형 안에 함께 넣어 분석하는 방법.</dd></div>
-<div><dt>일반균형 효과</dt><dd>가격·임금·세수까지 함께 움직인 뒤의 효과.</dd></div>
-<div><dt>소비등가 후생</dt><dd>정책 효과를 &lsquo;평생 소비가 몇 % 늘어난 것과 같은가&rsquo;로 환산한 값.</dd></div>
+<div><dt>일반균형 효과</dt><dd>정책이 금리·임금 같은 가격과 정부 예산을 바꾸고, 그 변화가 다시 가계의 선택에 돌아오는 경로까지 포함한 효과.</dd></div>
+<div><dt>소비등가 후생</dt><dd>정책이 없을 때 매기 소비를 몇 % 늘려 주어야 정책을 도입한 뒤와 같은 만족을 얻는지로 환산한 값.</dd></div>
+<div><dt>거시건전성 정책</dt><dd>LTV·DSR 같은 대출 규제로 금융시장의 불안을 미리 막는 정책.</dd></div>
 </dl>
 </div>
 </div>
@@ -777,7 +784,7 @@ section[id],form[id]{scroll-margin-top:84px}
 <div class="pol-trust">
 <p class="mono">신뢰 표시</p>
 <ul>
-<li>학술지 게재 논문에 근거</li>
+<li>학술지 게재 논문이나 공개 워킹페이퍼에 근거하며, 브리프마다 심사 단계를 표시</li>
 <li>재원·위탁 여부·이해상충은 확정되면 공개</li>
 <li>보정표와 코드 공개 예정</li>
 <li>모든 브리프에 버전과 작성일 표기</li>
@@ -835,8 +842,8 @@ section[id],form[id]{scroll-margin-top:84px}
 <div class="wrap">
 <div class="head" data-no="04">
 <p class="mono">크리에이터용 · <span class="nw">For creators</span></p>
-<h2>카드뉴스·숏폼: 고르고, 규격 맞추고, <span class="hl">바로 올리기</span></h2>
-<p>인스타 카드뉴스와 숏폼 커버를 이 자리에서 바로 만들 수 있습니다. 주제를 고르면 표지, 내용 3장, 마무리 1장과 올릴 문구가 채워지고, 글은 모두 고칠 수 있습니다. 장마다 PNG로 저장하세요.</p>
+<h2>카드뉴스·숏폼 <span class="hl">바로 만들기</span></h2>
+<p>인스타 카드뉴스와 숏폼 커버를 이 자리에서 바로 만들 수 있습니다. 주제를 고르면 표지, 내용 3장, 마무리 1장과 올릴 문구가 채워집니다. 글은 모두 고칠 수 있고, 한 장씩 또는 5장을 한 번에 PNG로 저장할 수 있습니다.</p>
 </div>
 <div class="maker" id="maker">
 <div class="ctl">
@@ -852,7 +859,7 @@ section[id],form[id]{scroll-margin-top:84px}
 </select></div>
 <div><label class="t" for="mk-text">표지 제목</label>
 <textarea id="mk-text" rows="2" maxlength="80">상병수당 도입의 필요성</textarea></div>
-<div><label class="t" for="mk-body">내용 문구 (한 줄이 한 장, 세 줄까지, 한 장 45자 이내)</label>
+<div><label class="t" for="mk-body">내용 문구 · 한 줄이 카드 한 장 (최대 3줄, 줄마다 45자 이내)</label>
 <textarea id="mk-body" rows="4" maxlength="400"></textarea></div>
 <fieldset><legend>미리 볼 장</legend>
 <input class="chip-in" type="radio" name="mks" id="mk-s-0" checked><label class="chip" for="mk-s-0">표지</label>
@@ -862,9 +869,9 @@ section[id],form[id]{scroll-margin-top:84px}
 <input class="chip-in" type="radio" name="mks" id="mk-s-4"><label class="chip" for="mk-s-4">마무리</label>
 </fieldset>
 <fieldset><legend>규격</legend>
-<input class="chip-in" type="radio" name="mkf" id="mk-f-11" checked><label class="chip" for="mk-f-11">인스타 피드 1:1</label>
-<input class="chip-in" type="radio" name="mkf" id="mk-f-45"><label class="chip" for="mk-f-45">인스타 세로 4:5</label>
-<input class="chip-in" type="radio" name="mkf" id="mk-f-916"><label class="chip" for="mk-f-916">릴스·숏츠 9:16</label>
+<input class="chip-in" type="radio" name="mkf" id="mk-f-11"><label class="chip" for="mk-f-11">인스타 피드 1:1</label>
+<input class="chip-in" type="radio" name="mkf" id="mk-f-45" checked><label class="chip" for="mk-f-45">인스타 세로 4:5</label>
+<input class="chip-in" type="radio" name="mkf" id="mk-f-916"><label class="chip" for="mk-f-916">릴스·숏츠 커버 9:16</label>
 <input class="chip-in" type="radio" name="mkf" id="mk-f-169"><label class="chip" for="mk-f-169">유튜브 썸네일 16:9</label>
 </fieldset>
 <fieldset><legend>색</legend>
@@ -884,23 +891,24 @@ section[id],form[id]{scroll-margin-top:84px}
 <p id="mk-status" role="status"></p>
 </div>
 <figure class="stage">
-<canvas id="mk-canvas" width="1080" height="1080" role="img" aria-label="카드뉴스 미리보기"></canvas>
-<figcaption class="mono" id="mk-dim">1080 × 1080 · 인스타 피드 1:1</figcaption>
+<canvas id="mk-canvas" width="1080" height="1350" role="img" aria-label="카드뉴스 미리보기"></canvas>
+<figcaption class="mono" id="mk-dim">1080 × 1350 · 인스타 세로 4:5</figcaption>
 </figure>
 </div>
-<p class="terms">이용 조건: 디자인은 자유롭게 바꿔도 됩니다. 숫자·인용 문장·출처 줄은 그대로 두어 주세요.</p>
+<p class="terms">이용 조건: 출처 줄을 지우지 않으면 카드 디자인과 설명 문구는 자유롭게 고쳐 올려도 됩니다. 숫자와 인용 문장은 바꾸지 말아 주세요. 다시 올릴 때는 캡션에 &lsquo;자료: 가계·거시 연구소&rsquo;를 적어 주세요.</p>
+<p class="terms-cta"><a class="btn pri" href="#subscribe" data-role="r-creator">새 카드뉴스 원본 메일로 받기</a></p>
 
 <h3 class="vsub">숏폼·롱폼<small>생활거시 by 가계·거시 연구소 · 곧 공개될 영상</small></h3>
 <div class="vids">
-<article class="vt"><p class="mono">숏폼 · 60초 이내</p><h4>상병수당 도입의 필요성</h4><button class="mini" type="button" data-topic="0">카드로 만들기</button></article>
-<article class="vt"><p class="mono">숏폼 · 60초 이내</p><h4>고정·변동금리 대출과 금리 인상 충격</h4><button class="mini" type="button" data-topic="1">카드로 만들기</button></article>
-<article class="vt"><p class="mono">숏폼 · 60초 이내</p><h4>1인 가구 증가의 거시경제 효과</h4><button class="mini" type="button" data-topic="2">카드로 만들기</button></article>
-<article class="vt"><p class="mono">숏폼 · 60초 이내</p><h4>집이 창업 자금이 되는 이유</h4><button class="mini" type="button" data-topic="3">카드로 만들기</button></article>
+<article class="vt"><p class="mono">숏폼 · 공개 예정</p><h4>상병수당 도입의 필요성</h4><button class="mini" type="button" data-topic="0">이 주제로 카드 만들기</button></article>
+<article class="vt"><p class="mono">숏폼 · 공개 예정</p><h4>고정·변동금리 대출과 금리 인상 충격</h4><button class="mini" type="button" data-topic="1">이 주제로 카드 만들기</button></article>
+<article class="vt"><p class="mono">숏폼 · 공개 예정</p><h4>1인 가구 증가의 거시경제 효과</h4><button class="mini" type="button" data-topic="2">이 주제로 카드 만들기</button></article>
+<article class="vt"><p class="mono">숏폼 · 공개 예정</p><h4>집이 창업 자금이 되는 이유</h4><button class="mini" type="button" data-topic="3">이 주제로 카드 만들기</button></article>
 </div>
 <div class="vids l">
-<article class="vt long"><p class="mono">롱폼 · 20~30분</p><div class="ph">유튜브 영상 자리</div><h4>건강보험료 부담의 세대 간 배분과 후생</h4><button class="mini" type="button" data-topic="4">카드로 만들기</button></article>
-<article class="vt long"><p class="mono">롱폼 · 20~30분</p><div class="ph">유튜브 영상 자리</div><h4>모기지 구조에 따른 통화정책 효과 차이</h4><button class="mini" type="button" data-topic="5">카드로 만들기</button></article>
-<article class="vt long"><p class="mono">롱폼 · 20~30분</p><div class="ph">유튜브 영상 자리</div><h4>고령화 시대의 창업과 경제 역동성</h4><button class="mini" type="button" data-topic="6">카드로 만들기</button></article>
+<article class="vt long"><p class="mono">롱폼 해설 · 공개 예정</p><div class="ph">영상 공개 예정</div><h4>건강보험료 부담의 세대 간 배분</h4><button class="mini" type="button" data-topic="4">이 주제로 카드 만들기</button></article>
+<article class="vt long"><p class="mono">롱폼 해설 · 공개 예정</p><div class="ph">영상 공개 예정</div><h4>모기지 구조에 따른 통화정책 효과 차이</h4><button class="mini" type="button" data-topic="5">이 주제로 카드 만들기</button></article>
+<article class="vt long"><p class="mono">롱폼 해설 · 공개 예정</p><div class="ph">영상 공개 예정</div><h4>고령화 시대의 창업과 경제 역동성</h4><button class="mini" type="button" data-topic="6">이 주제로 카드 만들기</button></article>
 </div>
 </div>
 </section>
@@ -953,7 +961,7 @@ section[id],form[id]{scroll-margin-top:84px}
 <div class="head" data-no="05">
 <p class="mono">아카이브 · Briefs</p>
 <h2>브리프 아카이브</h2>
-<p>가계·거시 연구소 브리프는 원 논문을 누구나 읽을 수 있게 풀어 쓴 글입니다. 제목은 원 논문을 따랐습니다.</p>
+<p>가계·거시 연구소 브리프는 원 논문을 누구나 읽을 수 있게 풀어 쓴 글입니다. 제목은 원 논문의 뜻을 살려 우리말로 옮겼고, 영문 원제를 함께 적었습니다.</p>
 </div>
 <div class="fields" aria-label="분야별로 보기">
 <label class="ft" for="fa-housing" data-a="housing"><img src="assets/img/fields/housing.jpg" width="1200" height="675" alt="" loading="lazy"><span>부동산·주택금융</span></label>
@@ -970,30 +978,30 @@ section[id],form[id]{scroll-margin-top:84px}
 <input class="chip-in" type="radio" name="fa" id="fa-social"><label class="chip" for="fa-social">공적보험·안전망</label>
 <input class="chip-in" type="radio" name="fa" id="fa-demo"><label class="chip" for="fa-demo">인구구조 변화</label>
 <input class="chip-in" type="radio" name="fa" id="fa-fx"><label class="chip" for="fa-fx">금융</label>
-<input class="chip-in" type="checkbox" id="fa-more"><label class="more" for="fa-more"><span class="a">22편 모두 펼치기</span><span class="b">여섯 편만 보기</span></label>
+<input class="chip-in" type="checkbox" id="fa-more"><label class="more" for="fa-more"><span class="a">22편 모두 펼치기 (논문 13 · 워킹페이퍼 5 · 진행 중·계획 4)</span><span class="b">여섯 편만 보기</span></label>
 <div class="bgrid">
-<article class="bc" data-a="social"><p class="meta"><span>공적보험·안전망</span><span class="st live">진행 중</span></p><h3>산업재해보험의 거시·후생 효과</h3><p>지금 진행 중인 연구입니다. 공개되면 브리프와 해설 영상으로 소개합니다.</p><p class="cf"><a href="#subscribe" data-role="r-press">나오면 알림 받기 →</a></p></article>
-<article class="bc" data-a="social"><p class="meta"><span>공적보험·안전망</span><span class="st live">진행 중</span></p><h3>실업급여 제도 개편의 거시·후생 효과</h3><p>지금 진행 중인 연구입니다. 공개되면 브리프와 해설 영상으로 소개합니다.</p><p class="cf"><a href="#subscribe" data-role="r-press">나오면 알림 받기 →</a></p></article>
-<article class="bc" data-a="housing"><p class="meta"><span>부동산·주택금융</span><span class="st">워킹페이퍼 · 심사 중</span></p><h3>모기지 시장 구성에 따른 거시건전성·통화정책의 파급 효과</h3><p>고정·변동금리 모기지 비중에 따른 정책 효과 차이 분석. 김지섭 공저.</p><p class="cf"><a href="#subscribe" data-role="r-press">나오면 알림 받기 →</a></p></article>
-<article class="bc" data-a="social"><p class="meta"><span>공적보험·안전망</span><span class="st">워킹페이퍼 · R&amp;R</span></p><h3>건강보험료 부담의 귀착과 세대 간 후생</h3><p>Who Pays for Public Health Insurance? 한종석 공저.</p><p class="cf"><a href="#subscribe" data-role="r-press">나오면 알림 받기 →</a></p></article>
-<article class="bc" data-a="fx"><p class="meta"><span>금융</span><span class="st live">진행 중</span></p><h3>DSGE 모형으로 본 환헤지의 가계 후생 효과</h3><p>해외 투자를 늘린 가계에 환헤지가 주는 실익을 분석합니다. 연구가 진행되는 대로 이슈 노트로 공개합니다.</p><p class="cf"><a href="#subscribe" data-role="r-press">나오면 알림 받기 →</a></p></article>
+<article class="bc" data-a="social"><p class="meta"><span>공적보험·안전망</span><span class="st live">진행 중</span></p><h3>산업재해보험의 거시·후생 효과</h3><p>지금 진행 중인 연구입니다. 공개되면 브리프와 해설 영상으로 소개합니다.</p><p class="cf"><a href="#subscribe">나오면 알림 받기 →</a></p></article>
+<article class="bc" data-a="social"><p class="meta"><span>공적보험·안전망</span><span class="st live">진행 중</span></p><h3>실업급여 제도 개편의 거시·후생 효과</h3><p>지금 진행 중인 연구입니다. 공개되면 브리프와 해설 영상으로 소개합니다.</p><p class="cf"><a href="#subscribe">나오면 알림 받기 →</a></p></article>
+<article class="bc" data-a="housing"><p class="meta"><span>부동산·주택금융</span><span class="st">워킹페이퍼 · 심사 중</span></p><h3>모기지 시장 구성에 따른 거시건전성·통화정책의 파급 효과</h3><p>고정·변동금리 모기지 비중에 따른 정책 효과 차이 분석. 김지섭 공저.</p><p class="cf"><a href="#subscribe">나오면 알림 받기 →</a></p></article>
+<article class="bc" data-a="social"><p class="meta"><span>공적보험·안전망</span><span class="st">워킹페이퍼 · R&amp;R</span></p><h3>건강보험료 부담의 귀착과 세대 간 후생</h3><p>Who Pays for Public Health Insurance? 한종석 공저.</p><p class="cf"><a href="#subscribe">나오면 알림 받기 →</a></p></article>
+<article class="bc" data-a="fx"><p class="meta"><span>금융</span><span class="st live">진행 중</span></p><h3>환헤지가 가계 후생에 주는 효과</h3><p>해외 투자를 늘린 가계에 환헤지가 주는 실익을 분석합니다. 연구가 진행되는 대로 이슈 노트로 공개합니다.</p><p class="cf"><a href="#subscribe">나오면 알림 받기 →</a></p></article>
 <article class="bc" data-a="entre"><p class="meta"><span>창업·기업가정신</span><span class="st">논문</span></p><h3>일반균형 모형으로 본 인구 변화와 창업 역동성</h3><p>Demographic Change and Entrepreneurship.</p><p class="cf"><span>Economic Modelling 2026</span><button class="copy" type="button" data-copy="출처: 가계·거시 연구소. 원 논문: 임태준, &quot;Demographic Change and Entrepreneurship: General Equilibrium Implications for Economic Dynamism,&quot; Economic Modelling (2026).">출처 복사</button></p></article>
-<article class="bc" data-a="social"><p class="meta"><span>공적보험·안전망</span><span class="st">논문</span></p><h3>상병수당의 거시경제·후생 효과</h3><p>Macroeconomic and Welfare Effects of Sick Leave Benefits.</p><p class="cf"><span>Global Economic Review 2026</span><button class="copy" type="button" data-copy="출처: 가계·거시 연구소. 원 논문: 임태준, &quot;Macroeconomic and Welfare Effects of Sick Leave Benefits,&quot; Global Economic Review (2026).">출처 복사</button></p></article>
-<article class="bc" data-a="housing"><p class="meta"><span>부동산·주택금융</span><span class="st">워킹페이퍼</span></p><h3>주택 구입 자금 제약과 고생산성 도시로의 인구 이동</h3><p>주택 구입 자금이 모자란 가계의 지역 간 이동과 생산성 변화 분석.</p><p class="cf"><a href="#subscribe" data-role="r-press">나오면 알림 받기 →</a></p></article>
-<article class="bc" data-a="housing"><p class="meta"><span>부동산·주택금융</span><span class="st">워킹페이퍼</span></p><h3>금리 인상기 현금인출 재융자(cash-out refinancing) 감소와 가계 소비</h3><p>금리 인상에 따른 가계 유동성과 소비 감소 폭 분석. 김지섭 공저.</p><p class="cf"><a href="#subscribe" data-role="r-press">나오면 알림 받기 →</a></p></article>
+<article class="bc" data-a="social"><p class="meta"><span>공적보험·안전망</span><span class="st">논문</span></p><h3>상병수당 도입의 거시경제·후생 효과</h3><p>Macroeconomic and Welfare Effects of Sick Leave Benefits.</p><p class="cf"><span>Global Economic Review 2026</span><button class="copy" type="button" data-copy="출처: 가계·거시 연구소. 원 논문: 임태준, &quot;Macroeconomic and Welfare Effects of Sick Leave Benefits,&quot; Global Economic Review (2026).">출처 복사</button></p></article>
+<article class="bc" data-a="housing"><p class="meta"><span>부동산·주택금융</span><span class="st">워킹페이퍼</span></p><h3>주택 구입 자금 제약과 생산성 높은 도시로의 인구 이동</h3><p>주택 구입 자금이 모자란 가계의 지역 간 이동과 생산성 변화 분석.</p><p class="cf"><a href="#subscribe">나오면 알림 받기 →</a></p></article>
+<article class="bc" data-a="housing"><p class="meta"><span>부동산·주택금융</span><span class="st">워킹페이퍼</span></p><h3>금리 인상기 현금인출 재융자(cash-out refinancing) 감소와 가계 소비</h3><p>금리가 오르면 집을 담보로 추가 대출을 받아 현금을 쓰기 어려워집니다. 대출 있는 가계의 소비가 얼마나 줄어드는지 분석. 김지섭 공저.</p><p class="cf"><a href="#subscribe">나오면 알림 받기 →</a></p></article>
 <article class="bc" data-a="social"><p class="meta"><span>공적보험·안전망</span><span class="st">논문</span></p><h3>건강보험 국고지원 확대의 경제적 효과</h3><p>한종석 공저.</p><p class="cf"><span>예산정책연구 2026</span><button class="copy" type="button" data-copy="출처: 가계·거시 연구소. 원 논문: 임태준(한종석 공저), 「건강보험 국고지원 확대의 경제적 효과」, 예산정책연구 (2026).">출처 복사</button></p></article>
-<article class="bc" data-a="demo"><p class="meta"><span>인구구조 변화</span><span class="st">논문</span></p><h3>1인 가구 증가의 거시경제적 영향</h3><p>The Rise of Single-person Households and the Macroeconomic Consequences.</p><p class="cf"><span>HJE 2019</span><button class="copy" type="button" data-copy="출처: 가계·거시 연구소. 원 논문: 임태준, &quot;The Rise of Single-person Households and the Macroeconomic Consequences,&quot; Hitotsubashi Journal of Economics (2019).">출처 복사</button></p></article>
-<article class="bc" data-a="entre"><p class="meta"><span>창업·기업가정신</span><span class="st">논문</span></p><h3>주택 담보·금융제약과 소상공인 창업</h3><p>Housing as Collateral, Financial Constraints, and Small Businesses.</p><p class="cf"><span>RED 2018</span><button class="copy" type="button" data-copy="출처: 가계·거시 연구소. 원 논문: 임태준, &quot;Housing as Collateral, Financial Constraints, and Small Businesses,&quot; Review of Economic Dynamics (2018).">출처 복사</button></p></article>
-<article class="bc" data-a="entre"><p class="meta"><span>창업·기업가정신</span><span class="st">워킹페이퍼 · 심사 중</span></p><h3>화재보험 의무화가 중소기업의 자발적 예방 투자에 주는 영향</h3><p>국내 제조 중소기업 자료 분석. 정원석 공저.</p><p class="cf"><a href="#subscribe" data-role="r-press">나오면 알림 받기 →</a></p></article>
+<article class="bc" data-a="demo"><p class="meta"><span>인구구조 변화</span><span class="st">논문</span></p><h3>1인 가구 증가의 거시경제적 영향</h3><p>The Rise of Single-person Households and the Macroeconomic Consequences.</p><p class="cf"><span>Hitotsubashi Journal of Economics 2019</span><button class="copy" type="button" data-copy="출처: 가계·거시 연구소. 원 논문: 임태준, &quot;The Rise of Single-person Households and the Macroeconomic Consequences,&quot; Hitotsubashi Journal of Economics (2019).">출처 복사</button></p></article>
+<article class="bc" data-a="entre"><p class="meta"><span>창업·기업가정신</span><span class="st">논문</span></p><h3>주택 담보·금융제약과 소상공인 창업</h3><p>Housing as Collateral, Financial Constraints, and Small Businesses.</p><p class="cf"><span>Review of Economic Dynamics 2018</span><button class="copy" type="button" data-copy="출처: 가계·거시 연구소. 원 논문: 임태준, &quot;Housing as Collateral, Financial Constraints, and Small Businesses,&quot; Review of Economic Dynamics (2018).">출처 복사</button></p></article>
+<article class="bc" data-a="entre"><p class="meta"><span>창업·기업가정신</span><span class="st">워킹페이퍼 · 심사 중</span></p><h3>화재보험 의무화가 중소기업의 자발적 예방 투자에 주는 영향</h3><p>국내 제조 중소기업 자료 분석. 정원석 공저.</p><p class="cf"><a href="#subscribe">나오면 알림 받기 →</a></p></article>
 <article class="bc" data-a="housing"><p class="meta"><span>부동산·주택금융</span><span class="st">논문</span></p><h3>모기지 연체를 줄이는 비용효율적 채무조정 프로그램</h3><p>Cost-effective Mortgage Modification Program. 김지섭 공저.</p><p class="cf"><span>Economic Modelling 2021</span><button class="copy" type="button" data-copy="출처: 가계·거시 연구소. 원 논문: 임태준(김지섭 공저), &quot;Cost-effective Mortgage Modification Program to Reduce Mortgage Defaults,&quot; Economic Modelling (2021).">출처 복사</button></p></article>
 <article class="bc" data-a="housing"><p class="meta"><span>부동산·주택금융</span><span class="st">논문</span></p><h3>한국 주택수요 충격의 거시경제 효과</h3><p>Quantifying Macroeconomic Impact of Housing Demand Shock in Korea.</p><p class="cf"><span>보험금융연구 2020</span><button class="copy" type="button" data-copy="출처: 가계·거시 연구소. 원 논문: 임태준, 「한국 주택수요 충격의 거시경제 효과」, 보험금융연구 (2020).">출처 복사</button></p></article>
 <article class="bc" data-a="housing"><p class="meta"><span>부동산·주택금융</span><span class="st">논문</span></p><h3>경제성장·금융 발전과 주택 가격 급등</h3><p>Growth, Financial Development, and Housing Booms.</p><p class="cf"><span>Economic Modelling 2018</span><button class="copy" type="button" data-copy="출처: 가계·거시 연구소. 원 논문: 임태준, &quot;Growth, Financial Development, and Housing Booms,&quot; Economic Modelling (2018).">출처 복사</button></p></article>
-<article class="bc" data-a="social"><p class="meta"><span>공적보험·안전망</span><span class="st">논문</span></p><h3>건강보험 보장 확대의 보험시장·후생·거시경제 효과</h3><p>두 편의 연구를 묶어 소개하는 정책 브리프 후보.</p><p class="cf"><span>HJE 2021 · 2017</span><button class="copy" type="button" data-copy="출처: 가계·거시 연구소. 원 논문: 임태준, &quot;Coverage Expansion of Universal Health Care and Its Impacts on Health Insurance Market and Welfare: The Case of South Korea,&quot; Hitotsubashi Journal of Economics (2021); 임태준, &quot;Macroeconomic Effects of Expansion of Universal Health Care: The Case of South Korea,&quot; Hitotsubashi Journal of Economics (2017).">출처 복사</button></p></article>
+<article class="bc" data-a="social"><p class="meta"><span>공적보험·안전망</span><span class="st">논문</span></p><h3>건강보험 보장 확대의 보험시장·후생·거시경제 효과</h3><p>두 편의 연구를 묶어 소개하는 정책 브리프 후보.</p><p class="cf"><span>Hitotsubashi Journal of Economics 2021 · 2017</span><button class="copy" type="button" data-copy="출처: 가계·거시 연구소. 원 논문: 임태준, &quot;Coverage Expansion of Universal Health Care and Its Impacts on Health Insurance Market and Welfare: The Case of South Korea,&quot; Hitotsubashi Journal of Economics (2021); 임태준, &quot;Macroeconomic Effects of Expansion of Universal Health Care: The Case of South Korea,&quot; Hitotsubashi Journal of Economics (2017).">출처 복사</button></p></article>
 <article class="bc" data-a="social"><p class="meta"><span>공적보험·안전망</span><span class="st">논문</span></p><h3>국민기초생활보장제도 개편의 거시경제 효과</h3><p>이정택 공저.</p><p class="cf"><span>보험금융연구 2021</span><button class="copy" type="button" data-copy="출처: 가계·거시 연구소. 원 논문: 임태준(이정택 공저), 「국민기초생활보장제도 개편의 거시경제 효과」, 보험금융연구 (2021).">출처 복사</button></p></article>
-<article class="bc" data-a="social"><p class="meta"><span>공적보험·안전망</span><span class="st">논문</span></p><h3>한국 주요 세제의 누진성 분석</h3><p>How Progressive Is the Most Popular Tax Scheme?</p><p class="cf"><span>HJE 2023</span><button class="copy" type="button" data-copy="출처: 가계·거시 연구소. 원 논문: 임태준, &quot;How Progressive Is the Most Popular Tax Scheme? The Case of South Korea,&quot; Hitotsubashi Journal of Economics (2023).">출처 복사</button></p></article>
-<article class="bc" data-a="demo"><p class="meta"><span>인구구조 변화</span><span class="st">논문</span></p><h3>한국 고령화의 거시경제 효과와 건강보험 재원 조달</h3><p>Population Aging in Korea.</p><p class="cf"><span>KER 2016</span><button class="copy" type="button" data-copy="출처: 가계·거시 연구소. 원 논문: 임태준, &quot;Population Aging in Korea: Macroeconomic Impacts and Financing National Health Insurance,&quot; The Korean Economic Review (2016).">출처 복사</button></p></article>
+<article class="bc" data-a="social"><p class="meta"><span>공적보험·안전망</span><span class="st">논문</span></p><h3>한국 주요 세제의 누진성 분석</h3><p>How Progressive Is the Most Popular Tax Scheme?</p><p class="cf"><span>Hitotsubashi Journal of Economics 2023</span><button class="copy" type="button" data-copy="출처: 가계·거시 연구소. 원 논문: 임태준, &quot;How Progressive Is the Most Popular Tax Scheme? The Case of South Korea,&quot; Hitotsubashi Journal of Economics (2023).">출처 복사</button></p></article>
+<article class="bc" data-a="demo"><p class="meta"><span>인구구조 변화</span><span class="st">논문</span></p><h3>한국 고령화의 거시경제 효과와 건강보험 재원 조달</h3><p>Population Aging in Korea.</p><p class="cf"><span>The Korean Economic Review 2016</span><button class="copy" type="button" data-copy="출처: 가계·거시 연구소. 원 논문: 임태준, &quot;Population Aging in Korea: Macroeconomic Impacts and Financing National Health Insurance,&quot; The Korean Economic Review (2016).">출처 복사</button></p></article>
 <article class="bc" data-a="demo"><p class="meta"><span>인구구조 변화</span><span class="st">논문</span></p><h3>은퇴가 인지기능에 미치는 영향</h3><p>이정택 공저.</p><p class="cf"><span>보건사회연구 2020</span><button class="copy" type="button" data-copy="출처: 가계·거시 연구소. 원 논문: 임태준(이정택 공저), 「은퇴가 인지기능에 미치는 영향」, 보건사회연구 (2020).">출처 복사</button></p></article>
-<article class="bc" data-a="fx"><p class="meta"><span>금융</span><span class="st">이슈 노트 아이디어</span></p><h3>환율 급변기 해외주식 투자 가계의 유의점</h3><p>때에 맞춰 내는 짧은 해설 자리입니다. 내용은 연구 결과에 맞춰 씁니다.</p><p class="cf"><a href="#subscribe" data-role="r-reader">나오면 알림 받기 →</a></p></article>
+<article class="bc" data-a="fx"><p class="meta"><span>금융</span><span class="st">이슈 노트 아이디어</span></p><h3>환율 급변기 해외주식 투자 가계의 유의점</h3><p>때에 맞춰 내는 짧은 해설 자리입니다. 내용은 연구 결과에 맞춰 씁니다.</p><p class="cf"><a href="#subscribe">나오면 알림 받기 →</a></p></article>
 </div>
 <p class="qcount" id="brief-qn" role="status" hidden></p>
 </div>
@@ -1071,7 +1079,7 @@ section[id],form[id]{scroll-margin-top:84px}
 <h3>임태준</h3>
 <p class="ptitle">동국대학교 경제학과 교수</p>
 <p class="pfield">거시경제학 · 주택 · 창업 · 사회보험</p>
-<details><summary>약력</summary><ul><li>University of Rochester 경제학 박사(2015)</li><li>보험연구원 연구위원(2015–2018)</li><li>Review of Economic Dynamics, Economic Modelling 등 게재</li></ul></details>
+<details open><summary>약력</summary><ul><li>University of Rochester 경제학 박사(2015)</li><li>보험연구원 연구위원(2015–2018)</li><li>Review of Economic Dynamics, Economic Modelling 등 게재</li></ul></details>
 <div class="plinks"><a href="https://limtaejun-econ.github.io/">연구 목록 →</a><button class="copy" type="button" data-copy="임태준 동국대학교 경제학과 교수(가계·거시 연구소 대표)">표기 복사</button></div>
 </div>
 </article>
@@ -1082,7 +1090,7 @@ section[id],form[id]{scroll-margin-top:84px}
 <h3>이정택</h3>
 <p class="ptitle">동국대학교 경제학과 교수</p>
 <p class="pfield">보건경제 · 노동경제 · 인과추론</p>
-<details><summary>약력</summary><ul><li>University at Albany, SUNY 경제학 박사(2015)</li><li>보험연구원 부연구위원(2015–2018), 가천대학교 경제학과(2018–2019)</li><li>Health Economics, Applied Economics, Economics &amp; Human Biology 등 게재</li></ul></details>
+<details open><summary>약력</summary><ul><li>University at Albany, SUNY 경제학 박사(2015)</li><li>보험연구원 부연구위원(2015–2018), 가천대학교 경제학과(2018–2019)</li><li>Health Economics, Applied Economics, Economics &amp; Human Biology 등 게재</li></ul></details>
 <div class="plinks"><a href="https://jl422394.github.io/">연구 목록 →</a><button class="copy" type="button" data-copy="이정택 동국대학교 경제학과 교수(가계·거시 연구소 부대표)">표기 복사</button></div>
 </div>
 </article>
@@ -1114,7 +1122,7 @@ section[id],form[id]{scroll-margin-top:84px}
 <li><span class="tag">부동산·금융</span><b>한국은행 · 금융안정 관련 보고서</b><p>가계부채, 주택담보대출 동향 → 연구소 코멘트: 모기지 구성 관점</p></li>
 <li><span class="tag">부동산</span><b>국토연구원 · 주택시장 보고서</b><p>지역별 주택시장 → 연구소 코멘트: 이동과 생산성</p></li>
 <li><span class="tag">공적보험</span><b>국회예산정책처 · 사회보험 재정전망</b><p>건강보험·고용보험 재정 → 연구소 코멘트: 세대 간 부담</p></li>
-<li><span class="tag">인구</span><b>통계청 · 장래인구·가구 추계</b><p>고령화, 1인가구 → 연구소 코멘트: 거시 파급효과</p></li>
+<li><span class="tag">인구</span><b>통계청 · 장래인구·가구 추계</b><p>고령화, 1인 가구 → 연구소 코멘트: 거시 파급효과</p></li>
 <li><span class="tag">해외</span><b>IMF · OECD · BIS 보고서</b><p>해외 사례와 국제 비교 → 한국에 주는 시사점</p></li>
 </ul>
 </div>
@@ -1154,11 +1162,11 @@ section[id],form[id]{scroll-margin-top:84px}
 <div class="wrap fgrid">
 <div class="fcol fbrand">
 <a class="flogo" href="#top"><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#i-logo"/></svg><span><b>가계·거시 연구소</b><small>Household Macroeconomics Institute</small></span></a>
-<p>동국대학교 경제학과 교수 임태준이 설립한 경제 연구 미디어입니다. 가계와 거시경제 연구를 기사, 카드뉴스, 영상으로 풀어 전합니다.</p>
+<p>동국대학교 경제학과 임태준 교수가 세우고 동료 연구자들과 함께 운영하는 경제 연구 미디어입니다. 가계와 거시경제 연구를 기사, 카드뉴스, 영상으로 풀어 전합니다.</p>
 </div>
-<nav class="fcol" aria-label="하단 메뉴"><p class="mono">메뉴</p><a href="#featured">브리프</a><a href="#press">기자실</a><a href="#share">카드뉴스·숏폼</a><a href="#researchers">연구 소개</a><a href="#about">소개</a></nav>
+<nav class="fcol" aria-label="하단 메뉴"><p class="mono">메뉴</p><a href="#featured">브리프</a><a href="#press">기자실</a><a href="#policy">정책 브리프</a><a href="#share">카드뉴스·숏폼</a><a href="#researchers">연구 소개</a><a href="#about">소개</a></nav>
 <div class="fcol"><p class="mono">연구 분야</p><a class="fd fd-housing" href="#briefs" data-fa="fa-housing">부동산·주택금융</a><a class="fd fd-entre" href="#briefs" data-fa="fa-entre">창업·기업가정신</a><a class="fd fd-social" href="#briefs" data-fa="fa-social">공적보험·안전망</a><a class="fd fd-demo" href="#briefs" data-fa="fa-demo">인구구조 변화</a><a class="fd fd-fx" href="#briefs" data-fa="fa-fx">금융</a></div>
-<div class="fcol"><p class="mono">채널</p><span>유튜브 · 생활거시 (곧 공개)</span><span>인스타그램 · 생활거시 (곧 공개)</span><button class="copy" type="button" data-copy="자료: 생활거시 by 가계·거시 연구소 (임태준 동국대학교 경제학과 교수)">출처 표기 문구 복사</button></div>
+<div class="fcol"><p class="mono">채널</p><span>유튜브 · 생활거시 (곧 공개)</span><span>인스타그램 · 생활거시 (곧 공개)</span><button class="copy" type="button" data-copy="자료: 생활거시 by 가계·거시 연구소 (임태준 동국대학교 경제학과 교수)">카드뉴스·영상 출처 표기 복사</button></div>
 </div>
 <div class="wrap fbot"><span>© 2026 가계·거시 연구소</span></div>
 </footer>
@@ -1319,7 +1327,7 @@ const need=()=>{if(!f.classList.contains('cut'))return;const mh=parseFloat(getCo
 addEventListener('load',need);setTimeout(need,300)})();
 /* 상단 메뉴: 지금 보는 섹션 표시, 스크롤하면 얇아짐 */
 const topEl=document.querySelector('.top'),navEl=document.querySelector('.top nav'),navA=[...navEl.querySelectorAll('a')];
-const MAP={featured:'#featured',briefs:'#featured',press:'#press',share:'#share',researchers:'#researchers',about:'#about'};
+const MAP={featured:'#featured',briefs:'#featured',press:'#press',policy:'#policy',share:'#share',researchers:'#researchers',about:'#about'};
 const secs=Object.keys(MAP).concat('more').map($).filter(Boolean);
 let lastOn;
 function spy(){
@@ -1336,25 +1344,25 @@ addEventListener('scroll',spy,{passive:true});spy();
 const T=[
 {hook:'상병수당 도입의 필요성',area:'공적보험·안전망',line:'상병수당을 도입하면 경제와 가계 살림이 어떻게 달라지는지 따져 봤습니다.',cite:'임태준, Global Economic Review (2026)',tags:'#상병수당 #사회안전망'},
 {hook:'고정·변동금리 대출과 금리 인상 충격',area:'부동산·주택금융',line:'고정·변동금리 모기지 비중에 따른 정책 효과 차이 분석.',cite:'임태준(김지섭 공저), 워킹페이퍼',tags:'#주택담보대출 #금리'},
-{hook:'1인 가구 증가의 거시경제 효과',area:'인구구조 변화',line:'1인 가구 증가가 소비·저축·주거 수요에 주는 영향.',cite:'임태준, Hitotsubashi Journal of Economics (2019)',tags:'#1인가구 #인구구조'},
+{hook:'1인 가구 증가의 거시경제 효과',area:'인구구조 변화',line:'1인 가구 증가가 소비·저축·주거 수요에 주는 영향.',cite:'임태준, Hitotsubashi Journal of Economics (2019)',tags:'#1인 가구 #인구구조'},
 {hook:'집이 창업 자금이 되는 이유',area:'창업·기업가정신',line:'집을 담보로 한 자금 조달과 소상공인 창업.',cite:'임태준, Review of Economic Dynamics (2018)',tags:'#창업 #소상공인'},
 {hook:'건강보험료 부담의 세대 간 배분',area:'공적보험·안전망',line:'건강보험료 부담이 세대별로 어떻게 나뉘고 후생이 어떻게 달라지는지 따져 봤습니다.',cite:'임태준(한종석 공저), 워킹페이퍼',tags:'#건강보험 #세대'},
-{hook:'모기지 구조에 따른 통화정책 효과 차이',area:'부동산·주택금융',line:'모기지 구성에 따라 통화정책이 가계에 닿는 경로가 어떻게 다른지 따져 봤습니다.',cite:'임태준(김지섭 공저), 워킹페이퍼',tags:'#모기지 #통화정책'},
+{hook:'모기지 구조에 따른 통화정책 효과 차이',area:'부동산·주택금융',line:'고정·변동금리 대출 구성에 따라 금리 정책이 가계에 닿는 경로가 어떻게 다른지 따져 봤습니다.',cite:'임태준(김지섭 공저), 워킹페이퍼',tags:'#모기지 #통화정책'},
 {hook:'고령화 시대의 창업과 경제 역동성',area:'창업·기업가정신',line:'인구 변화에 따라 창업과 경제의 활력이 어떻게 달라지는지 따져 봤습니다.',cite:'임태준, Economic Modelling (2026)',tags:'#고령화 #창업'}];
 const P=[
-['아파서 일하지 못하는 동안 소득이 끊기면 가계는 어떻게 될까요?','상병수당은 근로자가 아파서 쉬는 동안 소득을 메워 주는 사회안전망입니다.','상병수당을 도입하면 경제와 가계 후생이 어떻게 달라지는지 모형으로 따져 봤습니다.'],
-['같은 금리 인상도 대출 구조에 따라 충격이 다릅니다.','고정금리와 변동금리 대출의 비중에 따라 정책 효과가 달라질 수 있습니다.','대출 구성에 따라 금리 정책 효과가 어떻게 바뀌는지 모형으로 따져 봤습니다.'],
-['1인가구가 빠르게 늘고 있습니다.','가구 구성이 바뀌면 소비, 저축, 주거 수요도 달라집니다.','1인가구 증가가 경제 전체를 어떻게 바꾸는지 모형으로 따져 봤습니다.'],
-['창업에는 자금이 필요합니다.','소상공인은 집을 담보로 자금을 마련하기도 합니다.','집을 담보로 쓸 수 있는지가 창업을 어떻게 바꾸는지 모형으로 따져 봤습니다.'],
-['건강보험료는 누가 얼마나 부담할까요?','부담은 세대와 소득에 따라 다르게 돌아갑니다.','보험료 부담이 세대별로 누구에게 돌아가는지 모형으로 따져 봤습니다.'],
-['기준금리를 올리면 그 충격은 가계에 어떻게 닿을까요?','전달 경로는 모기지 시장 구성에 따라 달라집니다.','모기지 구조에 따라 금리 정책이 가계에 닿는 길을 모형으로 따져 봤습니다.'],
-['인구가 고령화되면 창업은 어떻게 달라질까요?','새 회사가 생겨야 경제에 활력이 돕니다.','고령화가 창업과 경제의 활력을 어떻게 바꾸는지 모형으로 따져 봤습니다.']];
+['아파서 일하지 못하는 동안 소득이 끊기면 가계는 어떻게 될까요?','상병수당은 근로자가 아파서 쉬는 동안 소득을 메워 주는 사회안전망입니다.','모형으로 계산하면 상병수당 도입 뒤 고용은 ○○%, 가계 후생은 ○○% 달라집니다.'],
+['같은 금리 인상도 대출 구조에 따라 충격이 다릅니다.','고정금리와 변동금리 대출의 비중에 따라 정책 효과가 달라질 수 있습니다.','모형으로 계산하면 대출 구성에 따라 소비 감소 폭이 ○○%p까지 벌어집니다.'],
+['1인 가구가 빠르게 늘고 있습니다.','가구 구성이 바뀌면 소비, 저축, 주거 수요도 달라집니다.','모형으로 계산하면 1인 가구가 늘 때 총소비는 ○○% 달라집니다.'],
+['창업에는 자금이 필요합니다.','소상공인은 집을 담보로 자금을 마련하기도 합니다.','모형으로 계산하면 집을 담보로 쓸 수 있느냐에 따라 창업률이 ○○%p 달라집니다.'],
+['건강보험료는 누가 얼마나 부담할까요?','부담은 세대와 소득에 따라 다르게 돌아갑니다.','모형으로 계산한 세대 간 부담 차이는 ○○%입니다.'],
+['기준금리를 올리면 그 충격은 가계에 어떻게 닿을까요?','금리 인상이 가계로 번지는 경로는 고정·변동금리 대출 비중에 따라 달라집니다.','모형으로 계산하면 같은 금리 인상에도 소비 감소 폭이 ○○%p 차이 납니다.'],
+['인구가 고령화되면 창업은 어떻게 달라질까요?','새 회사가 생겨야 경제에 활력이 돕니다.','모형으로 계산하면 고령화가 진행될 때 창업률은 ○○%p 달라집니다.']];
 T.forEach((t,i)=>t.pts=P[i]);
 const SL=['표지','내용 1','내용 2','내용 3','마무리'];
 const slide=()=>{const el=document.querySelector('input[name=mks]:checked');return el?+el.id.slice(5):0};
 const bodyLines=()=>$('mk-body').value.split('\n').map(s=>s.trim()).filter(Boolean).slice(0,3);
 let capDirty=false;
-const F={'mk-f-11':[1080,1080,'인스타 피드 1:1','1x1'],'mk-f-45':[1080,1350,'인스타 세로 4:5','4x5'],'mk-f-916':[1080,1920,'릴스·숏츠 9:16','9x16'],'mk-f-169':[1280,720,'유튜브 썸네일 16:9','16x9']};
+const F={'mk-f-11':[1080,1080,'인스타 피드 1:1','1x1'],'mk-f-45':[1080,1350,'인스타 세로 4:5','4x5'],'mk-f-916':[1080,1920,'릴스·숏츠 커버 9:16','9x16'],'mk-f-169':[1280,720,'유튜브 썸네일 16:9','16x9']};
 const C={
 'mk-c-navy':{bg:'#0a2a5e',fg:'#ffffff',sub:'#b9cbe6',tagBg:'#4cc3ff',tagFg:'#06204a',mark:'#4cc3ff',alpha:1,under:true},
 'mk-c-white':{bg:'#ffffff',fg:'#0c1a30',sub:'#556178',tagBg:'#0a5bd3',tagFg:'#ffffff',mark:'#4cc3ff',alpha:.38},
@@ -1390,29 +1398,31 @@ function paint(){
   const [W,H]=pick('mkf',F),c=pick('mkc',C),t=topic(),sl=slide(),bl=bodyLines();
   let text=$('mk-text').value.trim(),tagText=t.area;
   if(sl>=1&&sl<=3){text=bl[sl-1]||'내용 문구 '+sl+'번째 줄을 입력하세요';tagText=t.area+' · '+sl+'/3'}
-  if(sl===4){text='전체 해설은 '+BRAND+' 브리프에서';tagText='더 보기'}
+  if(sl===4){text='저장해 두고, 전체 숫자는 '+BRAND+' 브리프에서 확인하세요';tagText='더 보기'}
   if(cv.width!==W||cv.height!==H){cv.width=W;cv.height=H}
   const wide=W>H,u=wide?H:W,pad=Math.round(u*(wide?.1:.085));
+  /* 릴스·숏츠: 위 메뉴, 아래 캡션, 오른쪽 버튼이 덮는 자리를 비운다 */
+  const tallS=H/W>1.5,tI=tallS?Math.round(H*.12):0,bI=tallS?Math.round(H*.18):0,rI=tallS?Math.round(W*.12):0;
   ctx.fillStyle=c.bg;ctx.fillRect(0,0,W,H);
   const art=BGI[cid()];
   const kind=W>H?'wide':H/W>1.5?'tall':'bg',own=!!(art&&art[kind]);
   if(art){const im=art[kind]||art.bg,k=Math.max(W/im.width,H/im.height),dw=im.width*k,dh=im.height*k;ctx.drawImage(im,(W-dw)/2,(H-dh)/2,dw,dh)}
-  const zw=own&&kind==='wide'?W*.55-pad:W-2*pad,zy=own&&kind==='tall'?H*.42:Infinity;
+  const zw=(own&&kind==='wide'?W*.55-pad:W-2*pad)-rI,zy=own&&kind==='tall'?H*.42:Infinity;
   ctx.textBaseline='alphabetic';ctx.textAlign='left';
   /* 상단: 연구원 이름 */
   const bs=Math.round(u*.032);
-  ctx.font='700 '+bs+'px '+SANS;ctx.fillStyle=c.fg;ctx.fillText('생활거시 by '+BRAND,pad,pad+bs);
-  ctx.fillStyle=c.mark;ctx.fillRect(pad,pad+bs*1.45,bs*2.2,Math.max(4,bs*.16));
+  ctx.font='700 '+bs+'px '+SANS;ctx.fillStyle=c.fg;ctx.fillText('생활거시 by '+BRAND,pad,tI+pad+bs);
+  ctx.fillStyle=c.mark;ctx.fillRect(pad,tI+pad+bs*1.45,bs*2.2,Math.max(4,bs*.16));
   /* 하단: 출처 */
-  const fs=Math.round(u*.024);
+  const fs=Math.round(u*.03);
   ctx.font='400 '+fs+'px '+SANS;
-  const src=wrap('원 논문: '+t.cite+' · 해설: '+BRAND+' 브리프',W-2*pad).slice(0,2);
+  const src=wrap('원 논문: '+t.cite+' · 해설: '+BRAND+' 브리프',W-2*pad-rI).slice(0,2);
   const footH=src.length*fs*1.5+fs*1.2;
-  const ruleY=H-pad-footH;
-  ctx.fillStyle=c.sub;ctx.globalAlpha=.45;ctx.fillRect(pad,ruleY,W-2*pad,2);ctx.globalAlpha=1;
+  const ruleY=H-pad-bI-footH;
+  ctx.fillStyle=c.sub;ctx.globalAlpha=.45;ctx.fillRect(pad,ruleY,W-2*pad-rI,2);ctx.globalAlpha=1;
   src.forEach((l,i)=>ctx.fillText(l,pad,ruleY+fs*1.9+i*fs*1.5));
   /* 가운데: 분야 꼬리표 + 문구 */
-  const y1=pad+bs*3.2,y2=Math.min(ruleY-bs,zy);
+  const y1=tI+pad+bs*3.2,y2=Math.min(ruleY-bs,zy);
   const ts=Math.round(u*.028),tagH=ts*1.9,gap=ts*1.3;
   let s=Math.round(u*(wide?.15:.118)*(sl?.66:1)),lines=[],lh=0;
   for(let i=0;i<40;i++){
@@ -1443,13 +1453,13 @@ async function render(){
   if(!document.fonts||!document.fonts.load)return;
   const t=topic();
   try{await Promise.all([
-    document.fonts.load('800 64px "Pretendard Variable"',$('mk-text').value+$('mk-body').value+'전체 해설은 브리프에서가'),
+    document.fonts.load('800 64px "Pretendard Variable"',$('mk-text').value+$('mk-body').value+'저장해 두고, 전체 숫자는 브리프에서 확인하세요가'),
     document.fonts.load('700 32px "IBM Plex Sans KR"','생활거시 by '+BRAND),
     document.fonts.load('600 32px "IBM Plex Sans KR"',t.area+' · 1/3 더 보기'),
     document.fonts.load('400 32px "IBM Plex Sans KR"','원 논문: '+t.cite+' · 해설: '+BRAND+' 브리프')])}catch(_){}
   if(my===token)paint();
 }
-function caption(){const t=topic(),text=$('mk-text').value.trim()||t.hook,bl=bodyLines();return text+'\n\n'+(bl.length?bl.map(l=>'• '+l).join('\n'):t.line)+'\n\n원 논문: '+t.cite+'\n해설: 생활거시 by '+BRAND+'\n\n#생활거시 #가계거시 #거시경제 '+t.tags}
+function caption(){const t=topic(),text=$('mk-text').value.trim()||t.hook,bl=bodyLines();const q=bl.length&&/\?$/.test(bl[0])?bl[0]:'';return (q?q+'\n\n':'')+text+'\n\n'+(bl.length?bl.slice(q?1:0).map(l=>'• '+l).join('\n'):t.line)+'\n\n자료: 가계·거시 연구소\n원 논문: '+t.cite+'\n해설: 생활거시 by '+BRAND+'\n\n#생활거시 #가계거시 #거시경제 '+t.tags+' #경제공부 #경제상식 #카드뉴스'}
 function update(){
   const f=pick('mkf',F);
   $('mk-dim').textContent=f[0]+' × '+f[1]+' · '+f[2]+' · '+SL[slide()];
@@ -1471,7 +1481,7 @@ const hosted=!!(window.claude&&window.claude.use);
 const dlP=hosted?window.claude.use('downloads').catch(()=>null):null;
 if(dlP)dlP.then(d=>{if(!d){$('mk-save').hidden=true;$('mk-save-all').hidden=true;say('이 보기에서는 PNG 저장을 쓸 수 없습니다. 문구 복사는 그대로 됩니다.')}});
 $('mk-save').addEventListener('click',()=>{
-  const name='brief-card-'+pick('mkf',F)[3]+'-'+(slide()+1)+'.png';
+  const name='saenghwal-'+(T.indexOf(topic())+1)+'-'+pick('mkf',F)[3]+'-'+(slide()+1)+'.png';
   cv.toBlob(async blob=>{
     if(!blob){say('이미지를 만들지 못했습니다. 다시 눌러 주세요.');return}
     if(!hosted){const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),4000);say('PNG를 저장했습니다.');return}
@@ -1484,11 +1494,18 @@ $('mk-save').addEventListener('click',()=>{
 const blobOf=()=>new Promise(r=>cv.toBlob(r,'image/png'));
 $('mk-save-all').addEventListener('click',async()=>{
   const cur=slide();let ok=true;
+  /* 휴대폰: 5장을 한 번에 공유 시트로 넘겨 사진 앱에 저장 */
+  if(!hosted&&navigator.canShare&&matchMedia('(pointer:coarse)').matches){
+    const files=[];
+    for(let i=0;i<5;i++){$('mk-s-'+i).checked=true;paint();const b=await blobOf();if(b)files.push(new File([b],'saenghwal-'+(T.indexOf(topic())+1)+'-'+pick('mkf',F)[3]+'-'+(i+1)+'.png',{type:'image/png'}))}
+    $('mk-s-'+cur).checked=true;update();
+    if(files.length===5&&navigator.canShare({files})){try{await navigator.share({files});say('5장을 넘겼습니다. 사진 앱에 저장하세요.')}catch(err){if(err&&err.name!=='AbortError')say('공유하지 못했습니다. 한 장씩 저장해 주세요.')}return}
+  }
   for(let i=0;i<5&&ok;i++){
     $('mk-s-'+i).checked=true;paint();
     const blob=await blobOf();
     if(!blob){ok=false;say('이미지를 만들지 못했습니다. 다시 눌러 주세요.');break}
-    const name='brief-card-'+pick('mkf',F)[3]+'-'+(i+1)+'.png';
+    const name='saenghwal-'+(T.indexOf(topic())+1)+'-'+pick('mkf',F)[3]+'-'+(i+1)+'.png';
     if(!hosted){const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;document.body.appendChild(a);a.click();a.remove();await new Promise(r=>setTimeout(r,400));continue}
     const d=await dlP;
     if(!d){ok=false;say('이 보기에서는 PNG 저장을 쓸 수 없습니다.');break}
@@ -1708,8 +1725,9 @@ h1,h2,h3{letter-spacing:-.03em}
 (()=>{const tr=document.getElementById('shelf-track');if(!tr)return;
 const all=[...document.querySelectorAll('.bgrid .bc')];if(!all.length){tr.closest('.shelf').hidden=true;return}
 /* 분야를 돌아가며 골라 5편만 싣는다(예시), 가운데 표지 양옆에 두 권씩 */
-const by={},order=[];all.forEach(a=>{const f=a.dataset.a||'x';if(!by[f]){by[f]=[];order.push(f)}by[f].push(a)});
-const pick=[];for(let r=0;pick.length<5&&r<all.length;r++)for(const f of order){if(by[f][r]&&pick.length<5)pick.push(by[f][r])}
+const pub=all.filter(a=>{const st=a.querySelector('.st');return st&&st.textContent.trim()==='논문'});const pool=pub.length>=5?pub:all;
+const by={},order=[];pool.forEach(a=>{const f=a.dataset.a||'x';if(!by[f]){by[f]=[];order.push(f)}by[f].push(a)});
+const pick=[];for(let r=0;pick.length<5&&r<pool.length;r++)for(const f of order){if(by[f][r]&&pick.length<5)pick.push(by[f][r])}
 const art=f=>{const im=document.querySelector('.ft[data-a="'+f+'"] img');return im?im.getAttribute('src'):''};
 const pos=['50% 50%','20% 40%','80% 45%','50% 20%'],seen={};
 const cnt=document.getElementById('shelf-count');cnt.className='shelf-dots';cnt.removeAttribute('aria-live');
@@ -1827,5 +1845,28 @@ const st=Math.min(2,cs.length-1);requestAnimationFrame(()=>{fit();tr.scrollLeft=
 @keyframes cvGlint{0%{background-position:160% 0,0 0,0 0}28%,100%{background-position:-60% 0,0 0,0 0}}
 @media (max-width:1180px){.cover::before,.cover::after{display:none}}
 </style>
+<style>
+/* 8인 검토 반영 */
+.cite-top{margin:0 0 22px}
+.cite-b{display:flex;flex-wrap:wrap;gap:8px;align-self:start;justify-content:flex-end}
+@media (max-width:860px){.cite-b{justify-content:flex-start}}
+.cmp td.prep{font-size:12px;color:var(--muted);white-space:nowrap}
+.room .rs{margin:10px 0 0;font-size:12.5px;font-weight:700;color:var(--act)}
+.sub-priv{margin:8px 0 0;font-size:12px;opacity:.75}
+.terms-cta{margin:16px 0 0}
+.back-read{position:fixed;left:50%;bottom:20px;z-index:300;transform:translateX(-50%);padding:11px 18px;border-radius:999px;border:0;background:#0a2a5e;color:#fff;font:600 14px/1 var(--sans,inherit);box-shadow:0 10px 24px rgba(6,20,45,.28);cursor:pointer}
+.back-read:hover{background:#0a5bd3}
+.person details[open] summary{margin-bottom:4px}
+</style>
+<script>
+/* 구독하러 맨 위로 갔을 때, 읽던 자리로 돌아가는 버튼 */
+(()=>{let back=null,btn=null;
+document.addEventListener('click',e=>{const a=e.target.closest('a[href="#subscribe"]');if(!a)return;if(scrollY<window.innerHeight)return;back=scrollY;
+ if(!btn){btn=document.createElement('button');btn.type='button';btn.className='back-read';btn.textContent='읽던 곳으로 돌아가기 ↓';document.body.appendChild(btn);
+  btn.addEventListener('click',()=>{if(back!=null)scrollTo({top:back,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});btn.hidden=true;back=null})}
+ btn.hidden=false;setTimeout(()=>{const em=document.getElementById('sub-email');if(em)em.focus({preventScroll:true})},500)});
+addEventListener('scroll',()=>{if(btn&&!btn.hidden&&back!=null&&Math.abs(scrollY-back)<200){btn.hidden=true;back=null}},{passive:true});
+})();
+</script>
 </body>
 </html>
