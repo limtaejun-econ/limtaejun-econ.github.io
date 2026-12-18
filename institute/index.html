@@ -817,7 +817,7 @@ section[id],form[id]{scroll-margin-top:84px}
 <fieldset><legend>색</legend>
 <input class="chip-in" type="radio" name="mkc" id="mk-c-navy" checked><label class="chip" for="mk-c-navy">남색</label>
 <input class="chip-in" type="radio" name="mkc" id="mk-c-white"><label class="chip" for="mk-c-white">종이</label>
-<input class="chip-in" type="radio" name="mkc" id="mk-c-yellow"><label class="chip" for="mk-c-yellow">노랑</label>
+<input class="chip-in" type="radio" name="mkc" id="mk-c-yellow"><label class="chip" for="mk-c-yellow">파랑</label>
 </fieldset>
 <div class="cap">
 <p class="mono"><label for="mk-caption">올릴 문구 · 고쳐 쓸 수 있습니다</label></p>
@@ -1294,19 +1294,19 @@ const bodyLines=()=>$('mk-body').value.split('\n').map(s=>s.trim()).filter(Boole
 let capDirty=false;
 const F={'mk-f-11':[1080,1080,'인스타 피드 1:1','1x1'],'mk-f-45':[1080,1350,'인스타 세로 4:5','4x5'],'mk-f-916':[1080,1920,'릴스·숏츠 9:16','9x16'],'mk-f-169':[1280,720,'유튜브 썸네일 16:9','16x9']};
 const C={
-'mk-c-navy':{bg:'#0f1a36',fg:'#ffffff',sub:'#b7c0da',tagBg:'#ffd84a',tagFg:'#0f1a36',mark:'#ffd84a',alpha:1,under:true},
-'mk-c-white':{bg:'#ffffff',fg:'#101a33',sub:'#566079',tagBg:'#101a33',tagFg:'#ffffff',mark:'#ffd84a',alpha:1},
-'mk-c-yellow':{bg:'#ffd84a',fg:'#101a33',sub:'#4b4418',tagBg:'#101a33',tagFg:'#ffd84a',mark:'#ffffff',alpha:.85}};
+'mk-c-navy':{bg:'#0a2a5e',fg:'#ffffff',sub:'#b9cbe6',tagBg:'#4cc3ff',tagFg:'#06204a',mark:'#4cc3ff',alpha:1,under:true},
+'mk-c-white':{bg:'#ffffff',fg:'#0c1a30',sub:'#556178',tagBg:'#0a5bd3',tagFg:'#ffffff',mark:'#4cc3ff',alpha:.38},
+'mk-c-yellow':{bg:'#0a5bd3',fg:'#ffffff',sub:'#d3e3f8',tagBg:'#ffffff',tagFg:'#0a5bd3',mark:'#ffffff',alpha:1,under:true}};
 const cv=$('mk-canvas'),ctx=cv.getContext('2d');
 /* 카드뉴스 배경과 형광펜 붓 자국(Gemini 생성 그림에서 분리): 붓 자국은 제목 줄마다 길이에 맞춰 깋는다 */
 /* wide(16:9)·tall(9:16)은 그림이 있는 자리를 비워 두고 글자를 넣는다: wide는 왼쪽 55%, tall은 위쪽 42% */
-const BG={'mk-c-navy':{bg:'assets/brand/card/card-navy.jpg',br:'assets/brand/card/brush-navy.png',wide:'assets/brand/video/yt-navy.jpg',tall:'assets/brand/video/shorts-navy.jpg'},'mk-c-white':{bg:'assets/brand/card/card-paper.jpg',br:'assets/brand/card/brush-paper.png'}},BGI={};
+const BG={},BGI={}; /* 12/18: 새 테마에서는 옛 노랑 붓 그림 대신 단색 배경과 직선 밑줄을 쓴다 */
 const bmp=u=>fetch(u).then(r=>r.ok?r.blob():Promise.reject()).then(b=>createImageBitmap(b));
 for(const k in BG){const ks=Object.keys(BG[k]);Promise.all(ks.map(n=>bmp(BG[k][n]))).then(a=>{const o={};ks.forEach((n,i)=>o[n]=a[i]);BGI[k]=o;render()}).catch(()=>{})}
 const cid=()=>{const el=document.querySelector('input[name=mkc]:checked');return el?el.id:'mk-c-navy'};
 const pick=(name,map)=>{const el=document.querySelector('input[name='+name+']:checked');return map[el?el.id:Object.keys(map)[0]]};
 const topic=()=>T[+$('mk-topic').value]||T[0];
-const DISPLAY='Hahmlet, "Noto Serif KR", serif',SANS='"IBM Plex Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif';
+const DISPLAY='"Pretendard Variable", Pretendard, "IBM Plex Sans KR", sans-serif',SANS='"IBM Plex Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif';
 
 function wrap(text,maxW){
   const out=[];
@@ -1381,7 +1381,7 @@ async function render(){
   if(!document.fonts||!document.fonts.load)return;
   const t=topic();
   try{await Promise.all([
-    document.fonts.load('800 64px Hahmlet',$('mk-text').value+$('mk-body').value+'전체 해설은 브리프에서가'),
+    document.fonts.load('800 64px "Pretendard Variable"',$('mk-text').value+$('mk-body').value+'전체 해설은 브리프에서가'),
     document.fonts.load('700 32px "IBM Plex Sans KR"','생활거시 by '+BRAND),
     document.fonts.load('600 32px "IBM Plex Sans KR"',t.area+' · 1/3 더 보기'),
     document.fonts.load('400 32px "IBM Plex Sans KR"','원 논문: '+t.cite+' · 해설: '+BRAND+' 브리프')])}catch(_){}
@@ -1705,6 +1705,21 @@ const st=Math.min(1,cs.length-1);requestAnimationFrame(()=>{tr.scrollLeft=cs[st]
 .person.join:hover{border-color:var(--act)}
 .about.ab2+.fine,.ab2 .fine{margin-top:22px;font-size:13.5px;color:var(--muted);max-width:900px}
 @media (max-width:520px){.ppl{grid-template-columns:1fr}.person{grid-template-columns:76px minmax(0,1fr);gap:14px;padding:16px}.person img{width:76px}}
+</style>
+<style>
+/* 04 카드뉴스 섹션: 다른 섹션과 같은 밝은 테마로 */
+.deep{--deep:var(--surface);--on-deep:var(--ink);--deep-line:var(--line);background:var(--surface);color:var(--ink);color-scheme:normal;border-top:1px solid var(--line);border-bottom:1px solid var(--line);--c-housing:#c2562b;--c-entre:#6a4bc4;--c-social:#1f8a6b;--c-demo:#c23a6b;--c-fx:#0e7c86}
+.deep .head::before{color:color-mix(in srgb,var(--ink) 28%,transparent)}
+.deep .head{border-top-color:var(--ink)}
+.deep .chip{background:var(--paper);border-color:var(--line);color:var(--ink)}
+.deep .chip-in:checked+.chip{background:var(--act);border-color:var(--act);color:#fff}
+.deep .chip-in:focus-visible+.chip{outline-color:var(--act)}
+.deep .btn.pri{background:var(--act);color:#fff}
+.deep .btn.line{border-color:var(--line);color:var(--ink)}
+.ctl select,.ctl textarea{background:var(--paper)}
+.ctl select option{background:var(--paper);color:var(--ink)}
+.stage{background:var(--paper);border-color:var(--line)}
+.cap{background:var(--paper)}
 </style>
 </body>
 </html>
