@@ -243,7 +243,6 @@ section[id],form[id]{scroll-margin-top:84px}
 <a href="#briefs" data-role="r-reader">브리프 보기 →</a>
 </article>
 <article class="lane" data-lane="r-policy">
-<img class="lane-ph" src="assets/img/photo/lane-research.webp" alt="" width="800" height="480" loading="lazy" decoding="async">
 <p class="mono">연구자용 · <span class="nw">For researchers</span></p>
 <h2>연구를 더 많은 사람에게 알리고 싶으시다면</h2>
 <ul><li>논문을 일반 독자용 브리프로 정리</li><li>기자용 프레스 킷과 카드뉴스로 배포</li><li>세미나 발표와 대담 기회</li></ul>
@@ -1912,7 +1911,9 @@ const st=Math.min(2,cs.length-1);requestAnimationFrame(()=>{fit();tr.scrollLeft=
 .vt-bg.top{object-position:50% 20%}
 .vt-bg.flip{transform:scaleX(-1)}
 .vt.has-bg::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(6,16,40,.72) 0%,rgba(6,16,40,.2) 38%,rgba(6,16,40,.9) 100%)}
-.vt.has-bg h4{color:#fff}
+.vt.has-bg{color:#fff;--on-deep:#eef1f8;--deep-line:rgba(255,255,255,.45)}
+.vt.has-bg h4,.vt.has-bg .mini{color:#fff}
+.vt.has-bg .mini:hover{color:var(--hl);border-color:var(--hl)}
 @media (prefers-reduced-motion:reduce){.cov-media video,.vt video{display:none}}
 </style>
 <script>
