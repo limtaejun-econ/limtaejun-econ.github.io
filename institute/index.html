@@ -1918,8 +1918,7 @@ const st=Math.min(2,cs.length-1);requestAnimationFrame(()=>{fit();tr.scrollLeft=
 /* 첫 화면 빌딩숲이 더 보이게 (Dec 19 사용자 의견): 덮개를 옅게, 글자 쪽만 어둡게 */
 .cover::before{background-image:linear-gradient(118deg,transparent 42%,rgba(255,255,255,.16) 50%,transparent 58%),linear-gradient(118deg,rgba(76,195,255,.03),rgba(10,91,211,.10) 60%,rgba(15,95,204,.18)),repeating-linear-gradient(-62deg,rgba(255,255,255,.035) 0 1px,transparent 1px 22px)}
 .cover::after{background:linear-gradient(118deg,transparent 40%,rgba(76,195,255,.85) 40%,rgba(76,195,255,.85) 41.4%,transparent 41.4%,transparent 55%,rgba(143,214,255,.08) 55%,rgba(143,214,255,.08) 66%,transparent 66%,transparent 78%,rgba(10,91,211,.2) 78%,rgba(10,91,211,.2) 88%,transparent 88%)}
-.cov-media video{opacity:1;filter:brightness(1.18) saturate(1.1);transform-origin:70% 60%;animation:covDrift 18s ease-in-out infinite alternate}
-@keyframes covDrift{from{transform:scale(1)}to{transform:scale(1.14) translate(-2%,1%)}}
+.cov-media video{opacity:1;filter:brightness(1.18) saturate(1.1)}
 @media (max-width:1180px){.cov-media{opacity:1}.cov-media::after{background:linear-gradient(180deg,rgba(6,32,74,.86) 0%,rgba(6,32,74,.66) 55%,rgba(6,32,74,.42) 100%)}.cov h1,.cov .sub-h,.cov .kick{text-shadow:0 2px 14px rgba(4,14,36,.55)}}
 </style>
 <script>
