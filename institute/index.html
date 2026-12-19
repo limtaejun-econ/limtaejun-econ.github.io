@@ -45,6 +45,13 @@ button,input,select,textarea{font:inherit;color:inherit}
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
+<style id="rv-css">
+/* 스크롤 등장 효과: 스크립트가 .rv-on을 붙였을 때만 숨김 → 스크립트가 안 돌아도 내용은 보임 */
+.rv-on .rv{opacity:0;transform:translate3d(0,34px,0)}
+.rv-on .rv.rv-in{opacity:1;transform:none;transition:opacity .55s ease-out,transform .85s cubic-bezier(.34,1.45,.64,1)}
+@media print{.rv-on .rv{opacity:1!important;transform:none!important}}
+@media (prefers-reduced-motion:reduce){.rv-on .rv{opacity:1!important;transform:none!important;transition:none!important}}
+</style>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-logo" viewBox="0 0 100 100"><polyline points="12,44 50,13 88,44" fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><rect x="24" y="62" width="13" height="24" rx="2.5" style="fill:var(--logo-bar,#0a5bd3)"/><rect x="43.5" y="52" width="13" height="34" rx="2.5" style="fill:var(--logo-bar,#0a5bd3)"/><rect x="63" y="40" width="13" height="46" rx="2.5" fill="#4cc3ff"/></symbol><symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="10.5" width="14" height="10" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol></svg>
@@ -1974,6 +1981,42 @@ document.addEventListener('click',e=>{const a=e.target.closest('a[href="#subscri
   btn.addEventListener('click',()=>{if(back!=null)scrollTo({top:back,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});btn.hidden=true;back=null})}
  btn.hidden=false;setTimeout(()=>{const em=document.getElementById('sub-email');if(em)em.focus({preventScroll:true})},500)});
 addEventListener('scroll',()=>{if(btn&&!btn.hidden&&back!=null&&Math.abs(scrollY-back)<200){btn.hidden=true;back=null}},{passive:true});
+})();
+</script>
+<script>
+/* 스크롤 등장 효과(살짝 튕기듯 올라옴). 움직임 줄이기 설정·구형 브라우저에서는 꺼짐 */
+(()=>{
+if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+const vis=e=>e.getClientRects().length>0&&!/^(SCRIPT|STYLE|TEMPLATE)$/.test(e.tagName);
+const cs=e=>getComputedStyle(e);
+const ok=e=>{const c=cs(e);return c.transform==='none'&&c.animationName==='none'&&c.position!=='fixed'};
+const units=[];
+const add=e=>{if(vis(e)&&ok(e))units.push(e)};
+const split=e=>{const k=[...e.children].filter(vis);return cs(e).display.includes('grid')&&k.length>1&&k.length<=8?k:null};
+document.querySelectorAll('section:not(.hero)').forEach(sec=>{
+  if(sec.parentElement.closest('section'))return;
+  const wraps=[...sec.children].filter(c=>c.classList.contains('wrap'));
+  const tops=wraps.length?wraps:[sec];
+  tops.forEach(w=>{
+    const d=cs(w).display;
+    const kids=[...w.children].filter(vis);
+    if(w!==sec&&(d.includes('grid')||d.includes('flex'))&&kids.length>1){kids.forEach(add);return}
+    kids.forEach(k=>{if(k.tagName==='SECTION'){[...(k.querySelector(':scope>.wrap')||k).children].filter(vis).forEach(x=>{const s2=split(x);s2?s2.forEach(add):add(x)});return}
+      const s1=split(k);s1?s1.forEach(add):add(k)});
+  });
+});
+if(!units.length)return;
+units.forEach(u=>u.classList.add('rv'));
+document.documentElement.classList.add('rv-on');
+const done=u=>{u.classList.remove('rv','rv-in');u.style.transitionDelay=''};
+const io=new IntersectionObserver(ents=>{
+  const ins=ents.filter(e=>e.isIntersecting).sort((a,b)=>a.boundingClientRect.top-b.boundingClientRect.top||a.boundingClientRect.left-b.boundingClientRect.left);
+  ins.forEach((e,i)=>{const u=e.target;io.unobserve(u);
+    u.style.transitionDelay=Math.min(i,5)*80+'ms';
+    requestAnimationFrame(()=>u.classList.add('rv-in'));
+    setTimeout(()=>done(u),1000+Math.min(i,5)*80);});
+},{rootMargin:'0px 0px -8% 0px',threshold:0});
+units.forEach(u=>io.observe(u));
 })();
 </script>
 </body>
