@@ -71,6 +71,13 @@ button,input,select,textarea{font:inherit;color:inherit}
 .lanes-sec .lane ul{font-size:14.5px;gap:4px;line-height:1.6}
 .lanes-sec .lane .kw{font-weight:600}
 .lanes-sec .lane a{padding:8px 14px;font-size:14px}
+/* 카드 제목이 고르지 않은 카드에서도 잘 보이게: 파랑 막대 + 굵은 제목 + 파랑 영문 */
+.lanes-sec .lane h2.lane-t{font-weight:700;font-size:22px;color:var(--ink)}
+.lanes-sec .lane h2.lane-t::before{content:"";display:block;width:32px;height:4px;margin-bottom:12px;border-radius:2px;background:var(--act)}
+.lanes-sec .lane.inv h2.lane-t::before{background:#4cc3ff}
+.lanes-sec .lane h2.lane-t .en{font-size:12px;font-weight:700;letter-spacing:.14em;color:var(--act)}
+.lanes-sec .lane.inv h2.lane-t .en{color:#4cc3ff}
+.lanes-sec .lane:not(.inv){background:var(--paper);border-color:color-mix(in srgb,var(--act) 22%,var(--line))}
 </style>
 <style>/* 07 소개: 기자·크리에이터·연구자 세 갈래 소개 */
 .about.ab2 .ab-intro{max-width:none}
@@ -375,12 +382,12 @@ section[id],form[id]{scroll-margin-top:84px}
 <div class="briefs" id="presskit">
 <div class="btabs" role="tablist" aria-label="최신 브리프 고르기">
 <button class="btab" type="button" role="tab" id="tab-em" aria-controls="brief-em" aria-selected="true" tabindex="0">
-<span class="bt-meta"><span class="bt-vol">Vol.02</span><span class="bt-field">창업·기업가정신</span></span>
+<span class="bt-meta"><span class="bt-vol">2026 Vol.01</span><span class="bt-field">창업·기업가정신</span></span>
 <span class="bt-title">인구 감소와 창업</span>
 <span class="bt-dek">일손이 귀해지면 임금이 오르고, 창업의 문턱도 그만큼 높아집니다.</span>
 </button>
 <button class="btab" type="button" role="tab" id="tab-sick" aria-controls="brief-sick" aria-selected="false" tabindex="-1">
-<span class="bt-meta"><span class="bt-vol">Vol.01</span><span class="bt-field">공적보험·안전망</span></span>
+<span class="bt-meta"><span class="bt-vol">2026 Vol.02</span><span class="bt-field">공적보험·안전망</span></span>
 <span class="bt-title">상병수당</span>
 <span class="bt-dek">아픈 근로자는 확실히 나아지지만, 돈을 어디서 걷느냐에 따라 경제 전체의 득실이 갈립니다.</span>
 </button>
@@ -390,7 +397,7 @@ section[id],form[id]{scroll-margin-top:84px}
 <div class="feat">
 <article class="pub">
 <img class="pub-ph" src="assets/img/fields/entre.jpg" alt="" width="1200" height="675" loading="lazy" decoding="async">
-<p class="meta mono"><span>Vol.02</span><span>2026년 12월</span><span>창업·기업가정신</span><span>Economic Modelling 2026</span></p>
+<p class="meta mono"><span>2026 Vol.01</span><span>2026년 12월</span><span>창업·기업가정신</span><span>Economic Modelling 2026</span></p>
 <h3>인구 감소 시대의 창업 위축</h3>
 <p class="dek">일손이 귀해지면 임금이 오르고, 창업의 문턱도 그만큼 높아집니다.</p>
 <ol>
@@ -439,7 +446,7 @@ section[id],form[id]{scroll-margin-top:84px}
 <div class="feat">
 <article class="pub">
 <img class="pub-ph" src="assets/img/photo/feat-sick.webp" alt="" width="1200" height="675" loading="lazy" decoding="async">
-<p class="meta mono"><span>Vol.01</span><span>2026년 12월</span><span>공적보험·안전망</span><span>Global Economic Review 2026</span></p>
+<p class="meta mono"><span>2026 Vol.02</span><span>2026년 12월</span><span>공적보험·안전망</span><span>Global Economic Review 2026</span></p>
 <h3>상병수당 도입과 재원 방식별 득실</h3>
 <p class="dek">아픈 근로자는 확실히 나아지지만, 돈을 어디서 걷느냐에 따라 경제 전체의 득실이 갈립니다.</p>
 <ol>
