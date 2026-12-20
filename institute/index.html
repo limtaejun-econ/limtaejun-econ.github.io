@@ -133,6 +133,22 @@ button,input,select,textarea{font:inherit;color:inherit}
 }
 @media (prefers-reduced-motion:reduce){#featured .btab{transition:none}}
 </style>
+<style>/* 01 최신 브리프 v3 (웹디자이너 3인): 왼쪽 레일 = 목록 + 고른 브리프의 숫자 칸, 오른쪽 = 본문 */
+#featured .briefs{grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:28px}
+#featured .brail{display:flex;flex-direction:column;gap:20px;min-width:0}
+#featured .btabs{position:static;gap:8px}
+#featured .btabs-h{display:none}
+#featured .bkit[hidden]{display:none}
+#featured .brail .kit{position:static;margin:0}
+#featured .bpanel .feat{grid-template-columns:1fr}
+@media (max-width:860px){
+  #featured .briefs{grid-template-columns:1fr}
+  #featured .brail{display:contents}
+  #featured .btabs{order:1}
+  #featured .bpanel{order:2}
+  #featured .bkit{order:3}
+}
+</style>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-logo" viewBox="0 0 100 100"><polyline points="12,44 50,13 88,44" fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><rect x="24" y="62" width="13" height="24" rx="2.5" style="fill:var(--logo-bar,#0a5bd3)"/><rect x="43.5" y="52" width="13" height="34" rx="2.5" style="fill:var(--logo-bar,#0a5bd3)"/><rect x="63" y="40" width="13" height="46" rx="2.5" fill="#4cc3ff"/></symbol><symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="10.5" width="14" height="10" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol></svg>
@@ -385,8 +401,8 @@ section[id],form[id]{scroll-margin-top:84px}
 <p>요약, 핵심 숫자, 인용 문장, 출처는 누구나 볼 수 있습니다. 1쪽 요약 PDF와 차트 원본은 구독자에게 메일로 보내 드립니다.</p>
 </div>
 <div class="briefs" id="presskit">
+<div class="brail">
 <div class="btabs" role="tablist" aria-label="최신 브리프 고르기" aria-orientation="vertical">
-<p class="btabs-h" aria-hidden="true">최신 브리프</p>
 <button class="btab" type="button" role="tab" id="tab-em" aria-controls="brief-em" aria-selected="true" tabindex="0">
 <span class="bt-meta"><span class="bt-vol">2026 Vol.01</span><span class="bt-field">창업·기업가정신</span></span>
 <span class="bt-title">인구 감소와 창업</span>
@@ -397,6 +413,35 @@ section[id],form[id]{scroll-margin-top:84px}
 <span class="bt-title">상병수당</span>
 <span class="bt-dek">아픈 근로자는 확실히 나아지지만, 돈을 어디서 걷느냐에 따라 경제 전체의 득실이 갈립니다.</span>
 </button>
+</div>
+<aside class="kit bkit" data-for="brief-em">
+<p class="mono">숫자로 보는 2070년</p>
+<h3>2020년과 2070년 비교</h3>
+<ul class="kv">
+<li><span>65세 이상 비중</span><b>15.7% → 47.5%</b></li>
+<li><span>창업 비율</span><b>2.75% → 2.03%</b></li>
+<li><span>중소기업의 GDP 비중</span><b>45.1% → 27.4%</b></li>
+<li><span>창업 감소 중 임금 몫</span><b>91.7%</b></li>
+<li><span>2070년생 후생</span><b>+3.0%</b></li>
+<li><span>증세 시 2070년생 후생</span><b>−8.2%</b></li>
+</ul>
+<p class="kit-lock"><svg aria-hidden="true"><use href="#i-lock"/></svg>1쪽 요약 PDF와 차트 원본은 구독자에게 메일로 보내 드립니다</p>
+<a class="btn" href="#subscribe" data-role="r-press">브리프 메일로 받기</a>
+</aside>
+<aside class="kit bkit" data-for="brief-sick" hidden>
+<p class="mono">숫자로 보는 재원 방식</p>
+<h3>세 가지 재원 방식 비교</h3>
+<ul class="kv">
+<li><span>건강보험료 · GDP</span><b>−2.7%</b></li>
+<li><span>건강보험료 · 전체 후생</span><b>+0.6%</b></li>
+<li><span>사용자 급여세 · GDP</span><b>−2.7%</b></li>
+<li><span>사용자 급여세 · 전체 후생</span><b>+0.8%</b></li>
+<li><span>정액세 · GDP</span><b>−0.1%</b></li>
+<li><span>정액세 · 전체 후생</span><b>−1.0%</b></li>
+</ul>
+<p class="kit-lock"><svg aria-hidden="true"><use href="#i-lock"/></svg>1쪽 요약 PDF와 차트 원본은 구독자에게 메일로 보내 드립니다</p>
+<a class="btn" href="#subscribe" data-role="r-press">브리프 메일로 받기</a>
+</aside>
 </div>
 
 <div class="bpanel" role="tabpanel" id="brief-em" aria-labelledby="tab-em" tabindex="0">
@@ -431,20 +476,7 @@ section[id],form[id]{scroll-margin-top:84px}
 <a class="btn line" href="#share" data-topic="6">이 주제로 카드뉴스 만들기</a>
 </div>
 </article>
-<aside class="kit">
-<p class="mono">숫자로 보는 2070년</p>
-<h3>2020년과 2070년 비교</h3>
-<ul class="kv">
-<li><span>65세 이상 비중</span><b>15.7% → 47.5%</b></li>
-<li><span>창업 비율</span><b>2.75% → 2.03%</b></li>
-<li><span>중소기업의 GDP 비중</span><b>45.1% → 27.4%</b></li>
-<li><span>창업 감소 중 임금 몫</span><b>91.7%</b></li>
-<li><span>2070년생 후생</span><b>+3.0%</b></li>
-<li><span>증세 시 2070년생 후생</span><b>−8.2%</b></li>
-</ul>
-<p class="kit-lock"><svg aria-hidden="true"><use href="#i-lock"/></svg>1쪽 요약 PDF와 차트 원본은 구독자에게 메일로 보내 드립니다</p>
-<a class="btn" href="#subscribe" data-role="r-press">브리프 메일로 받기</a>
-</aside>
+
 </div>
 </div>
 
@@ -480,20 +512,7 @@ section[id],form[id]{scroll-margin-top:84px}
 <a class="btn line" href="#share" data-topic="0">이 주제로 카드뉴스 만들기</a>
 </div>
 </article>
-<aside class="kit">
-<p class="mono">숫자로 보는 재원 방식</p>
-<h3>세 가지 재원 방식 비교</h3>
-<ul class="kv">
-<li><span>건강보험료 · GDP</span><b>−2.7%</b></li>
-<li><span>건강보험료 · 전체 후생</span><b>+0.6%</b></li>
-<li><span>사용자 급여세 · GDP</span><b>−2.7%</b></li>
-<li><span>사용자 급여세 · 전체 후생</span><b>+0.8%</b></li>
-<li><span>정액세 · GDP</span><b>−0.1%</b></li>
-<li><span>정액세 · 전체 후생</span><b>−1.0%</b></li>
-</ul>
-<p class="kit-lock"><svg aria-hidden="true"><use href="#i-lock"/></svg>1쪽 요약 PDF와 차트 원본은 구독자에게 메일로 보내 드립니다</p>
-<a class="btn" href="#subscribe" data-role="r-press">브리프 메일로 받기</a>
-</aside>
+
 </div>
 </div>
 </div>
@@ -2166,7 +2185,7 @@ const list=document.querySelector('#featured .btabs');if(!list)return;
 const tabs=[...list.querySelectorAll('[role="tab"]')];
 const panelOf=t=>document.getElementById(t.getAttribute('aria-controls'));
 function select(t,focus,push){
-  tabs.forEach(x=>{const on=x===t;x.setAttribute('aria-selected',String(on));x.tabIndex=on?0:-1;panelOf(x).hidden=!on});
+  tabs.forEach(x=>{const on=x===t;x.setAttribute('aria-selected',String(on));x.tabIndex=on?0:-1;panelOf(x).hidden=!on});document.querySelectorAll('#featured .bkit').forEach(k=>{k.hidden=k.dataset.for!==t.getAttribute('aria-controls')});
   if(focus)t.focus();if(t.scrollIntoView&&matchMedia('(max-width:860px)').matches)t.scrollIntoView({block:'nearest',inline:'nearest'});
   if(push&&history.replaceState)history.replaceState(null,'','#'+t.getAttribute('aria-controls'));
 }
