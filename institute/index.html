@@ -157,7 +157,7 @@ section[id],form[id]{scroll-margin-top:84px}
 <input id="sub-email" type="email" required autocomplete="email" placeholder="name@example.com">
 <button class="btn pri" type="submit">브리프 메일로 받기</button>
 </div>
-<p class="sub-note" id="sub-note">새 브리프가 나오면 1쪽 요약, 핵심 숫자와 인용 문장, 차트 원본을 메일로 보내 드립니다. 많아야 한 달에 두 번입니다.</p>
+<p class="sub-note" id="sub-note">새 브리프가 나오면 1쪽 요약, 핵심 숫자와 인용 문장, 차트 원본을 메일로 보내 드립니다.</p>
 <p class="sub-status" id="sub-status" role="status" hidden></p>
 <p class="sub-priv">이메일 주소는 브리프 발송에만 쓰고, 메일마다 수신 거부 링크를 넣습니다.</p>
 </form>
@@ -439,7 +439,7 @@ section[id],form[id]{scroll-margin-top:84px}
 
 <div class="press-cta">
 <a class="btn pri" href="#subscribe" data-role="r-press">기자용으로 구독하기</a>
-<p>새 브리프가 나올 때마다, 많아야 한 달에 두 번 보내 드립니다.</p>
+<p>새 브리프가 나올 때마다 보내 드립니다.</p>
 </div>
 </div>
 </section>
@@ -1318,11 +1318,11 @@ const BRAND='가계·거시 연구소';
 
 /* 구독 폼: 역할에 따라 안내 문구를 바꾸고, 시안 단계임을 알린다 */
 const NOTES={
-'r-press':'새 브리프가 나오면 1쪽 요약, 핵심 숫자와 인용 문장, 차트 원본을 메일로 보내 드립니다. 많아야 한 달에 두 번입니다.',
+'r-press':'새 브리프가 나오면 1쪽 요약, 핵심 숫자와 인용 문장, 차트 원본을 메일로 보내 드립니다.',
 'r-gov':'새 정책 브리프와 기술 부록, 설명회 일정을 메일로 보내 드립니다. 모형 추정치는 실측 통계와 구분해 표시합니다.',
 'r-creator':'새 카드뉴스와 숏폼이 나오면 원본 파일과 올릴 문구를 메일로 보내 드립니다.',
 'r-policy':'새 보고서와 워킹페이퍼, 세미나 일정, 연구 소개 신청 안내를 메일로 보내 드립니다.',
-'r-reader':'새 브리프와 해설 영상이 나올 때마다(많아야 한 달에 두 번) 메일로 보내 드립니다.'};
+'r-reader':'새 브리프와 해설 영상을 메일로 보내 드립니다.'};
 const lanes=[...document.querySelectorAll('.lane[data-lane]')];
 const markLane=role=>lanes.forEach(l=>l.classList.toggle('inv',l.dataset.lane===role));
 document.querySelectorAll('input[name=role]').forEach(r=>r.addEventListener('change',()=>{if(r.checked){$('sub-note').textContent=NOTES[r.id];markLane(r.id)}}));
