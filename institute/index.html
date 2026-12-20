@@ -71,6 +71,13 @@ button,input,select,textarea{font:inherit;color:inherit}
 .lanes-sec .lane ul{font-size:14.5px;gap:4px;line-height:1.6}
 .lanes-sec .lane .kw{font-weight:600}
 .lanes-sec .lane a{padding:8px 14px;font-size:14px}
+/* 카드 제목이 고르지 않은 카드에서도 잘 보이게: 파랑 막대 + 굵은 제목 + 파랑 영문 */
+.lanes-sec .lane h2.lane-t{font-weight:700;font-size:22px;color:var(--ink)}
+.lanes-sec .lane h2.lane-t::before{content:"";display:block;width:32px;height:4px;margin-bottom:12px;border-radius:2px;background:var(--act)}
+.lanes-sec .lane.inv h2.lane-t::before{background:#4cc3ff}
+.lanes-sec .lane h2.lane-t .en{font-size:12px;font-weight:700;letter-spacing:.14em;color:var(--act)}
+.lanes-sec .lane.inv h2.lane-t .en{color:#4cc3ff}
+.lanes-sec .lane:not(.inv){background:var(--paper);border-color:color-mix(in srgb,var(--act) 22%,var(--line))}
 </style>
 <style>/* 07 소개: 기자·크리에이터·연구자 세 갈래 소개 */
 .about.ab2 .ab-intro{max-width:none}
@@ -375,12 +382,12 @@ section[id],form[id]{scroll-margin-top:84px}
 <div class="briefs" id="presskit">
 <div class="btabs" role="tablist" aria-label="최신 브리프 고르기">
 <button class="btab" type="button" role="tab" id="tab-em" aria-controls="brief-em" aria-selected="true" tabindex="0">
-<span class="bt-meta"><span class="bt-vol">Vol.02</span><span class="bt-field">창업·기업가정신</span></span>
+<span class="bt-meta"><span class="bt-vol">2026 Vol.01</span><span class="bt-field">창업·기업가정신</span></span>
 <span class="bt-title">인구 감소와 창업</span>
 <span class="bt-dek">일손이 귀해지면 임금이 오르고, 창업의 문턱도 그만큼 높아집니다.</span>
 </button>
 <button class="btab" type="button" role="tab" id="tab-sick" aria-controls="brief-sick" aria-selected="false" tabindex="-1">
-<span class="bt-meta"><span class="bt-vol">Vol.01</span><span class="bt-field">공적보험·안전망</span></span>
+<span class="bt-meta"><span class="bt-vol">2026 Vol.02</span><span class="bt-field">공적보험·안전망</span></span>
 <span class="bt-title">상병수당</span>
 <span class="bt-dek">아픈 근로자는 확실히 나아지지만, 돈을 어디서 걷느냐에 따라 경제 전체의 득실이 갈립니다.</span>
 </button>
@@ -390,7 +397,7 @@ section[id],form[id]{scroll-margin-top:84px}
 <div class="feat">
 <article class="pub">
 <img class="pub-ph" src="assets/img/fields/entre.jpg" alt="" width="1200" height="675" loading="lazy" decoding="async">
-<p class="meta mono"><span>Vol.02</span><span>2026년 12월</span><span>창업·기업가정신</span><span>Economic Modelling 2026</span></p>
+<p class="meta mono"><span>2026 Vol.01</span><span>2026년 12월</span><span>창업·기업가정신</span><span>Economic Modelling 2026</span></p>
 <h3>인구 감소 시대의 창업 위축</h3>
 <p class="dek">일손이 귀해지면 임금이 오르고, 창업의 문턱도 그만큼 높아집니다.</p>
 <ol>
@@ -439,7 +446,7 @@ section[id],form[id]{scroll-margin-top:84px}
 <div class="feat">
 <article class="pub">
 <img class="pub-ph" src="assets/img/photo/feat-sick.webp" alt="" width="1200" height="675" loading="lazy" decoding="async">
-<p class="meta mono"><span>Vol.01</span><span>2026년 12월</span><span>공적보험·안전망</span><span>Global Economic Review 2026</span></p>
+<p class="meta mono"><span>2026 Vol.02</span><span>2026년 12월</span><span>공적보험·안전망</span><span>Global Economic Review 2026</span></p>
 <h3>상병수당 도입과 재원 방식별 득실</h3>
 <p class="dek">아픈 근로자는 확실히 나아지지만, 돈을 어디서 걷느냐에 따라 경제 전체의 득실이 갈립니다.</p>
 <ol>
@@ -1172,8 +1179,8 @@ section[id],form[id]{scroll-margin-top:84px}
 <article class="bc" data-a="housing"><p class="meta"><span>부동산·주택금융</span><span class="st">워킹페이퍼 · 심사 중</span></p><h3>모기지 시장 구성에 따른 거시건전성·통화정책의 파급 효과</h3><p>고정·변동금리 모기지 비중에 따른 정책 효과 차이 분석. 김지섭 공저.</p><p class="cf"><a href="#subscribe">나오면 알림 받기 →</a></p></article>
 <article class="bc" data-a="social"><p class="meta"><span>공적보험·안전망</span><span class="st">워킹페이퍼 · R&amp;R</span></p><h3>건강보험료 부담의 귀착과 세대 간 후생</h3><p>Who Pays for Public Health Insurance? 한종석 공저.</p><p class="cf"><a href="#subscribe">나오면 알림 받기 →</a></p></article>
 <article class="bc" data-a="fx"><p class="meta"><span>금융</span><span class="st live">진행 중</span></p><h3>환헤지가 가계 후생에 주는 효과</h3><p>해외 투자를 늘린 가계에 환헤지가 주는 실익을 분석합니다. 연구가 진행되는 대로 이슈 노트로 공개합니다.</p><p class="cf"><a href="#subscribe">나오면 알림 받기 →</a></p></article>
-<article class="bc" data-a="entre"><p class="meta"><span>창업·기업가정신</span><span class="st">논문</span></p><h3>인구 감소 시대의 창업 위축</h3><p>일손이 줄어 임금이 9.9% 오르면 창업 비율은 26.2% 낮아지고 1인당 GDP는 28.6% 줄어든다는 분석입니다.</p><p class="cf"><span>Economic Modelling 2026</span><button class="copy" type="button" data-copy="출처: 가계·거시 연구소. 원 논문: 임태준, &quot;Demographic Change and Entrepreneurship: General Equilibrium Implications for Economic Dynamism,&quot; Economic Modelling 160, 107595 (2026).">출처 복사</button></p></article>
-<article class="bc" data-a="social"><p class="meta"><span>공적보험·안전망</span><span class="st">논문</span></p><h3>상병수당 도입과 재원 방식별 득실</h3><p>아픈 근로자의 후생은 50% 가까이 좋아지지만, 재원 방식에 따라 GDP와 사회 전체 후생이 엇갈린다는 분석입니다.</p><p class="cf"><span>Global Economic Review 2026</span><button class="copy" type="button" data-copy="출처: 가계·거시 연구소. 원 논문: 임태준, &quot;Macroeconomic and Welfare Effects of Sick Leave Benefits in South Korea: A General Equilibrium Analysis with Alternative Financing Mechanisms,&quot; Global Economic Review 55(2), 112–135 (2026).">출처 복사</button></p></article>
+<article class="bc" data-a="entre" data-main="1"><p class="meta"><span>창업·기업가정신</span><span class="st">논문</span></p><h3>인구 감소 시대의 창업 위축</h3><p>일손이 줄어 임금이 9.9% 오르면 창업 비율은 26.2% 낮아지고 1인당 GDP는 28.6% 줄어든다는 분석입니다.</p><p class="cf"><span>Economic Modelling 2026</span><button class="copy" type="button" data-copy="출처: 가계·거시 연구소. 원 논문: 임태준, &quot;Demographic Change and Entrepreneurship: General Equilibrium Implications for Economic Dynamism,&quot; Economic Modelling 160, 107595 (2026).">출처 복사</button></p></article>
+<article class="bc" data-a="social" data-main="2"><p class="meta"><span>공적보험·안전망</span><span class="st">논문</span></p><h3>상병수당 도입과 재원 방식별 득실</h3><p>아픈 근로자의 후생은 50% 가까이 좋아지지만, 재원 방식에 따라 GDP와 사회 전체 후생이 엇갈린다는 분석입니다.</p><p class="cf"><span>Global Economic Review 2026</span><button class="copy" type="button" data-copy="출처: 가계·거시 연구소. 원 논문: 임태준, &quot;Macroeconomic and Welfare Effects of Sick Leave Benefits in South Korea: A General Equilibrium Analysis with Alternative Financing Mechanisms,&quot; Global Economic Review 55(2), 112–135 (2026).">출처 복사</button></p></article>
 <article class="bc" data-a="housing"><p class="meta"><span>부동산·주택금융</span><span class="st">워킹페이퍼</span></p><h3>주택 구입 자금 제약과 생산성 높은 도시로의 인구 이동</h3><p>주택 구입 자금이 모자란 가계의 지역 간 이동과 생산성 변화 분석.</p><p class="cf"><a href="#subscribe">나오면 알림 받기 →</a></p></article>
 <article class="bc" data-a="housing"><p class="meta"><span>부동산·주택금융</span><span class="st">워킹페이퍼</span></p><h3>금리 인상기 현금인출 재융자(cash-out refinancing) 감소와 가계 소비</h3><p>금리가 오르면 집을 담보로 추가 대출을 받아 현금을 쓰기 어려워집니다. 대출 있는 가계의 소비가 얼마나 줄어드는지 분석. 김지섭 공저.</p><p class="cf"><a href="#subscribe">나오면 알림 받기 →</a></p></article>
 <article class="bc" data-a="social"><p class="meta"><span>공적보험·안전망</span><span class="st">논문</span></p><h3>건강보험 국고지원 확대의 경제적 효과</h3><p>한종석 공저.</p><p class="cf"><span>예산정책연구 2026</span><button class="copy" type="button" data-copy="출처: 가계·거시 연구소. 원 논문: 임태준(한종석 공저), 「건강보험 국고지원 확대의 경제적 효과」, 예산정책연구 (2026).">출처 복사</button></p></article>
@@ -1917,7 +1924,10 @@ const all=[...document.querySelectorAll('.bgrid .bc')];if(!all.length){tr.closes
 /* 분야를 돌아가며 골라 5편만 싣는다(예시), 가운데 표지 양옆에 두 권씩 */
 const pub=all.filter(a=>{const st=a.querySelector('.st');return st&&st.textContent.trim()==='논문'});const pool=pub.length>=5?pub:all;
 const by={},order=[];pool.forEach(a=>{const f=a.dataset.a||'x';if(!by[f]){by[f]=[];order.push(f)}by[f].push(a)});
-const pick=[];for(let r=0;pick.length<5&&r<pool.length;r++)for(const f of order){if(by[f][r]&&pick.length<5)pick.push(by[f][r])}
+/* 최신 브리프 두 편(data-main)은 가운데와 그 오른쪽에 고정하고, 나머지 세 자리를 분야별로 채운다 */
+const mains=[1,2].map(k=>all.find(a=>a.dataset.main===String(k))).filter(Boolean);
+const rest=[];for(let r=0;rest.length<5-mains.length&&r<pool.length;r++)for(const f of order){const a=by[f][r];if(a&&!mains.includes(a)&&rest.length<5-mains.length)rest.push(a)}
+const pick=mains.length===2?[rest[0],rest[1],mains[0],mains[1],rest[2]].filter(Boolean):mains.concat(rest);
 const art=f=>{const im=document.querySelector('.ft[data-a="'+f+'"] img');return im?im.getAttribute('src'):''};
 const pos=['50% 50%','20% 40%','80% 45%','50% 20%'],seen={};
 const cnt=document.getElementById('shelf-count');cnt.className='shelf-dots';cnt.removeAttribute('aria-live');
@@ -1929,7 +1939,7 @@ pick.forEach((a,i)=>{const b=document.createElement('button');b.type='button';b.
  b.innerHTML='<span class="pg"><span class="art"><span class="ser">가계·거시 연구소</span></span><span class="txt"><span class="fld"></span><span class="h"></span><span class="stt"><span></span><span>'+String(i+1).padStart(2,'0')+'</span></span></span></span>';
  const ar=b.querySelector('.art'),u=art(f);if(u){ar.style.backgroundImage='url("'+u+'")';ar.style.backgroundPosition=pos[(n-1)%pos.length]}
  b.querySelector('.fld').textContent=m[0]?m[0].textContent:'';b.querySelector('.h').textContent=t;
- b.querySelector('.stt span').textContent=m[1]?m[1].textContent:'';tr.appendChild(b);
+ b.querySelector('.stt span').textContent=a.dataset.main?'최신 브리프':(m[1]?m[1].textContent:'');tr.appendChild(b);
  const d=document.createElement('i');cnt.appendChild(d)});
 const cs=[...tr.children],dots=[...cnt.children];let cur=0,raf=0;
 /* 바깥 표지가 본문 줄(카드 왼쪽·오른쪽 끝)에 맞도록 1칸 넘는 표지를 안쪽으로 당긴다 */
