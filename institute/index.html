@@ -85,6 +85,13 @@ button,input,select,textarea{font:inherit;color:inherit}
 .ab-aims .ab-aim b{font-family:var(--display);font-size:20px;line-height:1.4;letter-spacing:-.02em;margin-bottom:12px;word-break:keep-all}
 @media (max-width:860px){.ab-aims{grid-template-columns:1fr;gap:16px}}
 </style>
+<style>/* 최신 브리프 두 편 */
+.feat2{margin-top:24px}
+.num-note{margin:10px 0 0;font-size:13px;color:var(--muted)}
+.kit .kv li{justify-content:space-between;gap:12px}
+.kit .kv li span{color:color-mix(in srgb,var(--on-deep) 75%,transparent)}
+.kit .kv li b{font-weight:700;white-space:nowrap}
+</style>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-logo" viewBox="0 0 100 100"><polyline points="12,44 50,13 88,44" fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><rect x="24" y="62" width="13" height="24" rx="2.5" style="fill:var(--logo-bar,#0a5bd3)"/><rect x="43.5" y="52" width="13" height="34" rx="2.5" style="fill:var(--logo-bar,#0a5bd3)"/><rect x="63" y="40" width="13" height="46" rx="2.5" fill="#4cc3ff"/></symbol><symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="10.5" width="14" height="10" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol></svg>
@@ -201,14 +208,14 @@ section[id],form[id]{scroll-margin-top:84px}
 <article class="sheet">
 <div class="bar"><p class="mono">프레스 킷 · 예시 화면</p><p class="mono">공적보험·안전망</p></div>
 <h2>상병수당 도입의 거시경제·후생 효과</h2>
-<p>근로자가 아파서 쉬는 동안 소득을 메워 주는 상병수당이 고용과 소비, 가계 후생을 어떻게 바꾸는지 계산합니다.</p>
-<blockquote><span class="hl draw">&ldquo;연구자가 확인한 인용 문장을 표시해 보내 드립니다.&rdquo;</span></blockquote>
+<p>아픈 근로자의 소득을 메워 주는 상병수당을 세 가지 재원 방식으로 도입했을 때 생산과 고용, 후생이 어떻게 달라지는지 계산했습니다.</p>
+<blockquote><span class="hl draw">&ldquo;재원을 어떻게 마련하느냐에 따라 경제 전체의 득실이 크게 달라집니다.&rdquo;</span></blockquote>
 <ul class="nums">
-<li><b>○○%</b><span>고용 변화(현행 대비)</span></li>
-<li><b>○○%</b><span>가계 후생(소비등가)</span></li>
-<li><b>○○%</b><span>순재정비용(GDP 대비)</span></li>
+<li><b>+50.7%</b><span>아픈 근로자 후생</span></li>
+<li><b>&minus;2.7%</b><span>GDP</span></li>
+<li><b>+0.6%</b><span>사회 전체 후생</span></li>
 </ul>
-<p class="srcline">원 논문: 임태준, Global Economic Review (2026) · 해설: 가계·거시 연구소 브리프</p>
+<p class="srcline">건강보험료 재원·급여 수준 최대 기준 모형 추정치 · 원 논문: 임태준, Global Economic Review (2026)</p>
 <p class="lockline"><svg><use href="#i-lock"/></svg>핵심 숫자는 발간과 함께 공개하고, 차트 원본과 1쪽 요약은 구독자에게 메일로 보내 드립니다</p>
 </article>
 </div>
@@ -335,27 +342,29 @@ section[id],form[id]{scroll-margin-top:84px}
 <div class="feat">
 <article class="pub">
 <img class="pub-ph" src="assets/img/photo/feat-sick.webp" alt="" width="1200" height="675" loading="lazy" decoding="async">
-<p class="meta mono"><span>Vol.01</span><span>발간 예정</span><span>공적보험·안전망</span><span>Global Economic Review 2026</span></p>
+<p class="meta mono"><span>Vol.01</span><span>2026년 12월</span><span>공적보험·안전망</span><span>Global Economic Review 2026</span></p>
 <h3>상병수당 도입의 거시경제·후생 효과</h3>
 <ol>
-<li>상병수당은 근로자가 아파서 일하지 못하는 동안 소득을 메워 주는 사회안전망입니다.</li>
-<li>상병수당을 도입하면 고용과 소비, 사회 전체의 후생이 어떻게 달라지는지 모형으로 계산했습니다.</li>
-<li class="todo">핵심 결과 한 줄 자리. 발간 전 검토를 거쳐 채웁니다.</li>
+<li>한국은 OECD 38개국 가운데 미국과 함께 법정 상병수당이 없는 두 나라입니다. 2022년 7월부터 2024년 12월까지 시범사업을 했지만 본 제도로 갈지는 아직 정해지지 않았습니다.</li>
+<li>아파서 일을 쉬는 근로자에게 급여를 주면 이들의 후생은 평생 소비로 환산해 50% 가까이 좋아집니다(재원 방식에 따라 +47.8~+50.8%).</li>
+<li>재원을 건강보험료나 사용자 급여세로 걷으면 일하는 시간과 저축이 줄어 GDP가 약 2.7% 줄어듭니다. 정액세로 걷으면 GDP 감소는 0.1%에 그치지만 부담이 저소득층에 쏠려 사회 전체 후생이 1.0% 낮아집니다.</li>
+<li>어느 재원이 나은지는 평가 기준에 따라 갈립니다. 지금 사는 사람 전체로 보면 사용자 급여세가, 앞으로 태어날 세대로 보면 정액세가 가장 낫습니다.</li>
 </ol>
 <ul class="nums" style="margin-top:22px">
-<li><b>○○%</b><span>고용 변화(현행 대비) · 발간 때 공개</span></li>
-<li><b>○○%</b><span>가계 후생(소비등가) · 발간 때 공개</span></li>
-<li><b>○○%</b><span>순재정비용(GDP 대비) · 발간 때 공개</span></li>
+<li><b>+50.7%</b><span>아픈 근로자 후생(평생 소비 환산)</span></li>
+<li><b>&minus;2.7%</b><span>GDP</span></li>
+<li><b>+0.6%</b><span>사회 전체 후생(평생 소비 환산)</span></li>
 </ul>
+<p class="num-note">재원을 근로자 건강보험료로 마련하고 급여 수준을 최대(1인당 GDP 수준)로 둔 장기 균형을 현행과 비교한 모형 추정치입니다.</p>
 <div class="cite">
-<p class="mono">인용 문장 · 예시</p>
-<p><q><span class="hl">상병수당을 도입하면 모형상 현행보다 고용은 ○○%, 가계 후생은 ○○% 달라집니다.</span></q></p>
-<button class="copy" type="button" data-copy="&quot;상병수당을 도입하면 모형상 현행보다 고용은 ○○%, 가계 후생은 ○○% 달라집니다.&quot; (임태준 동국대학교 경제학과 교수, 가계·거시 연구소 대표)">문장 복사</button>
+<p class="mono">인용 문장</p>
+<p><q><span class="hl">상병수당은 아픈 근로자를 확실히 지켜 줍니다. 다만 재원을 어떻게 마련하느냐에 따라 경제 전체의 득실이 크게 달라집니다.</span></q></p>
+<button class="copy" type="button" data-copy="&quot;상병수당은 아픈 근로자를 확실히 지켜 줍니다. 다만 재원을 어떻게 마련하느냐에 따라 경제 전체의 득실이 크게 달라집니다.&quot; (임태준 동국대학교 경제학과 교수, 가계·거시 연구소 대표)">문장 복사</button>
 </div>
 <div class="cite">
 <p class="mono">출처 표기</p>
-<p>원 논문: 임태준, &ldquo;Macroeconomic and Welfare Effects of Sick Leave Benefits,&rdquo; Global Economic Review (2026). / 해설: 가계·거시 연구소 브리프(2026년 ○월)</p>
-<button class="copy" type="button" data-copy="원 논문: 임태준, &quot;Macroeconomic and Welfare Effects of Sick Leave Benefits,&quot; Global Economic Review (2026). / 해설: 가계·거시 연구소 브리프(2026년 ○월)">출처 복사</button>
+<p>원 논문: 임태준, &ldquo;Macroeconomic and Welfare Effects of Sick Leave Benefits in South Korea: A General Equilibrium Analysis with Alternative Financing Mechanisms,&rdquo; <i>Global Economic Review</i> 55(2), 112–135 (2026). / 해설: 가계·거시 연구소 브리프(2026년 12월)</p>
+<button class="copy" type="button" data-copy="원 논문: 임태준, &quot;Macroeconomic and Welfare Effects of Sick Leave Benefits in South Korea: A General Equilibrium Analysis with Alternative Financing Mechanisms,&quot; Global Economic Review 55(2), 112–135 (2026). / 해설: 가계·거시 연구소 브리프(2026년 12월)">출처 복사</button>
 </div>
 <div class="acts">
 <a class="btn line" href="#share" data-topic="0">이 주제로 카드뉴스 만들기</a>
@@ -369,6 +378,51 @@ section[id],form[id]{scroll-margin-top:84px}
 <li><svg><use href="#i-lock"/></svg>숫자 해석 메모와 추가 인용 문장</li>
 <li><svg><use href="#i-lock"/></svg>차트 원본 PNG · CSV</li>
 <li><svg><use href="#i-lock"/></svg>연구자 코멘트 요청</li>
+</ul>
+<a class="btn" href="#subscribe" data-role="r-press">브리프 메일로 받기</a>
+</aside>
+</div>
+<div class="feat feat2">
+<article class="pub">
+<img class="pub-ph" src="assets/img/fields/entre.jpg" alt="" width="1200" height="675" loading="lazy" decoding="async">
+<p class="meta mono"><span>Vol.02</span><span>2026년 12월</span><span>창업·기업가정신</span><span>Economic Modelling 2026</span></p>
+<h3>인구 감소와 창업 역동성</h3>
+<ol>
+<li>2070년 한국 인구는 2020년보다 28% 줄고, 65세 이상 비중은 15.7%에서 47.5%로 늘어날 전망입니다(통계청 장래인구추계).</li>
+<li>일할 사람이 줄면 실질임금이 9.9% 오릅니다. 회사에 다니는 쪽이 나아지면서 창업의 기회비용이 커지고, 창업 비율은 2.75%에서 2.03%로 26.2% 낮아집니다.</li>
+<li>창업 감소의 91.7%는 이 임금 상승 경로에서 나오고, 나이 구성 변화 자체의 몫은 8.3%입니다. 중소기업이 GDP에서 차지하는 비중은 45.1%에서 27.4%로 줄고, 1인당 GDP는 28.6% 줄어듭니다.</li>
+<li>반면 2070년에 태어나는 세대의 후생은 높아진 임금 덕분에 3.0% 좋아집니다. 다만 정부 지출을 지금 수준으로 유지하려고 근로소득세를 올리면 &minus;8.2%로 뒤집힙니다.</li>
+</ol>
+<ul class="nums" style="margin-top:22px">
+<li><b>&minus;26.2%</b><span>창업 비율(2.75% → 2.03%)</span></li>
+<li><b>+9.9%</b><span>실질임금</span></li>
+<li><b>&minus;28.6%</b><span>1인당 GDP</span></li>
+</ul>
+<p class="num-note">통계청 장래인구추계(중위)의 2070년 인구 구조를 넣은 장기 균형을 2020년과 비교한 모형 추정치입니다.</p>
+<div class="cite">
+<p class="mono">인용 문장</p>
+<p><q><span class="hl">인구가 줄면 임금이 오르고, 그만큼 창업을 택하는 데 드는 비용도 커집니다. 창업 감소의 대부분은 나이 구성 변화보다 이 임금 경로에서 나옵니다.</span></q></p>
+<button class="copy" type="button" data-copy="&quot;인구가 줄면 임금이 오르고, 그만큼 창업을 택하는 데 드는 비용도 커집니다. 창업 감소의 대부분은 나이 구성 변화보다 이 임금 경로에서 나옵니다.&quot; (임태준 동국대학교 경제학과 교수, 가계·거시 연구소 대표)">문장 복사</button>
+</div>
+<div class="cite">
+<p class="mono">출처 표기</p>
+<p>원 논문: 임태준, &ldquo;Demographic Change and Entrepreneurship: General Equilibrium Implications for Economic Dynamism,&rdquo; <i>Economic Modelling</i> 160, 107595 (2026). / 해설: 가계·거시 연구소 브리프(2026년 12월)</p>
+<button class="copy" type="button" data-copy="원 논문: 임태준, &quot;Demographic Change and Entrepreneurship: General Equilibrium Implications for Economic Dynamism,&quot; Economic Modelling 160, 107595 (2026). / 해설: 가계·거시 연구소 브리프(2026년 12월)">출처 복사</button>
+</div>
+<div class="acts">
+<a class="btn line" href="#share" data-topic="6">이 주제로 카드뉴스 만들기</a>
+</div>
+</article>
+<aside class="kit">
+<p class="mono">숫자로 보는 2070년</p>
+<h3>2020년과 2070년 비교</h3>
+<ul class="kv">
+<li><span>65세 이상 비중</span><b>15.7% → 47.5%</b></li>
+<li><span>창업 비율</span><b>2.75% → 2.03%</b></li>
+<li><span>중소기업의 GDP 비중</span><b>45.1% → 27.4%</b></li>
+<li><span>창업 감소 중 임금 경로 몫</span><b>91.7%</b></li>
+<li><span>2070년생 후생</span><b>+3.0%</b></li>
+<li><span>지출 유지·증세 시 후생</span><b>&minus;8.2%</b></li>
 </ul>
 <a class="btn" href="#subscribe" data-role="r-press">브리프 메일로 받기</a>
 </aside>
@@ -658,7 +712,7 @@ section[id],form[id]{scroll-margin-top:84px}
 <span class="stamp" aria-hidden="true">FOR POLICY</span>
 <p class="mono">정책 담당자용 · <span class="nw">For policymakers</span></p>
 <h2>보고서에 바로 옮겨 쓰는 1쪽 <span class="hl">정책 브리프</span></h2>
-<p>내부 보고, 국회 답변, 재정 소요 검토에 근거 자료로 바로 옮겨 쓸 수 있게 연구 결과를 늘 같은 양식으로 정리합니다. 아래는 1쪽 견본이며, 숫자 자리(○○)는 발간 때 채웁니다.</p>
+<p>내부 보고, 국회 답변, 재정 소요 검토에 근거 자료로 바로 옮겨 쓸 수 있게 연구 결과를 늘 같은 양식으로 정리합니다. 아래는 상병수당 연구를 이 양식으로 정리한 1쪽 브리프입니다.</p>
 </div>
 
 <div class="pol-fold cut" id="pol-fold">
@@ -666,7 +720,7 @@ section[id],form[id]{scroll-margin-top:84px}
 <!-- A. 브리프 견본 1쪽 -->
 <article class="pol-sheet" aria-labelledby="pol-title">
 <div class="pol-bar">
-<p class="mono">브리프 견본 · 숫자 자리는 발간 때 채움</p>
+<p class="mono">정책 브리프 · 2026년 12월</p>
 <span class="pol-badge">모형 추정치</span>
 </div>
 <p class="pol-field">공적보험·안전망</p>
@@ -679,86 +733,72 @@ section[id],form[id]{scroll-margin-top:84px}
 <div class="pol-vs">
 <div><small>기준</small><b>현행</b> <span class="pol-note-inline">(상병수당 없음)</span></div>
 <span aria-hidden="true">&harr;</span>
-<div><small>정책안</small><b>상병수당 도입</b></div>
+<div><small>정책안</small><b>상병수당 도입</b> <span class="pol-note-inline">(재원 3가지)</span></div>
 </div>
 </li>
 <li>
 <h4>한 줄 결론</h4>
-<p class="pol-concl">모형상 현행 대비 <span class="hl">취업자 수는 <span class="pol-ph">○○</span>%, 가계 후생은 소비등가 기준 <span class="pol-ph">○○</span>%</span> 달라짐(증감 방향은 발간 때 표시).</p>
+<p class="pol-concl">급여 수준을 최대로 두면 <span class="hl">아픈 근로자의 후생은 47.8~50.8% 좋아지지만</span>, 건강보험료·사용자 급여세로 걷으면 GDP가 약 2.7% 줄고, 정액세로 걷으면 GDP 감소는 0.1%에 그치는 대신 사회 전체 후생이 1.0% 낮아짐.</p>
 </li>
 <li>
 <h4>정책안 정의</h4>
 <dl class="pol-def">
-<div><dt>급여 수준</dt><dd>소득의 <span class="pol-ph">○○</span>%</dd></div>
-<div><dt>대기기간</dt><dd><span class="pol-ph">○</span>일</dd></div>
-<div><dt>재원 방식</dt><dd><span class="pol-ph">○○</span></dd></div>
+<div><dt>지급 대상</dt><dd>병이나 부상으로 일시적으로 일할 수 없는 근로 연령층</dd></div>
+<div><dt>급여 수준</dt><dd>1인당 GDP의 0~100% (표는 100% 기준)</dd></div>
+<div><dt>재원 방식</dt><dd>① 근로자 건강보험료 ② 사용자 급여세 ③ 정액세</dd></div>
 </dl>
 </li>
 <li>
 <h4>효과 한눈에 보기</h4>
 <div class="pol-tw" tabindex="0" role="region" aria-label="효과 요약 표, 좁은 화면에서는 옆으로 밀어 볼 수 있음">
 <table class="pol-t pol-x">
-<caption>기준(현행) 대비 차이 · 총량은 %(재정은 억 원), 분배는 소비등가 후생 %</caption>
-<thead><tr><th scope="col" rowspan="2">시점</th><th scope="colgroup" colspan="3">총량</th><th scope="colgroup" colspan="4" class="pol-cg">분배</th></tr>
-<tr><th scope="col">GDP</th><th scope="col">고용</th><th scope="col">재정</th><th scope="col" class="pol-cg">1분위</th><th scope="col">5분위</th><th scope="col">청년</th><th scope="col">고령</th></tr></thead>
+<caption>현행 대비 장기 균형 변화(%) · 급여 수준 최대 기준</caption>
+<thead><tr><th scope="col">재원 방식</th><th scope="col">GDP</th><th scope="col">노동공급</th><th scope="col">자본</th><th scope="col">소비</th></tr></thead>
 <tbody>
-<tr><th scope="row">단기<small>이행경로 <span class="pol-ph">○</span>년</small></th><td><span class="pol-ph">○○</span></td><td><span class="pol-ph">○○</span></td><td><span class="pol-ph">○○</span></td><td><span class="pol-ph">○○</span></td><td><span class="pol-ph">○○</span></td><td><span class="pol-ph">○○</span></td><td><span class="pol-ph">○○</span></td></tr>
-<tr><th scope="row">장기<small>새 정상상태</small></th><td><span class="pol-ph">○○</span></td><td><span class="pol-ph">○○</span></td><td><span class="pol-ph">○○</span></td><td><span class="pol-ph">○○</span></td><td><span class="pol-ph">○○</span></td><td><span class="pol-ph">○○</span></td><td><span class="pol-ph">○○</span></td></tr>
+<tr><th scope="row">건강보험료</th><td>&minus;2.72</td><td>&minus;1.01</td><td>&minus;6.16</td><td>&minus;2.35</td></tr>
+<tr><th scope="row">사용자 급여세</th><td>&minus;2.69</td><td>&minus;1.01</td><td>&minus;6.08</td><td>&minus;2.24</td></tr>
+<tr><th scope="row">정액세</th><td>&minus;0.13</td><td>+1.19</td><td>&minus;2.83</td><td>+0.58</td></tr>
 </tbody>
 </table>
 </div>
-<p class="pol-note">후생은 소비등가 변동으로 잽니다. 단기는 이행경로를 포함해 지금 세대가 체감하는 효과이고, 장기는 새 정상상태에서 태어난 세대가 체감하는 효과입니다.</p>
+<p class="pol-note">소득에 붙는 재원은 일할 유인과 저축(아플 때를 대비한 예비적 저축)을 함께 줄여 생산이 줄어듭니다.</p>
 </li>
 <li>
 <h4>집단별 이득과 부담</h4>
 <div class="pol-tw" tabindex="0" role="region" aria-label="집단별 이득과 부담 표, 좁은 화면에서는 옆으로 밀어 볼 수 있음">
 <table class="pol-t pol-x pol-who">
-<caption>집단별 후생 변화 · 소비등가 %</caption>
-<thead><tr><th scope="col" rowspan="2">시점</th><th scope="colgroup" colspan="5">소득분위</th><th scope="colgroup" colspan="3" class="pol-cg">취약계층</th></tr>
-<tr><th scope="col">1</th><th scope="col">2</th><th scope="col">3</th><th scope="col">4</th><th scope="col">5</th><th scope="col" class="pol-cg">저소득</th><th scope="col">자영업·비정규</th><th scope="col">1인 고령가구</th></tr></thead>
+<caption>후생 변화 · 평생 소비로 환산한 %</caption>
+<thead><tr><th scope="col">재원 방식</th><th scope="col">사회 전체</th><th scope="col">건강한 근로자</th><th scope="col">아픈 근로자</th><th scope="col">고령층</th><th scope="col">앞으로 태어날 세대</th></tr></thead>
 <tbody>
-<tr><th scope="row">단기</th><td>○○</td><td>○○</td><td>○○</td><td>○○</td><td>○○</td><td>○○</td><td>○○</td><td>○○</td></tr>
-<tr><th scope="row">장기</th><td>○○</td><td>○○</td><td>○○</td><td>○○</td><td>○○</td><td>○○</td><td>○○</td><td>○○</td></tr>
+<tr><th scope="row">건강보험료</th><td>+0.63</td><td>&minus;0.99</td><td>+50.71</td><td>+2.56</td><td>&minus;0.23</td></tr>
+<tr><th scope="row">사용자 급여세</th><td>+0.76</td><td>&minus;0.88</td><td>+50.80</td><td>+2.74</td><td>&minus;0.10</td></tr>
+<tr><th scope="row">정액세</th><td>&minus;0.98</td><td>&minus;1.46</td><td>+47.83</td><td>&minus;2.98</td><td>+0.41</td></tr>
 </tbody>
 </table>
 </div>
-<p class="pol-legend">발간 때 후생은 +(이득)와 −(부담)로 표시합니다. 집단 구분은 주제에 맞게 바꿉니다. 주택 브리프라면 무주택·1주택·다주택, 자가·전세·월세, 수도권·비수도권으로 나눕니다.</p>
+<p class="pol-legend">+는 이득, &minus;는 부담입니다. 정액세는 모든 사람이 같은 금액을 내므로 소득이 끊긴 아픈 근로자와 고령층의 부담이 상대적으로 큽니다.</p>
 </li>
 <li>
-<h4>재정</h4>
-<dl class="pol-fis">
-<div><dt>순재정비용(장기, 연간)</dt><dd>연 <span class="pol-ph">○○</span><small> 억 원</small></dd></div>
-<div><dt>1~5년차 누적</dt><dd><span class="pol-ph">○○</span><small> 억 원</small></dd></div>
-<div><dt>GDP 대비</dt><dd><span class="pol-ph">○○</span><small> %</small></dd></div>
-<div><dt>세수 환류</dt><dd><span class="pol-ph">포함 / 미포함</span></dd></div>
-</dl>
-<p class="pol-note">순재정비용에 고용·소득 변화로 늘거나 줄어드는 세수(세수 환류)를 넣었는지 매번 밝힙니다.</p>
-</li>
-<li>
-<h4>가정 변경에 따른 결과 범위</h4>
-<ul class="pol-range">
-<li><b>차입제약을 느슨하게·빡빡하게</b><em>○○ ~ ○○</em><span>효과의 방향 유지 여부: <span class="pol-ph">○○</span></span></li>
-<li><b>노동공급 탄력성을 낮게·높게</b><em>○○ ~ ○○</em><span>효과의 방향 유지 여부: <span class="pol-ph">○○</span></span></li>
-</ul>
-<p class="pol-note">가정을 바꿀 때마다 모형을 다시 보정했는지 함께 밝힙니다.</p>
+<h4>평가 기준에 따른 차이</h4>
+<p>지금 사는 사람 전체를 기준으로 하면 사용자 급여세가 가장 낫고, 아직 아플지 모르는 채 태어날 세대를 기준으로 하면 경제 위축이 가장 작은 정액세가 가장 낫습니다. 어느 기준을 택하느냐에 따라 재원 선택이 달라집니다.</p>
 </li>
 <li>
 <h4>유의점</h4>
 <div class="pol-caveat">
 <dl>
-<dt>모형</dt><dd>이질적 경제주체 일반균형 모형. 소득·자산·나이·건강 상태가 서로 다른 가계를 함께 다룸.</dd>
-<dt>자료</dt><dd><span class="pol-ph">○○</span> 자료로 보정, 기준연도 <span class="pol-ph">○○</span></dd>
-<dt>핵심 가정</dt><dd><ol><li>차입제약: <span class="pol-ph">○○</span></li><li>노동공급 탄력성: <span class="pol-ph">○○</span></li><li><span class="pol-ph">○○</span></li></ol></dd>
-<dt>다루지 않은 것</dt><dd><span class="pol-ph">○○</span> (발간 때 명시)</dd>
+<dt>모형</dt><dd>세대 중첩 일반균형 모형. 나이·소득·자산·건강 상태가 서로 다른 가계를 함께 다룸.</dd>
+<dt>자료</dt><dd>2023년 국민계정, 지역별고용조사, 생명표, 건강보험 통계 등으로 보정. 기준연도 2023년</dd>
+<dt>핵심 가정</dt><dd><ol><li>질병은 바깥에서 주어지는 충격이며, 상병수당이 건강 자체를 바꾸지는 않음</li><li>노동공급 탄력성(프리시) 0.5, 실질이자율 3%</li><li>국민연금은 따로 넣지 않고 보정으로 반영</li></ol></dd>
+<dt>다루지 않은 것</dt><dd>빠른 회복, 아픈 채 출근하는 일과 직장 내 감염의 감소처럼 상병수당이 생산성을 높이는 효과. 그래서 GDP 감소 폭은 위쪽 한계로 봐야 함</dd>
 </dl>
 </div>
 </li>
 <li>
 <h4>출처</h4>
-<p class="pol-src">원 논문: 임태준, <cite>&ldquo;Macroeconomic and Welfare Effects of Sick Leave Benefits,&rdquo; Global Economic Review (2026)</cite> · 기준연도 <span class="pol-ph">○○</span> · 버전 <span class="pol-ph">○.○</span> · 작성일 <span class="pol-ph">○○○○.○○.○○</span></p>
+<p class="pol-src">원 논문: <cite>임태준, &ldquo;Macroeconomic and Welfare Effects of Sick Leave Benefits in South Korea: A General Equilibrium Analysis with Alternative Financing Mechanisms,&rdquo; <i>Global Economic Review</i> 55(2), 112–135 (2026)</cite> · 기준연도 2023 · 작성일 2026.12</p>
 </li>
 </ol>
-<label for="pol-more" class="pol-more"><span class="pol-open">견본 나머지 <b class="pol-n">5</b>개 항목 펼치기<small class="pol-names">누가 이득·부담 · 재정 · 결과 범위 · 유의점 · 출처</small></span><span class="pol-close">견본 접기</span></label>
+<label for="pol-more" class="pol-more"><span class="pol-open">나머지 <b class="pol-n">4</b>개 항목 펼치기<small class="pol-names">집단별 이득·부담 · 평가 기준 · 유의점 · 출처</small></span><span class="pol-close">접기</span></label>
 </article>
 
 <div class="pol-side">
@@ -779,10 +819,10 @@ section[id],form[id]{scroll-margin-top:84px}
 <p class="mono">쓰임새별 · Use cases</p>
 <h3>보고 목적에 맞춰 바로 꺼내 쓰기</h3>
 <ul class="pol-uses">
-<li><h4>장관·간부 보고</h4><p>한 줄 결론과 현행 대비 효과표.</p><p class="pol-map">견본 02 · 04</p></li>
-<li><h4>국회 답변</h4><p>예상 쟁점별 근거 숫자와 단서 문구.</p><p class="pol-map">견본 02 · 08</p></li>
-<li><h4>예산 요구</h4><p>재정 소요를 범위로, 근거 가정표 첨부.</p><p class="pol-map">견본 06 · 07</p></li>
-<li><h4>보도 대응</h4><p>한 문장 핵심 메시지와 인용 가능한 그림 1장.</p><p class="pol-map">견본 02 · 05</p></li>
+<li><h4>장관·간부 보고</h4><p>한 줄 결론과 현행 대비 효과표.</p><p class="pol-map">항목 02 · 04</p></li>
+<li><h4>국회 답변</h4><p>예상 쟁점별 근거 숫자와 단서 문구.</p><p class="pol-map">항목 02 · 07</p></li>
+<li><h4>재원 검토</h4><p>재원 방식별 효과와 집단별 부담 비교.</p><p class="pol-map">항목 04 · 05 · 06</p></li>
+<li><h4>보도 대응</h4><p>한 문장 핵심 메시지와 인용 가능한 그림 1장.</p><p class="pol-map">항목 02 · 05</p></li>
 </ul>
 </div>
 
@@ -791,8 +831,8 @@ section[id],form[id]{scroll-margin-top:84px}
 <p class="mono">붙여 넣기 · Copy &amp; paste</p>
 <h3>그대로 붙여 넣는 자료</h3>
 <div class="pol-copies">
-<div class="pol-copy"><b>개조식 요약</b><p>보고서 본문에 붙이는 □·○ 형식 요약(빈칸은 △△)</p><button class="copy" type="button" data-copy="□ 상병수당 도입의 거시경제·후생 효과 (모형 추정치)&#10; ○ 비교: 현행(상병수당 없음) 대비 정책안(급여 수준 △△%, 대기기간 △일, 재원 △△)&#10; ○ 결론: 모형상 현행 대비 취업자 수 △△%, 가계 후생(소비등가) △△% 차이&#10; ○ 단기(이행경로 △년): GDP △△%, 고용 △△%, 재정 △△억 원&#10; ○ 장기(새 정상상태): GDP △△%, 고용 △△%, 재정 △△억 원&#10; ○ 분배: 소득 1분위 △△%, 5분위 △△% / 취약계층(저소득, 자영업·비정규, 1인 고령가구) △△%&#10; ○ 재정: 순재정비용 연 △△억 원(GDP 대비 △△%, 세수 환류 △△)&#10; ○ 범위: 차입제약·노동공급 탄력성 가정 변경 시 △△~△△, 효과 방향 △△&#10;  ※ 수치는 정책 변경 전후를 비교한 모형 추정치이며 실측치나 전망치가 아님&#10;  ※ 자료: 가계·거시 연구소(2026.△△), 「상병수당 도입의 거시경제·후생 효과」 정책 브리프(임태준)">개조식 요약 복사</button></div>
-<div class="pol-copy"><b>인용·단서 문구</b><p>출처와 &lsquo;모형 추정치&rsquo; 단서를 한 번에</p><button class="copy" type="button" data-copy="자료: 가계·거시 연구소(2026.△△), 「상병수당 도입의 거시경제·후생 효과」 정책 브리프(임태준). ※ 수치는 정책 변경 전후를 비교한 모형 추정치로, 실측치나 전망치가 아니며 정부 공식 추계와 다를 수 있음.">인용·단서 문구 복사</button></div>
+<div class="pol-copy"><b>개조식 요약</b><p>보고서 본문에 붙이는 □·○ 형식 요약</p><button class="copy" type="button" data-copy="□ 상병수당 도입의 거시경제·후생 효과 (모형 추정치)&#10; ○ 비교: 현행(상병수당 없음) 대비 상병수당 도입(급여 수준 1인당 GDP의 100%, 재원 3가지)&#10; ○ 아픈 근로자 후생(평생 소비 환산): 건강보험료 +50.7%, 사용자 급여세 +50.8%, 정액세 +47.8%&#10; ○ GDP: 건강보험료 −2.7%, 사용자 급여세 −2.7%, 정액세 −0.1%&#10; ○ 사회 전체 후생: 건강보험료 +0.6%, 사용자 급여세 +0.8%, 정액세 −1.0%&#10; ○ 앞으로 태어날 세대 기준으로는 정액세(+0.4%)가 가장 유리&#10; ※ 자료: 가계·거시 연구소(2026.12), 원 논문: 임태준, Global Economic Review 55(2) (2026)">개조식 요약 복사</button></div>
+<div class="pol-copy"><b>인용·단서 문구</b><p>출처와 &lsquo;모형 추정치&rsquo; 단서를 한 번에</p><button class="copy" type="button" data-copy="자료: 가계·거시 연구소(2026.12), 「상병수당 도입의 거시경제·후생 효과」 정책 브리프(임태준). ※ 수치는 정책 변경 전후를 비교한 모형 추정치로, 실측치나 전망치가 아니며 정부 공식 추계와 다를 수 있음.">인용·단서 문구 복사</button></div>
 </div>
 <ul class="pol-dl" aria-label="내려받기 파일, 발간 때 제공">
 <li><b>HWP</b><small>발간 때 제공</small></li>
@@ -893,16 +933,16 @@ section[id],form[id]{scroll-margin-top:84px}
 <div class="ctl">
 <div><label class="t" for="mk-topic">주제</label>
 <select id="mk-topic">
-<option value="0">상병수당 도입의 필요성</option>
+<option value="0">상병수당 재원 방식별 득실</option>
 <option value="1">고정·변동금리 대출과 금리 인상 충격</option>
 <option value="2">1인 가구 증가의 거시경제 효과</option>
 <option value="3">집이 창업 자금이 되는 이유</option>
 <option value="4">건강보험료 부담의 세대 간 배분</option>
 <option value="5">모기지 구조에 따른 통화정책 효과 차이</option>
-<option value="6">고령화 시대의 창업과 경제 역동성</option>
+<option value="6">인구 감소와 창업 역동성</option>
 </select></div>
 <div><label class="t" for="mk-text">표지 제목</label>
-<textarea id="mk-text" rows="2" maxlength="80">상병수당 도입의 필요성</textarea></div>
+<textarea id="mk-text" rows="2" maxlength="80">상병수당 재원 방식별 득실</textarea></div>
 <div><label class="t" for="mk-body">내용 문구 · 한 줄이 카드 한 장 (최대 3줄, 줄마다 45자 이내)</label>
 <textarea id="mk-body" rows="4" maxlength="400"></textarea></div>
 <fieldset><legend>미리 볼 장</legend>
@@ -1075,8 +1115,8 @@ section[id],form[id]{scroll-margin-top:84px}
 <article class="bc" data-a="housing"><p class="meta"><span>부동산·주택금융</span><span class="st">워킹페이퍼 · 심사 중</span></p><h3>모기지 시장 구성에 따른 거시건전성·통화정책의 파급 효과</h3><p>고정·변동금리 모기지 비중에 따른 정책 효과 차이 분석. 김지섭 공저.</p><p class="cf"><a href="#subscribe">나오면 알림 받기 →</a></p></article>
 <article class="bc" data-a="social"><p class="meta"><span>공적보험·안전망</span><span class="st">워킹페이퍼 · R&amp;R</span></p><h3>건강보험료 부담의 귀착과 세대 간 후생</h3><p>Who Pays for Public Health Insurance? 한종석 공저.</p><p class="cf"><a href="#subscribe">나오면 알림 받기 →</a></p></article>
 <article class="bc" data-a="fx"><p class="meta"><span>금융</span><span class="st live">진행 중</span></p><h3>환헤지가 가계 후생에 주는 효과</h3><p>해외 투자를 늘린 가계에 환헤지가 주는 실익을 분석합니다. 연구가 진행되는 대로 이슈 노트로 공개합니다.</p><p class="cf"><a href="#subscribe">나오면 알림 받기 →</a></p></article>
-<article class="bc" data-a="entre"><p class="meta"><span>창업·기업가정신</span><span class="st">논문</span></p><h3>일반균형 모형으로 본 인구 변화와 창업 역동성</h3><p>Demographic Change and Entrepreneurship.</p><p class="cf"><span>Economic Modelling 2026</span><button class="copy" type="button" data-copy="출처: 가계·거시 연구소. 원 논문: 임태준, &quot;Demographic Change and Entrepreneurship: General Equilibrium Implications for Economic Dynamism,&quot; Economic Modelling (2026).">출처 복사</button></p></article>
-<article class="bc" data-a="social"><p class="meta"><span>공적보험·안전망</span><span class="st">논문</span></p><h3>상병수당 도입의 거시경제·후생 효과</h3><p>Macroeconomic and Welfare Effects of Sick Leave Benefits.</p><p class="cf"><span>Global Economic Review 2026</span><button class="copy" type="button" data-copy="출처: 가계·거시 연구소. 원 논문: 임태준, &quot;Macroeconomic and Welfare Effects of Sick Leave Benefits,&quot; Global Economic Review (2026).">출처 복사</button></p></article>
+<article class="bc" data-a="entre"><p class="meta"><span>창업·기업가정신</span><span class="st">논문</span></p><h3>인구 감소와 창업 역동성</h3><p>2070년 인구 구조에서는 임금이 9.9% 오르며 창업 비율이 26.2% 낮아지고, 1인당 GDP는 28.6% 줄어든다는 분석.</p><p class="cf"><span>Economic Modelling 2026</span><button class="copy" type="button" data-copy="출처: 가계·거시 연구소. 원 논문: 임태준, &quot;Demographic Change and Entrepreneurship: General Equilibrium Implications for Economic Dynamism,&quot; Economic Modelling 160, 107595 (2026).">출처 복사</button></p></article>
+<article class="bc" data-a="social"><p class="meta"><span>공적보험·안전망</span><span class="st">논문</span></p><h3>상병수당 도입의 거시경제·후생 효과</h3><p>아픈 근로자의 후생은 50% 가까이 좋아지지만, 재원 방식에 따라 GDP와 사회 전체 후생이 크게 달라진다는 분석.</p><p class="cf"><span>Global Economic Review 2026</span><button class="copy" type="button" data-copy="출처: 가계·거시 연구소. 원 논문: 임태준, &quot;Macroeconomic and Welfare Effects of Sick Leave Benefits in South Korea: A General Equilibrium Analysis with Alternative Financing Mechanisms,&quot; Global Economic Review 55(2), 112–135 (2026).">출처 복사</button></p></article>
 <article class="bc" data-a="housing"><p class="meta"><span>부동산·주택금융</span><span class="st">워킹페이퍼</span></p><h3>주택 구입 자금 제약과 생산성 높은 도시로의 인구 이동</h3><p>주택 구입 자금이 모자란 가계의 지역 간 이동과 생산성 변화 분석.</p><p class="cf"><a href="#subscribe">나오면 알림 받기 →</a></p></article>
 <article class="bc" data-a="housing"><p class="meta"><span>부동산·주택금융</span><span class="st">워킹페이퍼</span></p><h3>금리 인상기 현금인출 재융자(cash-out refinancing) 감소와 가계 소비</h3><p>금리가 오르면 집을 담보로 추가 대출을 받아 현금을 쓰기 어려워집니다. 대출 있는 가계의 소비가 얼마나 줄어드는지 분석. 김지섭 공저.</p><p class="cf"><a href="#subscribe">나오면 알림 받기 →</a></p></article>
 <article class="bc" data-a="social"><p class="meta"><span>공적보험·안전망</span><span class="st">논문</span></p><h3>건강보험 국고지원 확대의 경제적 효과</h3><p>한종석 공저.</p><p class="cf"><span>예산정책연구 2026</span><button class="copy" type="button" data-copy="출처: 가계·거시 연구소. 원 논문: 임태준(한종석 공저), 「건강보험 국고지원 확대의 경제적 효과」, 예산정책연구 (2026).">출처 복사</button></p></article>
@@ -1430,21 +1470,21 @@ addEventListener('scroll',spy,{passive:true});spy();
 
 /* 공유 키트: 카드뉴스 만들기 */
 const T=[
-{hook:'상병수당 도입의 필요성',area:'공적보험·안전망',line:'상병수당을 도입하면 경제와 가계 살림이 어떻게 달라지는지 따져 봤습니다.',cite:'임태준, Global Economic Review (2026)',tags:'#상병수당 #사회안전망'},
+{hook:'상병수당 재원 방식별 득실',area:'공적보험·안전망',line:'재원을 어떻게 마련하느냐에 따라 득실이 크게 달라집니다.',cite:'임태준, Global Economic Review (2026)',tags:'#상병수당 #사회안전망'},
 {hook:'고정·변동금리 대출과 금리 인상 충격',area:'부동산·주택금융',line:'고정·변동금리 모기지 비중에 따른 정책 효과 차이 분석.',cite:'임태준(김지섭 공저), 워킹페이퍼',tags:'#주택담보대출 #금리'},
 {hook:'1인 가구 증가의 거시경제 효과',area:'인구구조 변화',line:'1인 가구 증가가 소비·저축·주거 수요에 주는 영향.',cite:'임태준, Hitotsubashi Journal of Economics (2019)',tags:'#1인 가구 #인구구조'},
 {hook:'집이 창업 자금이 되는 이유',area:'창업·기업가정신',line:'집을 담보로 한 자금 조달과 소상공인 창업.',cite:'임태준, Review of Economic Dynamics (2018)',tags:'#창업 #소상공인'},
 {hook:'건강보험료 부담의 세대 간 배분',area:'공적보험·안전망',line:'건강보험료 부담이 세대별로 어떻게 나뉘고 후생이 어떻게 달라지는지 따져 봤습니다.',cite:'임태준(한종석 공저), 워킹페이퍼',tags:'#건강보험 #세대'},
 {hook:'모기지 구조에 따른 통화정책 효과 차이',area:'부동산·주택금융',line:'고정·변동금리 대출 구성에 따라 금리 정책이 가계에 닿는 경로가 어떻게 다른지 따져 봤습니다.',cite:'임태준(김지섭 공저), 워킹페이퍼',tags:'#모기지 #통화정책'},
-{hook:'고령화 시대의 창업과 경제 역동성',area:'창업·기업가정신',line:'인구 변화에 따라 창업과 경제의 활력이 어떻게 달라지는지 따져 봤습니다.',cite:'임태준, Economic Modelling (2026)',tags:'#고령화 #창업'}];
+{hook:'인구 감소와 창업 역동성',area:'창업·기업가정신',line:'창업 감소의 91.7%는 나이 구성보다 임금 상승에서 나옵니다.',cite:'임태준, Economic Modelling (2026)',tags:'#고령화 #창업'}];
 const P=[
-['아파서 일하지 못하는 동안 소득이 끊기면 가계는 어떻게 될까요?','상병수당은 근로자가 아파서 쉬는 동안 소득을 메워 주는 사회안전망입니다.','모형으로 계산하면 상병수당 도입 뒤 고용은 ○○%, 가계 후생은 ○○% 달라집니다.'],
+['한국은 아직 상병수당을 정식 제도로 두지 않았습니다.','상병수당을 주면 아픈 근로자의 후생은 50% 가까이 좋아집니다.','건강보험료로 걷으면 GDP가 2.7% 줄고, 정액세는 0.1%만 줄어듭니다.'],
 ['같은 금리 인상도 대출 구조에 따라 충격이 다릅니다.','고정금리와 변동금리 대출의 비중에 따라 정책 효과가 달라질 수 있습니다.','모형으로 계산하면 대출 구성에 따라 소비 감소 폭이 ○○%p까지 벌어집니다.'],
 ['1인 가구가 빠르게 늘고 있습니다.','가구 구성이 바뀌면 소비, 저축, 주거 수요도 달라집니다.','모형으로 계산하면 1인 가구가 늘 때 총소비는 ○○% 달라집니다.'],
 ['창업에는 자금이 필요합니다.','소상공인은 집을 담보로 자금을 마련하기도 합니다.','모형으로 계산하면 집을 담보로 쓸 수 있느냐에 따라 창업률이 ○○%p 달라집니다.'],
 ['건강보험료는 누가 얼마나 부담할까요?','부담은 세대와 소득에 따라 다르게 돌아갑니다.','모형으로 계산한 세대 간 부담 차이는 ○○%입니다.'],
 ['기준금리를 올리면 그 충격은 가계에 어떻게 닿을까요?','금리 인상이 가계로 번지는 경로는 고정·변동금리 대출 비중에 따라 달라집니다.','모형으로 계산하면 같은 금리 인상에도 소비 감소 폭이 ○○%p 차이 납니다.'],
-['인구가 고령화되면 창업은 어떻게 달라질까요?','새 회사가 생겨야 경제에 활력이 돕니다.','모형으로 계산하면 고령화가 진행될 때 창업률은 ○○%p 달라집니다.']];
+['2070년 인구는 2020년보다 28% 줄어듭니다.','일할 사람이 줄면 임금이 9.9% 올라 창업의 기회비용이 커집니다.','창업 비율은 2.75%에서 2.03%로, 1인당 GDP는 28.6% 줄어듭니다.']];
 T.forEach((t,i)=>t.pts=P[i]);
 const SL=['표지','내용 1','내용 2','내용 3','마무리'];
 const slide=()=>{const el=document.querySelector('input[name=mks]:checked');return el?+el.id.slice(5):0};
