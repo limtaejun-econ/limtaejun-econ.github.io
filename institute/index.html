@@ -67,7 +67,13 @@ button,input,select,textarea{font:inherit;color:inherit}
 .ab-aims{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;margin:10px 0 30px}
 .ab-aims .ab-aim{margin:0}
 .ab-aim .who{display:block;margin-bottom:6px;font-family:var(--mono);font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--act)}
-@media (max-width:860px){.ab-aims{grid-template-columns:1fr}}
+.ab-aims .ab-aim{position:relative;display:flex;flex-direction:column;padding:24px 26px 26px;border:1px solid var(--line);border-top:4px solid var(--act);border-left:1px solid var(--line);border-radius:10px;background:var(--surface);box-shadow:0 1px 2px rgba(16,26,51,.05),0 10px 26px rgba(16,26,51,.07);font-size:15.5px;line-height:1.75;color:var(--muted)}
+.ab-aims .ab-aim:nth-child(2){border-top-color:#4cc3ff}
+.ab-aims .ab-aim:nth-child(3){border-top-color:var(--ink)}
+.ab-aims .ab-aim .who{font-family:var(--body);font-size:13px;letter-spacing:.04em;margin-bottom:10px}
+.ab-aims .ab-aim:nth-child(3) .who{color:var(--ink)}
+.ab-aims .ab-aim b{font-family:var(--display);font-size:20px;line-height:1.4;letter-spacing:-.02em;margin-bottom:12px;word-break:keep-all}
+@media (max-width:860px){.ab-aims{grid-template-columns:1fr;gap:16px}}
 </style>
 </head>
 <body>
