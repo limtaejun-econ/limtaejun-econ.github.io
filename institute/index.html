@@ -1136,7 +1136,8 @@ section[id],form[id]{scroll-margin-top:84px}
 .bc:hover{transform:translateY(-3px);border-color:var(--ink)}
 .bc .meta{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin:0;font-size:13px;color:var(--muted)}
 .bc .st{padding:1px 9px;border-radius:6px;border:1px solid var(--line);font-weight:600}
-.bc .st.live{background:var(--hl);border-color:var(--hl);color:#101a33}
+.bc .st.live{display:inline-flex;align-items:center;gap:5px;background:color-mix(in srgb,var(--act) 8%,var(--paper));border-color:color-mix(in srgb,var(--act) 35%,var(--line));color:var(--act);font-weight:600}
+.bc .st.live::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--act);flex:none}
 .bc h3{font-size:17.5px;font-weight:700;line-height:1.45;letter-spacing:-.01em}
 .bc p{margin:0;font-size:14.5px;color:var(--muted)}
 .bc .cf{margin-top:auto;padding-top:12px;display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:13px}
