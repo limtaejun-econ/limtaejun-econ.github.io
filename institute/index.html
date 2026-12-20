@@ -61,6 +61,16 @@ button,input,select,textarea{font:inherit;color:inherit}
 .lanes-sec .lanes .lane[data-lane="r-policy"]{grid-template-areas:"h u a"}
 .lanes-sec .lanes .lane[data-lane="r-policy"]>h2.lane-t{align-self:center}
 @media (max-width:860px){.lanes-sec .lanes .lane[data-lane="r-policy"]{grid-template-areas:"h" "u" "a"}}
+/* 웹디자이너 3인 합의: 대상 이름은 중간 굵기, 목록 짧게, 카드 높이 줄임 */
+.lanes-sec .lane{gap:10px;padding:22px 22px 22px}
+.lanes-sec .lane-ph{aspect-ratio:16/9;width:calc(100% + 44px);margin:-22px -22px 4px}
+.lanes-sec .lane h2.lane-t{font-family:var(--body);font-weight:600;font-size:21px;letter-spacing:-.01em;color:var(--ink)}
+.lanes-sec .lane.inv h2.lane-t{color:#fff}
+.lanes-sec .lane h2.lane-t .en{margin-top:4px;font-size:11px;font-weight:600;letter-spacing:.16em;color:var(--muted)}
+.lanes-sec .lane.inv h2.lane-t .en{color:rgba(255,255,255,.7)}
+.lanes-sec .lane ul{font-size:14.5px;gap:4px;line-height:1.6}
+.lanes-sec .lane .kw{font-weight:600}
+.lanes-sec .lane a{padding:8px 14px;font-size:14px}
 </style>
 <style>/* 07 소개: 기자·크리에이터·연구자 세 갈래 소개 */
 .about.ab2 .ab-intro{max-width:none}
@@ -248,30 +258,30 @@ section[id],form[id]{scroll-margin-top:84px}
 <article class="lane inv" data-lane="r-press">
 <img class="lane-ph" src="assets/img/photo/lane-press.webp" alt="" width="800" height="480" loading="lazy" decoding="async">
 <h2 class="lane-t">기자용<span class="en">For press</span></h2>
-<ul><li>브리프마다 <b class="kw">1쪽 요약</b>과 <b class="kw">핵심 숫자 3개</b></li><li>그대로 <b class="kw">인용할 문장</b>과 출처 표기</li><li><b class="kw">차트 원본</b>(이미지·데이터 파일)</li><li><b class="kw">전문가 코멘트</b>·인터뷰 요청(창구 준비 중)</li></ul>
+<ul><li><b class="kw">1쪽 요약</b>과 핵심 숫자 3개</li><li><b class="kw">인용 문장</b>과 출처 표기</li><li><b class="kw">차트 원본</b>(이미지·데이터)</li></ul>
 <a href="#featured" data-role="r-press">프레스 킷 보기 →</a>
 </article>
 <article class="lane" data-lane="r-gov">
 <img class="lane-ph" src="assets/img/photo/lane-gov.webp" alt="" width="800" height="480" loading="lazy" decoding="async">
 <h2 class="lane-t">정책 담당자용<span class="en">For policymakers</span></h2>
-<ul><li>쟁점별 <b class="kw">1쪽 브리프</b>: 효과, 재정 부담, 영향받는 계층</li><li>모형의 가정과 한계를 밝힌 <b class="kw">기술 부록</b></li><li>보고서·국회 자료에 쓸 <b class="kw">출처 표기</b></li></ul>
+<ul><li>쟁점별 <b class="kw">1쪽 브리프</b></li><li>가정과 한계를 밝힌 <b class="kw">기술 부록</b></li><li>보고서에 쓸 <b class="kw">출처 표기</b></li></ul>
 <a href="#policy" data-role="r-gov">정책 브리프 견본 보기 →</a>
 </article>
 <article class="lane" data-lane="r-creator">
 <img class="lane-ph" src="assets/img/photo/lane-creator.webp" alt="" width="800" height="480" loading="lazy" decoding="async">
 <h2 class="lane-t">크리에이터용<span class="en">For creators</span></h2>
-<ul><li>규격별 <b class="kw">카드뉴스</b>를 만들어 바로 저장</li><li>올릴 <b class="kw">문구와 해시태그</b>를 한 번에 복사</li><li>출처만 밝히면 <b class="kw">자유롭게 사용</b>(숫자는 그대로)</li><li><b class="kw">연구자 출연</b>·인터뷰 요청(창구 준비 중)</li></ul>
+<ul><li>규격별 <b class="kw">카드뉴스</b> 바로 저장</li><li>올릴 <b class="kw">문구·해시태그</b> 복사</li><li>출처만 밝히면 <b class="kw">자유롭게 사용</b></li></ul>
 <a href="#share" data-role="r-creator">카드뉴스 만들기 →</a>
 </article>
 <article class="lane" data-lane="r-reader">
 <img class="lane-ph" src="assets/img/photo/lane-reader.webp" alt="" width="800" height="480" loading="lazy" decoding="async">
 <h2 class="lane-t">독자용<span class="en">For readers</span></h2>
-<ul><li>경제 연구를 <b class="kw">쉬운 말</b>로 풀어 쓴 브리프</li><li>집값, 금리, 세율, 인구 변화가 <b class="kw">우리 집에 주는 영향</b></li><li><b class="kw">해설 영상</b>과 주요 기관 <b class="kw">보고서 요약</b></li></ul>
+<ul><li><b class="kw">쉬운 말</b>로 풀어 쓴 브리프</li><li>집값·금리가 <b class="kw">우리 집</b>에 주는 영향</li><li><b class="kw">해설 영상</b>과 보고서 요약</li></ul>
 <a href="#briefs" data-role="r-reader">브리프 보기 →</a>
 </article>
 <article class="lane" data-lane="r-policy">
 <h2 class="lane-t">연구자용<span class="en">For researchers</span></h2>
-<ul><li>논문을 <b class="kw">일반 독자용 브리프</b>로 정리</li><li>기자용 <b class="kw">프레스 킷</b>과 <b class="kw">카드뉴스</b>로 배포</li><li><b class="kw">세미나 발표</b>와 대담 기회</li></ul>
+<ul><li>논문을 <b class="kw">독자용 브리프</b>로 정리</li><li><b class="kw">프레스 킷</b>·카드뉴스로 배포</li><li><b class="kw">세미나 발표</b>와 대담 기회</li></ul>
 <a href="#researchers" data-role="r-policy">연구 소개 신청 안내 →</a>
 </article>
 </div>
