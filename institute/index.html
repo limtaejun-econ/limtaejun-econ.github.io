@@ -52,6 +52,39 @@ button,input,select,textarea{font:inherit;color:inherit}
 @media print{.rv-on .rv{opacity:1!important;transform:none!important}}
 @media (prefers-reduced-motion:reduce){.rv-on .rv{opacity:1!important;transform:none!important;transition:none!important}}
 </style>
+<style>/* 맞춤형 자료 안내: 대상 이름을 크게(한글·영문 두 줄), 목록 핵심어 색 */
+.lane h2.lane-t{margin:2px 0 2px;font-family:var(--display);font-weight:800;font-size:26px;line-height:1.2;letter-spacing:-.02em}
+.lane h2.lane-t .en{display:block;margin-top:6px;font-family:var(--mono,ui-monospace,monospace);font-size:12.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--act)}
+.lane.inv h2.lane-t .en{color:#4cc3ff}
+.lane .kw{font-weight:700;color:var(--act)}
+.lane.inv .kw{color:#4cc3ff}
+.lanes-sec .lanes .lane[data-lane="r-policy"]{grid-template-areas:"h u a"}
+.lanes-sec .lanes .lane[data-lane="r-policy"]>h2.lane-t{align-self:center}
+@media (max-width:860px){.lanes-sec .lanes .lane[data-lane="r-policy"]{grid-template-areas:"h" "u" "a"}}
+/* 웹디자이너 3인 합의: 대상 이름은 중간 굵기, 목록 짧게, 카드 높이 줄임 */
+.lanes-sec .lane{gap:10px;padding:22px 22px 22px}
+.lanes-sec .lane-ph{aspect-ratio:16/9;width:calc(100% + 44px);margin:-22px -22px 4px}
+.lanes-sec .lane h2.lane-t{font-family:var(--body);font-weight:600;font-size:21px;letter-spacing:-.01em;color:var(--ink)}
+.lanes-sec .lane.inv h2.lane-t{color:#fff}
+.lanes-sec .lane h2.lane-t .en{margin-top:4px;font-size:11px;font-weight:600;letter-spacing:.16em;color:var(--muted)}
+.lanes-sec .lane.inv h2.lane-t .en{color:rgba(255,255,255,.7)}
+.lanes-sec .lane ul{font-size:14.5px;gap:4px;line-height:1.6}
+.lanes-sec .lane .kw{font-weight:600}
+.lanes-sec .lane a{padding:8px 14px;font-size:14px}
+</style>
+<style>/* 07 소개: 기자·크리에이터·연구자 세 갈래 소개 */
+.about.ab2 .ab-intro{max-width:none}
+.ab-aims{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;margin:10px 0 30px}
+.ab-aims .ab-aim{margin:0}
+.ab-aim .who{display:block;margin-bottom:6px;font-family:var(--mono);font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--act)}
+.ab-aims .ab-aim{position:relative;display:flex;flex-direction:column;padding:24px 26px 26px;border:1px solid var(--line);border-top:4px solid var(--act);border-left:1px solid var(--line);border-radius:10px;background:var(--surface);box-shadow:0 1px 2px rgba(16,26,51,.05),0 10px 26px rgba(16,26,51,.07);font-size:15.5px;line-height:1.75;color:var(--muted)}
+.ab-aims .ab-aim:nth-child(2){border-top-color:#4cc3ff}
+.ab-aims .ab-aim:nth-child(3){border-top-color:var(--ink)}
+.ab-aims .ab-aim .who{font-family:var(--body);font-size:13px;letter-spacing:.04em;margin-bottom:10px}
+.ab-aims .ab-aim:nth-child(3) .who{color:var(--ink)}
+.ab-aims .ab-aim b{font-family:var(--display);font-size:20px;line-height:1.4;letter-spacing:-.02em;margin-bottom:12px;word-break:keep-all}
+@media (max-width:860px){.ab-aims{grid-template-columns:1fr;gap:16px}}
+</style>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-logo" viewBox="0 0 100 100"><polyline points="12,44 50,13 88,44" fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><rect x="24" y="62" width="13" height="24" rx="2.5" style="fill:var(--logo-bar,#0a5bd3)"/><rect x="43.5" y="52" width="13" height="34" rx="2.5" style="fill:var(--logo-bar,#0a5bd3)"/><rect x="63" y="40" width="13" height="46" rx="2.5" fill="#4cc3ff"/></symbol><symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="10.5" width="14" height="10" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol></svg>
@@ -157,7 +190,7 @@ section[id],form[id]{scroll-margin-top:84px}
 <input id="sub-email" type="email" required autocomplete="email" placeholder="name@example.com">
 <button class="btn pri" type="submit">브리프 메일로 받기</button>
 </div>
-<p class="sub-note" id="sub-note">새 브리프가 나오면 1쪽 요약, 핵심 숫자와 인용 문장, 차트 원본을 메일로 보내 드립니다. 많아야 한 달에 두 번입니다.</p>
+<p class="sub-note" id="sub-note">새 브리프가 나오면 1쪽 요약, 핵심 숫자와 인용 문장, 차트 원본을 메일로 보내 드립니다.</p>
 <p class="sub-status" id="sub-status" role="status" hidden></p>
 <p class="sub-priv">이메일 주소는 브리프 발송에만 쓰고, 메일마다 수신 거부 링크를 넣습니다.</p>
 </form>
@@ -224,36 +257,31 @@ section[id],form[id]{scroll-margin-top:84px}
 <div class="wrap lanes">
 <article class="lane inv" data-lane="r-press">
 <img class="lane-ph" src="assets/img/photo/lane-press.webp" alt="" width="800" height="480" loading="lazy" decoding="async">
-<p class="mono">기자용 · <span class="nw">For press</span></p>
-<h2>기사를 쓰신다면</h2>
-<ul><li>브리프마다 1쪽 요약과 핵심 숫자 3개</li><li>그대로 인용할 문장과 출처 표기</li><li>차트 원본(이미지·데이터 파일)</li><li>전문가 코멘트·인터뷰 요청(창구 준비 중)</li></ul>
+<h2 class="lane-t">기자용<span class="en">For press</span></h2>
+<ul><li><b class="kw">1쪽 요약</b>과 핵심 숫자 3개</li><li><b class="kw">인용 문장</b>과 출처 표기</li><li><b class="kw">차트 원본</b>(이미지·데이터)</li><li><b class="kw">전문가 코멘트</b>·인터뷰 요청(준비 중)</li></ul>
 <a href="#featured" data-role="r-press">프레스 킷 보기 →</a>
 </article>
 <article class="lane" data-lane="r-gov">
 <img class="lane-ph" src="assets/img/photo/lane-gov.webp" alt="" width="800" height="480" loading="lazy" decoding="async">
-<p class="mono">정책 담당자용 · <span class="nw">For policymakers</span></p>
-<h2>정책을 설계하거나 평가하신다면</h2>
-<ul><li>쟁점별 1쪽 브리프: 효과, 재정 부담, 영향받는 계층</li><li>모형의 가정과 한계를 밝힌 기술 부록</li><li>보고서·국회 자료에 쓸 출처 표기</li></ul>
+<h2 class="lane-t">정책 담당자용<span class="en">For policymakers</span></h2>
+<ul><li>쟁점별 <b class="kw">1쪽 브리프</b></li><li>가정과 한계를 밝힌 <b class="kw">기술 부록</b></li><li>보고서에 쓸 <b class="kw">출처 표기</b></li></ul>
 <a href="#policy" data-role="r-gov">정책 브리프 견본 보기 →</a>
 </article>
 <article class="lane" data-lane="r-creator">
 <img class="lane-ph" src="assets/img/photo/lane-creator.webp" alt="" width="800" height="480" loading="lazy" decoding="async">
-<p class="mono">크리에이터용 · <span class="nw">For creators</span></p>
-<h2><span class="nw">영상·카드뉴스에</span> <span class="nw">쓰신다면</span></h2>
-<ul><li>규격별 카드뉴스를 만들어 바로 저장</li><li>올릴 문구와 해시태그를 한 번에 복사</li><li>출처만 밝히면 자유롭게 사용(숫자는 그대로)</li><li>연구자 출연·인터뷰 요청(창구 준비 중)</li></ul>
+<h2 class="lane-t">크리에이터용<span class="en">For creators</span></h2>
+<ul><li>규격별 <b class="kw">카드뉴스</b> 바로 저장</li><li>올릴 <b class="kw">문구·해시태그</b> 복사</li><li>출처만 밝히면 <b class="kw">자유롭게 사용</b></li><li><b class="kw">연구자 출연</b>·인터뷰 요청(준비 중)</li></ul>
 <a href="#share" data-role="r-creator">카드뉴스 만들기 →</a>
 </article>
 <article class="lane" data-lane="r-reader">
 <img class="lane-ph" src="assets/img/photo/lane-reader.webp" alt="" width="800" height="480" loading="lazy" decoding="async">
-<p class="mono">독자용 · <span class="nw">For readers</span></p>
-<h2>경제 뉴스가 어렵게 느껴지신다면</h2>
-<ul><li>경제 연구를 쉬운 말로 풀어 쓴 브리프</li><li>집값, 금리, 세율, 인구 변화가 우리 집에 주는 영향</li><li>해설 영상과 주요 기관 보고서 요약</li></ul>
+<h2 class="lane-t">독자용<span class="en">For readers</span></h2>
+<ul><li><b class="kw">쉬운 말</b>로 풀어 쓴 브리프</li><li>집값·금리가 <b class="kw">우리 집</b>에 주는 영향</li><li><b class="kw">해설 영상</b>과 보고서 요약</li></ul>
 <a href="#briefs" data-role="r-reader">브리프 보기 →</a>
 </article>
 <article class="lane" data-lane="r-policy">
-<p class="mono">연구자용 · <span class="nw">For researchers</span></p>
-<h2>연구를 더 널리 알리고 싶으시다면</h2>
-<ul><li>논문을 일반 독자용 브리프로 정리</li><li>기자용 프레스 킷과 카드뉴스로 배포</li><li>세미나 발표와 대담 기회</li></ul>
+<h2 class="lane-t">연구자용<span class="en">For researchers</span></h2>
+<ul><li>논문을 <b class="kw">독자용 브리프</b>로 정리</li><li><b class="kw">프레스 킷</b>·카드뉴스로 배포</li><li><b class="kw">세미나 발표</b>와 대담 기회</li></ul>
 <a href="#researchers" data-role="r-policy">연구 소개 신청 안내 →</a>
 </article>
 </div>
@@ -439,7 +467,7 @@ section[id],form[id]{scroll-margin-top:84px}
 
 <div class="press-cta">
 <a class="btn pri" href="#subscribe" data-role="r-press">기자용으로 구독하기</a>
-<p>새 브리프가 나올 때마다, 많아야 한 달에 두 번 보내 드립니다.</p>
+<p>새 브리프가 나올 때마다 보내 드립니다.</p>
 </div>
 </div>
 </section>
@@ -1090,7 +1118,7 @@ section[id],form[id]{scroll-margin-top:84px}
 <div class="head" data-no="06">
 <p class="mono">연구자용 · <span class="nw">For researchers</span></p>
 <h2>연구자를 위한 <span class="hl">연구 소개</span> 창구</h2>
-<p>가계와 거시경제를 연구하신다면 최신 연구를 독자와 기자, 크리에이터에게 알릴 수 있습니다. 논문을 보내 주시면 브리프와 프레스 킷, 카드뉴스로 함께 만듭니다.</p>
+<p>최신 연구를 독자와 기자, 크리에이터에게 효과적으로 전달해 드립니다. 연구 논문(워킹페이퍼 포함)을 보내 주시면 브리프와 프레스 킷, 카드뉴스로 함께 만듭니다.</p>
 </div>
 <ol class="rs">
 <li><b>논문 보내기</b><span>게재 논문이나 워킹페이퍼, 한 단락 소개, 공개 가능 시점</span></li>
@@ -1099,7 +1127,7 @@ section[id],form[id]{scroll-margin-top:84px}
 <li><b>이어가기</b><span>코멘트·인터뷰 요청 연결, 세미나 발표나 롱폼 대담 초청</span></li>
 </ol>
 <div class="rs-note">
-<div><h3>연구자가 얻는 것</h3><ul><li>논문 한 편을 기사, 영상, 카드뉴스로 넓혀 알릴 길</li><li>정확한 인용을 돕는 출처 표기 문구</li><li>기자와 크리에이터 구독자에게 한 번에 전달</li></ul></div>
+<div><h3>참여 혜택</h3><ul><li>논문 한 편을 기사, 영상, 카드뉴스로 소개</li><li>정확한 인용을 돕는 출처 표기 문구</li><li>기자와 크리에이터 구독자에게 한 번에 전달</li></ul></div>
 <div><h3>소개 기준</h3><ul><li>동료심사 게재 논문이나 공개된 워킹페이퍼</li><li>연구소가 다루는 분야와 맞닿은 주제</li><li>숫자와 결론은 연구자가 최종 확인</li></ul></div>
 </div>
 <div class="press-cta"><a class="btn pri" href="#subscribe" data-role="r-policy">연구 소개 사전 신청 →</a><p>&lsquo;연구자&rsquo;를 고르고 이메일을 남기시면 신청 창구가 열릴 때 먼저 알려 드립니다.</p></div>
@@ -1123,15 +1151,12 @@ section[id],form[id]{scroll-margin-top:84px}
 <p class="mono">소개 · About</p>
 <h2>가계·거시 연구소</h2>
 <p class="pitch">가계·거시 연구소는 경제학자들이 함께 운영하는 <span class="hl">경제 연구 미디어</span>입니다.</p>
-<p>집값, 금리, 세율, 인구 구조가 바뀔 때 가계의 소비·저축·일자리가 어떻게 달라지는지 경제 모형과 가계 자료로 분석합니다. 그 결과를 기자용 브리프, 정책 보고서에 옮겨 쓸 1쪽 요약, 카드뉴스와 숏폼으로 펴내 기자, 정책 담당자, 일반 독자가 바로 쓸 수 있게 합니다.</p>
-<p class="ab-aim"><b>논문에서 일상까지 이어지는 연구</b>연구는 정책을 세우고 가계가 큰 결정을 내릴 때 비로소 쓸모가 생깁니다. 연구소는 학술 연구에서 출발해, 그 결과가 기사 한 줄과 정책 보고서 한 쪽에 쓰일 때까지 다듬습니다.</p>
-<ul class="topics" aria-label="이런 질문에 답합니다">
-<li>주택담보대출 연체를 줄이는 방법</li>
-<li>집을 담보로 한 자영업자의 자금 사정</li>
-<li>건강보험 보장 확대와 상병수당의 효과</li>
-<li>1인 가구 증가와 고령화의 거시경제 효과</li>
-<li>인구 변화와 창업의 활력</li>
-</ul>
+<p>집값, 금리, 세율, 인구 구조가 바뀔 때 가계의 소비·저축·일자리가 어떻게 달라지는지 경제 모형과 데이터로 분석합니다. 분석 결과는 기자에게는 브리프로, 정책 담당자에게는 보고서에 옮겨 쓸 1쪽 요약으로, 일반 독자에게는 카드뉴스와 숏폼으로 전해 드립니다.</p>
+<div class="ab-aims">
+<p class="ab-aim"><span class="who">기자에게 · For press</span><b>기사에 바로 쓰는 숫자와 문장</b>브리프마다 핵심 숫자와 인용할 문장, 출처 표기를 함께 드립니다. 숫자와 결론은 연구자가 직접 확인한 것이라 기사에 그대로 옮겨 쓰셔도 됩니다.</p>
+<p class="ab-aim"><span class="who">크리에이터에게 · For creators</span><b>영상과 카드뉴스로 옮기기 쉬운 연구</b>규격별 카드뉴스 파일과 올릴 문구, 해시태그를 준비해 드립니다. 출처만 밝히면 자유롭게 쓰실 수 있고, 연구자 출연과 인터뷰 요청도 받습니다.</p>
+<p class="ab-aim"><span class="who">연구자에게 · For researchers</span><b>논문에서 일상까지 이어지는 연구</b>연구는 정책을 세우고 가계가 큰 결정을 내릴 때 진가가 드러납니다. 연구소는 학술 연구에서 출발해, 그 결과가 기사 한 줄과 정책 보고서 한 쪽에 쓰일 때까지 다듬습니다.</p>
+</div>
 </div>
 <div class="ppl-head"><p class="mono">연구진 · People</p><p class="ppl-note">기사에 쓰실 때는 각 연구자의 &lsquo;표기 복사&rsquo;를 눌러 주세요.</p></div>
 <div class="ppl">
@@ -1318,11 +1343,11 @@ const BRAND='가계·거시 연구소';
 
 /* 구독 폼: 역할에 따라 안내 문구를 바꾸고, 시안 단계임을 알린다 */
 const NOTES={
-'r-press':'새 브리프가 나오면 1쪽 요약, 핵심 숫자와 인용 문장, 차트 원본을 메일로 보내 드립니다. 많아야 한 달에 두 번입니다.',
+'r-press':'새 브리프가 나오면 1쪽 요약, 핵심 숫자와 인용 문장, 차트 원본을 메일로 보내 드립니다.',
 'r-gov':'새 정책 브리프와 기술 부록, 설명회 일정을 메일로 보내 드립니다. 모형 추정치는 실측 통계와 구분해 표시합니다.',
 'r-creator':'새 카드뉴스와 숏폼이 나오면 원본 파일과 올릴 문구를 메일로 보내 드립니다.',
 'r-policy':'새 보고서와 워킹페이퍼, 세미나 일정, 연구 소개 신청 안내를 메일로 보내 드립니다.',
-'r-reader':'새 브리프와 해설 영상이 나올 때마다(많아야 한 달에 두 번) 메일로 보내 드립니다.'};
+'r-reader':'새 브리프와 해설 영상을 메일로 보내 드립니다.'};
 const lanes=[...document.querySelectorAll('.lane[data-lane]')];
 const markLane=role=>lanes.forEach(l=>l.classList.toggle('inv',l.dataset.lane===role));
 document.querySelectorAll('input[name=role]').forEach(r=>r.addEventListener('change',()=>{if(r.checked){$('sub-note').textContent=NOTES[r.id];markLane(r.id)}}));
