@@ -1380,6 +1380,8 @@ body{font-variant-numeric:tabular-nums}
 [data-a=fx],[for=fa-fx],.fd-fx{--fc:var(--c-fx);--ic:var(--i-fx)}
 .bc .meta::before,.arch label.chip[for^=fa-]:not([for=fa-all])::before,.fd::before{content:"";display:inline-block;width:17px;height:17px;flex:none;vertical-align:-3px;background:var(--fc);-webkit-mask:var(--ic) center/contain no-repeat;mask:var(--ic) center/contain no-repeat}
 .arch label.chip[for^=fa-]::before{margin-right:6px}
+/* 분야 선택 칩: 알약 모양 대신 검색창·카드와 같은 8px 모서리 */
+.arch label.chip{border-radius:8px}
 .top .wrap{transition:padding .2s}
 .top.s .wrap{padding-top:8px;padding-bottom:8px}
 .top.s{box-shadow:0 6px 18px rgba(16,26,51,.06)}
