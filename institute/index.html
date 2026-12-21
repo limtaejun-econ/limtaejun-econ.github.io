@@ -184,6 +184,18 @@ button,input,select,textarea{font:inherit;color:inherit}
 .sharebar .sb.sb-native:hover{background:var(--act);border-color:var(--act)}
 .sharebar .sb.sb-native svg{width:16px;height:16px}
 </style>
+<style>/* 공유 바 v3: 사이트와 같은 8px 모서리, 평소에는 매체 색 아이콘+옅은 매체 색 바탕, 올리면 매체 색으로 채움 */
+.sharebar .sb{border-radius:8px;border:1px solid transparent;color:var(--c);background:color-mix(in srgb,var(--c) 11%,#fff)}
+.sharebar .sb:hover{background:var(--c);color:#fff;border-color:var(--c)}
+.sharebar .sb.sb-naver{--c:#03a94e}
+.sharebar .sb.sb-band{--c:#00a63c}
+.sharebar .sb.sb-fb{--c:#1877f2}
+.sharebar .sb.sb-x{--c:#14171a}
+.sharebar .sb.sb-in{--c:#0a66c2}
+.sharebar .sb.sb-copy{--c:#0a5bd3;background:color-mix(in srgb,var(--c) 11%,#fff);color:var(--c);border-color:transparent}
+.sharebar .sb.sb-copy:hover{background:var(--c);color:#fff}
+.sharebar .sb.sb-naver:hover,.sharebar .sb.sb-band:hover,.sharebar .sb.sb-fb:hover,.sharebar .sb.sb-x:hover,.sharebar .sb.sb-in:hover{background:var(--c)}
+</style>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-logo" viewBox="0 0 100 100"><polyline points="12,44 50,13 88,44" fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><rect x="24" y="62" width="13" height="24" rx="2.5" style="fill:var(--logo-bar,#0a5bd3)"/><rect x="43.5" y="52" width="13" height="34" rx="2.5" style="fill:var(--logo-bar,#0a5bd3)"/><rect x="63" y="40" width="13" height="46" rx="2.5" fill="#4cc3ff"/></symbol><symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="10.5" width="14" height="10" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol></svg>
