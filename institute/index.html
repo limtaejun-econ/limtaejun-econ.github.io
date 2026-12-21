@@ -168,6 +168,22 @@ button,input,select,textarea{font:inherit;color:inherit}
 .sharebar .sb-msg{margin-left:4px;font-size:13px;color:var(--act);font-weight:600}
 @media (prefers-reduced-motion:reduce){.sharebar .sb{transition:none}.sharebar .sb:hover{transform:none}}
 </style>
+<style>/* 공유 바 v2 (웹디자이너 2인): 흰 원형 버튼 + 남색 단색 아이콘, 마우스를 올리면 매체 색 */
+.sharebar{gap:8px}
+.sharebar .sb{width:38px;min-width:38px;height:38px;padding:0;border-radius:50%;background:var(--paper);border:1px solid var(--line);color:var(--ink);transition:background .18s,color .18s,border-color .18s}
+.sharebar .sb:hover{filter:none;transform:none;color:#fff;border-color:transparent}
+.sharebar .sb svg{width:18px;height:18px}
+.sharebar .sb.sb-naver:hover{background:#03c75a}
+.sharebar .sb.sb-band:hover{background:#00b843}
+.sharebar .sb.sb-fb:hover{background:#1877f2}
+.sharebar .sb.sb-x:hover{background:#111}
+.sharebar .sb.sb-in:hover{background:#0a66c2}
+.sharebar .sb.sb-copy{background:var(--paper);color:var(--ink);border:1px solid var(--line)}
+.sharebar .sb.sb-copy:hover{background:var(--ink);color:#fff}
+.sharebar .sb.sb-native{width:auto;padding:0 14px 0 12px;border-radius:8px;background:var(--ink);color:#fff;border-color:var(--ink)}
+.sharebar .sb.sb-native:hover{background:var(--act);border-color:var(--act)}
+.sharebar .sb.sb-native svg{width:16px;height:16px}
+</style>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-logo" viewBox="0 0 100 100"><polyline points="12,44 50,13 88,44" fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><rect x="24" y="62" width="13" height="24" rx="2.5" style="fill:var(--logo-bar,#0a5bd3)"/><rect x="43.5" y="52" width="13" height="34" rx="2.5" style="fill:var(--logo-bar,#0a5bd3)"/><rect x="63" y="40" width="13" height="46" rx="2.5" fill="#4cc3ff"/></symbol><symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="10.5" width="14" height="10" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol></svg>
@@ -467,11 +483,11 @@ section[id],form[id]{scroll-margin-top:84px}
 <div class="sharebar" data-target="brief-em" data-title="인구 감소 시대의 창업 위축" aria-label="이 브리프 공유">
 <span class="sb-l">공유</span>
 <button type="button" class="sb sb-native" data-net="native" hidden aria-label="휴대폰 공유 메뉴 열기(카카오톡 등)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 8l5-5 5 5M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>공유하기</span></button>
-<button type="button" class="sb sb-naver" data-net="naver" aria-label="네이버로 공유">N</button>
-<button type="button" class="sb sb-band" data-net="band" aria-label="밴드로 공유">b</button>
-<button type="button" class="sb sb-fb" data-net="facebook" aria-label="페이스북으로 공유">f</button>
-<button type="button" class="sb sb-x" data-net="x" aria-label="X(트위터)로 공유">X</button>
-<button type="button" class="sb sb-in" data-net="linkedin" aria-label="링크드인으로 공유">in</button>
+<button type="button" class="sb sb-naver" data-net="naver" aria-label="네이버로 공유"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.27 12.85 7.38 0H0v24h7.73V11.16L16.62 24H24V0h-7.73z" transform="translate(4 4) scale(.667)"/></svg></button>
+<button type="button" class="sb sb-band" data-net="band" aria-label="밴드로 공유"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 3.5h3.1v5.4A5.2 5.2 0 1 1 7 13.6V3.5zm3.1 10.1a2.2 2.2 0 1 0 4.4 0 2.2 2.2 0 0 0-4.4 0z"/></svg></button>
+<button type="button" class="sb sb-fb" data-net="facebook" aria-label="페이스북으로 공유"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.4 21v-7.6h2.6l.4-3h-3V8.5c0-.9.3-1.5 1.5-1.5h1.6V4.3c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H7.7v3h2.6V21h3.1z"/></svg></button>
+<button type="button" class="sb sb-x" data-net="x" aria-label="X(트위터)로 공유"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.9 1.15h3.68l-8.04 9.19L24 22.85h-7.41l-5.8-7.59-6.64 7.59H.47l8.6-9.83L0 1.15h7.59l5.24 6.93zM17.61 20.64h2.04L6.49 3.24H4.3z" transform="translate(4 4) scale(.667)"/></svg></button>
+<button type="button" class="sb sb-in" data-net="linkedin" aria-label="링크드인으로 공유"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zm1.78 13.02H3.56V9h3.56v11.45z" transform="translate(2.5 2.5) scale(.8)"/></svg></button>
 <button type="button" class="sb sb-copy" data-net="copy" aria-label="링크 복사"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a4 4 0 0 0 5.66 0l3-3a4 4 0 0 0-5.66-5.66l-1 1M14 10a4 4 0 0 0-5.66 0l-3 3a4 4 0 0 0 5.66 5.66l1-1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
 <span class="sb-msg" role="status" aria-live="polite"></span>
 </div>
@@ -527,11 +543,11 @@ section[id],form[id]{scroll-margin-top:84px}
 <div class="sharebar" data-target="brief-sick" data-title="상병수당 도입과 재원 방식별 득실" aria-label="이 브리프 공유">
 <span class="sb-l">공유</span>
 <button type="button" class="sb sb-native" data-net="native" hidden aria-label="휴대폰 공유 메뉴 열기(카카오톡 등)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 8l5-5 5 5M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>공유하기</span></button>
-<button type="button" class="sb sb-naver" data-net="naver" aria-label="네이버로 공유">N</button>
-<button type="button" class="sb sb-band" data-net="band" aria-label="밴드로 공유">b</button>
-<button type="button" class="sb sb-fb" data-net="facebook" aria-label="페이스북으로 공유">f</button>
-<button type="button" class="sb sb-x" data-net="x" aria-label="X(트위터)로 공유">X</button>
-<button type="button" class="sb sb-in" data-net="linkedin" aria-label="링크드인으로 공유">in</button>
+<button type="button" class="sb sb-naver" data-net="naver" aria-label="네이버로 공유"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.27 12.85 7.38 0H0v24h7.73V11.16L16.62 24H24V0h-7.73z" transform="translate(4 4) scale(.667)"/></svg></button>
+<button type="button" class="sb sb-band" data-net="band" aria-label="밴드로 공유"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 3.5h3.1v5.4A5.2 5.2 0 1 1 7 13.6V3.5zm3.1 10.1a2.2 2.2 0 1 0 4.4 0 2.2 2.2 0 0 0-4.4 0z"/></svg></button>
+<button type="button" class="sb sb-fb" data-net="facebook" aria-label="페이스북으로 공유"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.4 21v-7.6h2.6l.4-3h-3V8.5c0-.9.3-1.5 1.5-1.5h1.6V4.3c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H7.7v3h2.6V21h3.1z"/></svg></button>
+<button type="button" class="sb sb-x" data-net="x" aria-label="X(트위터)로 공유"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.9 1.15h3.68l-8.04 9.19L24 22.85h-7.41l-5.8-7.59-6.64 7.59H.47l8.6-9.83L0 1.15h7.59l5.24 6.93zM17.61 20.64h2.04L6.49 3.24H4.3z" transform="translate(4 4) scale(.667)"/></svg></button>
+<button type="button" class="sb sb-in" data-net="linkedin" aria-label="링크드인으로 공유"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zm1.78 13.02H3.56V9h3.56v11.45z" transform="translate(2.5 2.5) scale(.8)"/></svg></button>
 <button type="button" class="sb sb-copy" data-net="copy" aria-label="링크 복사"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a4 4 0 0 0 5.66 0l3-3a4 4 0 0 0-5.66-5.66l-1 1M14 10a4 4 0 0 0-5.66 0l-3 3a4 4 0 0 0 5.66 5.66l1-1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
 <span class="sb-msg" role="status" aria-live="polite"></span>
 </div>
@@ -854,11 +870,11 @@ section[id],form[id]{scroll-margin-top:84px}
 <div class="sharebar" data-target="policy" data-title="상병수당 도입의 거시경제·후생 효과 (정책 브리프)" aria-label="이 브리프 공유">
 <span class="sb-l">공유</span>
 <button type="button" class="sb sb-native" data-net="native" hidden aria-label="휴대폰 공유 메뉴 열기(카카오톡 등)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 8l5-5 5 5M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>공유하기</span></button>
-<button type="button" class="sb sb-naver" data-net="naver" aria-label="네이버로 공유">N</button>
-<button type="button" class="sb sb-band" data-net="band" aria-label="밴드로 공유">b</button>
-<button type="button" class="sb sb-fb" data-net="facebook" aria-label="페이스북으로 공유">f</button>
-<button type="button" class="sb sb-x" data-net="x" aria-label="X(트위터)로 공유">X</button>
-<button type="button" class="sb sb-in" data-net="linkedin" aria-label="링크드인으로 공유">in</button>
+<button type="button" class="sb sb-naver" data-net="naver" aria-label="네이버로 공유"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.27 12.85 7.38 0H0v24h7.73V11.16L16.62 24H24V0h-7.73z" transform="translate(4 4) scale(.667)"/></svg></button>
+<button type="button" class="sb sb-band" data-net="band" aria-label="밴드로 공유"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 3.5h3.1v5.4A5.2 5.2 0 1 1 7 13.6V3.5zm3.1 10.1a2.2 2.2 0 1 0 4.4 0 2.2 2.2 0 0 0-4.4 0z"/></svg></button>
+<button type="button" class="sb sb-fb" data-net="facebook" aria-label="페이스북으로 공유"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.4 21v-7.6h2.6l.4-3h-3V8.5c0-.9.3-1.5 1.5-1.5h1.6V4.3c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H7.7v3h2.6V21h3.1z"/></svg></button>
+<button type="button" class="sb sb-x" data-net="x" aria-label="X(트위터)로 공유"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.9 1.15h3.68l-8.04 9.19L24 22.85h-7.41l-5.8-7.59-6.64 7.59H.47l8.6-9.83L0 1.15h7.59l5.24 6.93zM17.61 20.64h2.04L6.49 3.24H4.3z" transform="translate(4 4) scale(.667)"/></svg></button>
+<button type="button" class="sb sb-in" data-net="linkedin" aria-label="링크드인으로 공유"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zm1.78 13.02H3.56V9h3.56v11.45z" transform="translate(2.5 2.5) scale(.8)"/></svg></button>
 <button type="button" class="sb sb-copy" data-net="copy" aria-label="링크 복사"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a4 4 0 0 0 5.66 0l3-3a4 4 0 0 0-5.66-5.66l-1 1M14 10a4 4 0 0 0-5.66 0l-3 3a4 4 0 0 0 5.66 5.66l1-1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
 <span class="sb-msg" role="status" aria-live="polite"></span>
 </div>
