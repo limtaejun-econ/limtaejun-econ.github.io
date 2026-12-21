@@ -232,6 +232,7 @@ section[id],form[id]{scroll-margin-top:84px}
 <a class="brand" href="#top"><svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><use href="#i-logo"/></svg><span><b>가계·거시 연구소</b><small>Household Macroeconomics Institute</small></span></a>
 <nav aria-label="주 메뉴">
 <a href="#featured">브리프</a>
+<a href="#notes">데이터 노트</a>
 <a href="#press">기자실</a>
 <a href="#policy">정책 브리프</a>
 <a href="#share">카드뉴스·숏폼</a>
@@ -312,14 +313,19 @@ section[id],form[id]{scroll-margin-top:84px}
 <input class="chip-in" type="radio" name="role" id="r-policy"><label class="chip" for="r-policy">연구자</label>
 <input class="chip-in" type="radio" name="role" id="r-reader"><label class="chip" for="r-reader">일반 독자</label>
 </fieldset>
+<fieldset class="sub-kind">
+<legend>받아 볼 메일</legend>
+<input class="chip-in" type="checkbox" name="kind" id="k-brief" checked><label class="chip" for="k-brief">브리프</label>
+<input class="chip-in" type="checkbox" name="kind" id="k-note" checked><label class="chip" for="k-note">데이터 노트</label>
+</fieldset>
 <div class="row">
 <label class="vh" for="sub-email">이메일 주소</label>
 <input id="sub-email" type="email" required autocomplete="email" placeholder="name@example.com">
-<button class="btn pri" type="submit">브리프 메일로 받기</button>
+<button class="btn pri" type="submit">메일로 받기</button>
 </div>
 <p class="sub-note" id="sub-note">새 브리프가 나오면 1쪽 요약, 핵심 숫자와 인용 문장, 차트 원본을 메일로 보내 드립니다.</p>
 <p class="sub-status" id="sub-status" role="status" hidden></p>
-<p class="sub-priv">이메일 주소는 브리프 발송에만 쓰고, 메일마다 수신 거부 링크를 넣습니다.</p>
+<p class="sub-priv">이메일 주소는 고르신 메일 발송에만 쓰고, 메일마다 수신 거부 링크를 넣습니다.</p>
 </form>
 </div>
 <div class="hero-r">
@@ -698,9 +704,91 @@ section[id],form[id]{scroll-margin-top:84px}
 @media (min-width:861px){.press{align-items:stretch}.cmp th,.cmp td{padding:12px 20px}.cmp caption,.mail .mono{font-size:12px;line-height:1.4}.mail .mono{padding:16px 20px 12px}.mail{display:flex;flex-direction:column}.mail ul{flex:1;display:flex;flex-direction:column;padding:4px 20px 8px}.mail li{flex:1 1 auto}.cmp-wrap{display:flex}.cmp{height:100%}}
 @media (max-width:520px){.room{grid-template-columns:1fr}.room article{border-right:0;border-bottom:1px solid var(--line)}.room article:last-child{border-bottom:0}}
 </style>
-<section id="press" class="sec">
+<section id="notes" class="sec dn" aria-labelledby="notes-h">
 <div class="wrap">
 <div class="head" data-no="02">
+<p class="mono">데이터 노트 · <span class="nw">Data notes</span></p>
+<h2 id="notes-h">공개 자료로 짚는 <span class="hl">데이터 노트</span></h2>
+<p>데이터 노트는 연구소가 관심을 두는 주제를 공개 자료로 간단히 분석해 전하는 글입니다. 한 달에 한두 편씩 냅니다.</p>
+</div>
+<div class="dn-grid">
+<article class="dn-next" aria-labelledby="dn1-h">
+<div class="dn-top"><span class="dn-badge">데이터 노트</span><span class="dn-no">No.1</span><span class="dn-st">준비 중</span></div>
+<p class="dn-field">보건·의료</p>
+<h3 id="dn1-h">코로나19 이후 의료이용 회복과 실손보험</h3>
+<p class="dn-q">코로나19로 줄었던 외래·입원 이용이 언제, 얼마나 회복됐는지, 그 회복이 실손보험 가입 여부에 따라 달랐는지 살펴봅니다.</p>
+<figure class="dn-fig" aria-label="대표 그림이 들어갈 자리">
+<svg viewBox="0 0 320 120" preserveAspectRatio="none" aria-hidden="true"><g fill="none" stroke="currentColor"><path d="M28 8v98h284" stroke-width="1.2"/><path d="M28 32h284M28 57h284M28 82h284" stroke-dasharray="3 5" opacity=".35"/><path d="M118 8v98" stroke-dasharray="4 4" opacity=".6"/></g><text x="122" y="18" font-size="9" fill="currentColor">2020</text></svg>
+<figcaption>대표 그림 · 가입 여부별 의료이용 추이, 2018년부터</figcaption>
+</figure>
+<dl class="dn-meta">
+<div><dt>자료</dt><dd>한국의료패널</dd></div>
+<div><dt>나누어 볼 것</dt><dd>필수 진료와 비급여 진료</dd></div>
+</dl>
+</article>
+<div class="dn-side">
+<p class="mono dn-side-h">다음으로 준비하는 주제</p>
+<ol class="dn-list">
+<li><span class="dn-no">No.2</span><b>메르스와 코로나19 시기의 진료 공백 비교</b><small>한국의료패널</small></li>
+<li><span class="dn-no">No.3</span><b>다태아 증가와 신생아 의료비 부담</b><small>출생통계</small></li>
+<li><span class="dn-no">No.4</span><b>난임 시술 지원 확대와 다태아·조산</b><small>출생통계</small></li>
+</ol>
+<div class="dn-pack">
+<p class="mono dn-side-h">노트마다 함께 드리는 것</p>
+<ul>
+<li><b>본문</b><span>1,500자 안팎, 그림 2~3개</span></li>
+<li><b>카드뉴스</b><span>5장</span></li>
+<li><b>기자용 메모</b><span>핵심 숫자와 인용 문장, 1쪽</span></li>
+<li><b>자료·방법 노트</b><span>출처, 표본, 분석 방법</span></li>
+</ul>
+</div>
+<a class="btn pri dn-cta" href="#subscribe">데이터 노트 메일로 받기</a>
+</div>
+</div>
+</div>
+</section>
+<style>
+.dn{--dn:#0f766e}
+.dn .dn-grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:28px;align-items:stretch}
+.dn-next{min-width:0;background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--dn);border-radius:8px;padding:26px 28px 24px;box-shadow:0 1px 2px rgba(12,26,48,.05),0 8px 22px rgba(12,26,48,.07);word-break:keep-all;overflow-wrap:anywhere}
+.dn-top{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:14px}
+.dn-badge{display:inline-block;padding:3px 10px;border-radius:6px;background:var(--dn);color:#fff;font-size:12.5px;font-weight:700;line-height:1.4}
+.dn-no{font-family:var(--mono);font-size:12.5px;font-weight:700;color:var(--dn)}
+.dn-st{padding:2px 9px;border:1px solid var(--line);border-radius:6px;font-size:12px;color:var(--muted)}
+.dn-field{margin:0 0 6px;font-size:13px;font-weight:600;color:var(--dn)}
+.dn-next h3{font-family:var(--display);font-weight:800;font-size:clamp(21px,2.3vw,26px);line-height:1.35;letter-spacing:-.02em;margin:0 0 10px}
+.dn-q{margin:0 0 18px;color:var(--muted);font-size:15.5px;line-height:1.7}
+.dn-fig{margin:0 0 18px;padding:14px 16px 10px;border-radius:8px;background:color-mix(in srgb,var(--dn) 6%,var(--paper));color:color-mix(in srgb,var(--dn) 70%,var(--muted))}
+.dn-fig svg{display:block;width:100%;height:120px}
+.dn-fig figcaption{margin-top:6px;font-size:12.5px;color:var(--muted)}
+.dn-meta{margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.dn-meta>div{padding:10px 12px;border-radius:8px;background:var(--paper);min-width:0}
+.dn-meta dt{font-size:12.5px;color:var(--muted)}
+.dn-meta dd{margin:2px 0 0;font-weight:700;font-size:15px}
+.dn-side{min-width:0;display:flex;flex-direction:column;gap:18px}
+.dn-side-h{margin:0 0 8px;color:var(--muted);font-size:12px}
+.dn-list{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.dn-list li{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:12px;row-gap:2px;padding:13px 0;border-bottom:1px solid var(--line)}
+.dn-list .dn-no{grid-row:1/span 2;padding-top:2px}
+.dn-list b{font-size:15.5px;font-weight:700;line-height:1.45;word-break:keep-all}
+.dn-list small{grid-column:2;font-size:12.5px;color:var(--muted)}
+.dn-pack{padding:16px 18px;border-radius:8px;background:var(--deep);color:var(--on-deep)}
+.dn-pack .dn-side-h{color:color-mix(in srgb,var(--on-deep) 65%,transparent)}
+.dn-pack ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 16px}
+.dn-pack li{min-width:0;display:flex;flex-direction:column;gap:2px;padding-left:10px;border-left:3px solid var(--hl)}
+.dn-pack b{font-size:14.5px}
+.dn-pack span{font-size:12.5px;color:color-mix(in srgb,var(--on-deep) 72%,transparent);line-height:1.45}
+.dn-cta{align-self:flex-start;margin-top:auto}
+@media (max-width:860px){.dn .dn-grid{grid-template-columns:1fr}.dn-next{padding:22px 20px}}
+@media (max-width:460px){.dn-meta,.dn-pack ul{grid-template-columns:1fr}}
+#subscribe fieldset.sub-kind{grid-template-columns:repeat(2,minmax(0,1fr))}
+#subscribe fieldset.sub-kind .chip{grid-column:auto!important}
+#subscribe fieldset.sub-kind .chip::before{content:"";width:13px;height:13px;margin-right:7px;border:1.5px solid currentColor;border-radius:3px;flex:none;box-sizing:border-box}
+#subscribe fieldset.sub-kind .chip-in:checked+.chip::before{background:currentColor;box-shadow:inset 0 0 0 2px var(--ink)}
+</style>
+<section id="press" class="sec">
+<div class="wrap">
+<div class="head" data-no="03">
 <span class="stamp" aria-hidden="true">FOR PRESS</span>
 <p class="mono">기자용 · <span class="nw">For press</span></p>
 <h2>기자실과 <span class="hl">프레스 킷</span></h2>
@@ -946,7 +1034,7 @@ section[id],form[id]{scroll-margin-top:84px}
 </style>
 <section id="policy" class="sec">
 <div class="wrap">
-<div class="head" data-no="03">
+<div class="head" data-no="04">
 <span class="stamp" aria-hidden="true">FOR POLICY</span>
 <p class="mono">정책 담당자용 · <span class="nw">For policymakers</span></p>
 <h2>보고서에 바로 옮겨 쓰는 1쪽 <span class="hl">정책 브리프</span></h2>
@@ -1451,7 +1539,7 @@ section[id],form[id]{scroll-margin-top:84px}
 </style>
 <section id="share" class="sec deep">
 <div class="wrap">
-<div class="head" data-no="04">
+<div class="head" data-no="05">
 <p class="mono">크리에이터용 · <span class="nw">For creators</span></p>
 <h2>카드뉴스·숏폼 <span class="hl">바로 만들기</span></h2>
 <p>인스타 카드뉴스와 숏폼 커버를 여기서 바로 만들 수 있습니다. 주제를 고르면 표지, 내용 3장, 마무리 1장과 올릴 문구가 채워집니다. 글은 모두 고칠 수 있고, 한 장씩 또는 다섯 장을 한꺼번에 PNG로 저장합니다.</p>
@@ -1617,7 +1705,7 @@ section[id],form[id]{scroll-margin-top:84px}
 <div class="band" aria-hidden="true"><img src="assets/img/photo/band-market.webp" alt="" width="1600" height="610" loading="lazy" decoding="async"></div>
 <section id="briefs" class="sec">
 <div class="wrap">
-<div class="head" data-no="05">
+<div class="head" data-no="06">
 <p class="mono">아카이브 · Briefs</p>
 <h2>브리프 아카이브</h2>
 <p>가계·거시 연구소 브리프는 원 논문을 누구나 읽을 수 있게 풀어 쓴 글입니다. 제목은 원 논문의 뜻을 살려 우리말로 옮겼고, 영문 원제를 함께 적었습니다.</p>
@@ -1685,7 +1773,7 @@ section[id],form[id]{scroll-margin-top:84px}
 </style>
 <section id="researchers" class="sec">
 <div class="wrap">
-<div class="head" data-no="06">
+<div class="head" data-no="07">
 <p class="mono">연구자용 · <span class="nw">For researchers</span></p>
 <h2>연구자를 위한 <span class="hl">연구 소개</span> 창구</h2>
 <p>최신 연구를 독자와 기자, 크리에이터에게 효과적으로 전달해 드립니다. 연구 논문(워킹페이퍼 포함)을 보내 주시면 브리프와 프레스 킷, 카드뉴스로 함께 만듭니다.</p>
@@ -1822,7 +1910,7 @@ section[id],form[id]{scroll-margin-top:84px}
 <a class="flogo" href="#top"><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#i-logo"/></svg><span><b>가계·거시 연구소</b><small>Household Macroeconomics Institute</small></span></a>
 <p>경제학자들이 함께 운영하는 경제 연구 미디어입니다. 가계와 거시경제 연구를 기사, 카드뉴스, 영상으로 풀어 전합니다.</p>
 </div>
-<nav class="fcol" aria-label="하단 메뉴"><p class="mono">메뉴</p><a href="#featured">브리프</a><a href="#press">기자실</a><a href="#policy">정책 브리프</a><a href="#share">카드뉴스·숏폼</a><a href="#researchers">연구 소개</a><a href="#about">소개</a></nav>
+<nav class="fcol" aria-label="하단 메뉴"><p class="mono">메뉴</p><a href="#featured">브리프</a><a href="#notes">데이터 노트</a><a href="#press">기자실</a><a href="#policy">정책 브리프</a><a href="#share">카드뉴스·숏폼</a><a href="#researchers">연구 소개</a><a href="#about">소개</a></nav>
 <div class="fcol"><p class="mono">연구 분야</p><a class="fd fd-housing" href="#briefs" data-fa="fa-housing">부동산·주택금융</a><a class="fd fd-entre" href="#briefs" data-fa="fa-entre">창업·기업가정신</a><a class="fd fd-social" href="#briefs" data-fa="fa-social">공적보험·안전망</a><a class="fd fd-demo" href="#briefs" data-fa="fa-demo">인구구조 변화</a><a class="fd fd-fx" href="#briefs" data-fa="fa-fx">금융</a></div>
 <div class="fcol"><p class="mono">채널</p><span>유튜브 · 생활거시 (곧 공개)</span><span>인스타그램 · 생활거시 (곧 공개)</span><button class="copy" type="button" data-copy="자료: 생활거시 by 가계·거시 연구소 (임태준 동국대학교 경제학과 교수)">카드뉴스·영상 출처 표기 복사</button></div>
 </div>
