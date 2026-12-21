@@ -150,6 +150,24 @@ button,input,select,textarea{font:inherit;color:inherit}
   #featured .bpanel .kit{position:static}
 }
 </style>
+<style>/* 공유 바: 네이버·밴드·페이스북·X·링크드인·링크 복사, 휴대폰은 시스템 공유(카카오톡 등) */
+.sharebar{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:18px;padding-top:16px;border-top:1px solid var(--line)}
+.sharebar .sb-l{margin-right:4px;font-size:13px;font-weight:600;color:var(--muted)}
+.sharebar .sb{all:unset;box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;gap:6px;min-width:34px;height:34px;padding:0 8px;border-radius:6px;font:700 15px/1 var(--body,system-ui),system-ui,sans-serif;color:#fff;cursor:pointer;transition:filter .15s,transform .15s}
+.sharebar .sb:hover{filter:brightness(1.08);transform:translateY(-1px)}
+.sharebar .sb:focus-visible{outline:2px solid var(--act);outline-offset:2px}
+.sharebar .sb svg{width:17px;height:17px}
+.sharebar .sb-naver{background:#03c75a}
+.sharebar .sb-band{background:#00b843;font-size:17px}
+.sharebar .sb-fb{background:#1877f2;font-size:18px}
+.sharebar .sb-x{background:#111;font-size:14px}
+.sharebar .sb-in{background:#0a66c2;font-size:13.5px}
+.sharebar .sb-copy{background:var(--paper);color:var(--ink);border:1px solid var(--line)}
+.sharebar .sb-native{background:var(--ink);font-size:13.5px;font-weight:600}
+.sharebar .sb-native[hidden]{display:none}
+.sharebar .sb-msg{margin-left:4px;font-size:13px;color:var(--act);font-weight:600}
+@media (prefers-reduced-motion:reduce){.sharebar .sb{transition:none}.sharebar .sb:hover{transform:none}}
+</style>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-logo" viewBox="0 0 100 100"><polyline points="12,44 50,13 88,44" fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><rect x="24" y="62" width="13" height="24" rx="2.5" style="fill:var(--logo-bar,#0a5bd3)"/><rect x="43.5" y="52" width="13" height="34" rx="2.5" style="fill:var(--logo-bar,#0a5bd3)"/><rect x="63" y="40" width="13" height="46" rx="2.5" fill="#4cc3ff"/></symbol><symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="10.5" width="14" height="10" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol></svg>
@@ -446,6 +464,17 @@ section[id],form[id]{scroll-margin-top:84px}
 <div class="acts">
 <a class="btn line" href="#share" data-topic="6">이 주제로 카드뉴스 만들기</a>
 </div>
+<div class="sharebar" data-target="brief-em" data-title="인구 감소 시대의 창업 위축" aria-label="이 브리프 공유">
+<span class="sb-l">공유</span>
+<button type="button" class="sb sb-native" data-net="native" hidden aria-label="휴대폰 공유 메뉴 열기(카카오톡 등)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 8l5-5 5 5M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>공유하기</span></button>
+<button type="button" class="sb sb-naver" data-net="naver" aria-label="네이버로 공유">N</button>
+<button type="button" class="sb sb-band" data-net="band" aria-label="밴드로 공유">b</button>
+<button type="button" class="sb sb-fb" data-net="facebook" aria-label="페이스북으로 공유">f</button>
+<button type="button" class="sb sb-x" data-net="x" aria-label="X(트위터)로 공유">X</button>
+<button type="button" class="sb sb-in" data-net="linkedin" aria-label="링크드인으로 공유">in</button>
+<button type="button" class="sb sb-copy" data-net="copy" aria-label="링크 복사"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a4 4 0 0 0 5.66 0l3-3a4 4 0 0 0-5.66-5.66l-1 1M14 10a4 4 0 0 0-5.66 0l-3 3a4 4 0 0 0 5.66 5.66l1-1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+<span class="sb-msg" role="status" aria-live="polite"></span>
+</div>
 </article>
 <aside class="kit">
 <p class="mono">숫자로 보는 2070년</p>
@@ -494,6 +523,17 @@ section[id],form[id]{scroll-margin-top:84px}
 </div>
 <div class="acts">
 <a class="btn line" href="#share" data-topic="0">이 주제로 카드뉴스 만들기</a>
+</div>
+<div class="sharebar" data-target="brief-sick" data-title="상병수당 도입과 재원 방식별 득실" aria-label="이 브리프 공유">
+<span class="sb-l">공유</span>
+<button type="button" class="sb sb-native" data-net="native" hidden aria-label="휴대폰 공유 메뉴 열기(카카오톡 등)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 8l5-5 5 5M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>공유하기</span></button>
+<button type="button" class="sb sb-naver" data-net="naver" aria-label="네이버로 공유">N</button>
+<button type="button" class="sb sb-band" data-net="band" aria-label="밴드로 공유">b</button>
+<button type="button" class="sb sb-fb" data-net="facebook" aria-label="페이스북으로 공유">f</button>
+<button type="button" class="sb sb-x" data-net="x" aria-label="X(트위터)로 공유">X</button>
+<button type="button" class="sb sb-in" data-net="linkedin" aria-label="링크드인으로 공유">in</button>
+<button type="button" class="sb sb-copy" data-net="copy" aria-label="링크 복사"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a4 4 0 0 0 5.66 0l3-3a4 4 0 0 0-5.66-5.66l-1 1M14 10a4 4 0 0 0-5.66 0l-3 3a4 4 0 0 0 5.66 5.66l1-1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+<span class="sb-msg" role="status" aria-live="polite"></span>
 </div>
 </article>
 <aside class="kit">
@@ -811,6 +851,17 @@ section[id],form[id]{scroll-margin-top:84px}
 </div>
 <p class="pol-field">공적보험·안전망</p>
 <h3 id="pol-title">상병수당 도입의 거시경제·후생 효과</h3>
+<div class="sharebar" data-target="policy" data-title="상병수당 도입의 거시경제·후생 효과 (정책 브리프)" aria-label="이 브리프 공유">
+<span class="sb-l">공유</span>
+<button type="button" class="sb sb-native" data-net="native" hidden aria-label="휴대폰 공유 메뉴 열기(카카오톡 등)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 8l5-5 5 5M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>공유하기</span></button>
+<button type="button" class="sb sb-naver" data-net="naver" aria-label="네이버로 공유">N</button>
+<button type="button" class="sb sb-band" data-net="band" aria-label="밴드로 공유">b</button>
+<button type="button" class="sb sb-fb" data-net="facebook" aria-label="페이스북으로 공유">f</button>
+<button type="button" class="sb sb-x" data-net="x" aria-label="X(트위터)로 공유">X</button>
+<button type="button" class="sb sb-in" data-net="linkedin" aria-label="링크드인으로 공유">in</button>
+<button type="button" class="sb sb-copy" data-net="copy" aria-label="링크 복사"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a4 4 0 0 0 5.66 0l3-3a4 4 0 0 0-5.66-5.66l-1 1M14 10a4 4 0 0 0-5.66 0l-3 3a4 4 0 0 0 5.66 5.66l1-1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+<span class="sb-msg" role="status" aria-live="polite"></span>
+</div>
 
 <input type="checkbox" id="pol-more" class="pol-more-in" checked hidden>
 <ol class="pol-items">
@@ -2205,6 +2256,32 @@ function fromHash(scroll){
 }
 addEventListener('hashchange',()=>fromHash(true));
 fromHash(true);
+})();
+</script>
+<script>
+/* 공유 바: 새 창으로 각 매체의 공식 공유 주소를 열고, 휴대폰에서는 시스템 공유 메뉴(카카오톡 등)를 씀 */
+(()=>{const bars=[...document.querySelectorAll('.sharebar')];if(!bars.length)return;
+const canon=document.querySelector('link[rel="canonical"]');
+const base=()=>{const h=canon?canon.href:location.href;return h.split('#')[0]};
+const hasNative=typeof navigator.share==='function'&&matchMedia('(pointer:coarse)').matches;
+const E=encodeURIComponent;
+const pop=u=>{const w=window.open(u,'_blank','noopener,noreferrer,width=620,height=640');if(!w)location.href=u};
+const say=(bar,t)=>{const m=bar.querySelector('.sb-msg');m.textContent=t;clearTimeout(m._t);m._t=setTimeout(()=>{m.textContent=''},2200)};
+async function copyText(t){try{await navigator.clipboard.writeText(t);return true}catch(e){const a=document.createElement('textarea');a.value=t;a.setAttribute('readonly','');a.style.cssText='position:fixed;top:-1000px;opacity:0';document.body.appendChild(a);a.select();let ok=false;try{ok=document.execCommand('copy')}catch(_){}a.remove();return ok}}
+bars.forEach(bar=>{
+  if(hasNative)bar.querySelector('.sb-native').hidden=false;
+  bar.addEventListener('click',async e=>{const b=e.target.closest('.sb');if(!b)return;
+    const url=base()+'#'+bar.dataset.target,title=bar.dataset.title+' | 가계·거시 연구소';
+    switch(b.dataset.net){
+      case 'native':try{await navigator.share({title,text:title,url})}catch(_){}break;
+      case 'naver':pop('https://share.naver.com/web/shareView?url='+E(url)+'&title='+E(title));break;
+      case 'band':pop('https://band.us/plugin/share?body='+E(title+'\n'+url)+'&route='+E(location.hostname||'limtaejun-econ.github.io'));break;
+      case 'facebook':pop('https://www.facebook.com/sharer/sharer.php?u='+E(url));break;
+      case 'x':pop('https://twitter.com/intent/tweet?text='+E(title)+'&url='+E(url));break;
+      case 'linkedin':pop('https://www.linkedin.com/sharing/share-offsite/?url='+E(url));break;
+      case 'copy':say(bar,(await copyText(url))?'링크를 복사했습니다':'복사하지 못했습니다');break;}
+  });
+});
 })();
 </script>
 </body>
